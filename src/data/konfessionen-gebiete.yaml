@@ -1,0 +1,174 @@
+# Gebiete der Konfessionskarte (grob gezeichnet, eigene Zeichnung)
+# Grundkarte: europa-grundkarte.yaml (x = (Länge + 11) * 19.6, y = (60 - Breite) * 29). Gebiet = Landesherrschaft mit Konfession.
+# Nach Fachliteratur und frei lizenzierten Karten (Wikimedia Commons); keine Schulatlanten abgezeichnet. Grenzen sind stark vereinfacht.
+- id: "sachsen-kath"
+  name: { "de": "Sachsen und Thüringen (katholisch)", "en": "Saxony and Thuringia (Catholic)" }
+  kuerzel: "Sa"
+  muster: 1
+  pfad: "M409.6 272.6L415.5 243.6L450.8 234.9L470.4 229.1L503.7 237.8L509.6 261.0L486.1 266.8L456.7 278.4L427.3 284.2Z"
+  x: 458.9
+  y: 256.5
+- id: "sachsen-luth"
+  name: { "de": "Sachsen und Thüringen (lutherisch)", "en": "Saxony and Thuringia (Lutheran)" }
+  kuerzel: "Sa"
+  muster: 2
+  pfad: "M409.6 272.6L415.5 243.6L450.8 234.9L470.4 229.1L503.7 237.8L509.6 261.0L486.1 266.8L456.7 278.4L427.3 284.2Z"
+  x: 458.9
+  y: 256.5
+- id: "brandenburg-kath"
+  name: { "de": "Brandenburg (katholisch)", "en": "Brandenburg (Catholic)" }
+  kuerzel: "Br"
+  muster: 1
+  pfad: "M435.1 226.2L460.6 211.7L490.0 188.5L505.7 205.9L505.7 229.1L470.4 226.2Z"
+  x: 477.9
+  y: 214.6
+- id: "brandenburg-luth"
+  name: { "de": "Brandenburg (lutherisch)", "en": "Brandenburg (Lutheran)" }
+  kuerzel: "Br"
+  muster: 2
+  pfad: "M435.1 226.2L460.6 211.7L490.0 188.5L505.7 205.9L505.7 229.1L470.4 226.2Z"
+  x: 477.9
+  y: 214.6
+- id: "norddeutschland-kath"
+  name:
+    {
+      "de": "Norddeutschland (Braunschweig, Hansestädte) (katholisch)",
+      "en": "Northern Germany (Brunswick, Hanseatic cities) (Catholic)",
+    }
+  kuerzel: "No"
+  muster: 1
+  pfad: "M368.5 205.9L392.0 179.8L423.4 182.7L435.1 226.2L415.5 240.7L392.0 237.8Z"
+  x: 404.4
+  y: 212.2
+- id: "norddeutschland-luth"
+  name:
+    {
+      "de": "Norddeutschland (Braunschweig, Hansestädte) (lutherisch)",
+      "en": "Northern Germany (Brunswick, Hanseatic cities) (Lutheran)",
+    }
+  kuerzel: "No"
+  muster: 2
+  pfad: "M368.5 205.9L392.0 179.8L423.4 182.7L435.1 226.2L415.5 240.7L392.0 237.8Z"
+  x: 404.4
+  y: 212.2
+- id: "hessen-kath"
+  name: { "de": "Hessen (katholisch)", "en": "Hesse (Catholic)" }
+  kuerzel: "He"
+  muster: 1
+  pfad: "M378.3 281.3L378.3 243.6L409.6 237.8L411.6 272.6L395.9 284.2Z"
+  x: 394.7
+  y: 263.9
+- id: "hessen-luth"
+  name: { "de": "Hessen (lutherisch)", "en": "Hesse (Lutheran)" }
+  kuerzel: "He"
+  muster: 2
+  pfad: "M378.3 281.3L378.3 243.6L409.6 237.8L411.6 272.6L395.9 284.2Z"
+  x: 394.7
+  y: 263.9
+- id: "hessen-gem"
+  name: { "de": "Hessen (gemischt)", "en": "Hesse (mixed)" }
+  kuerzel: "He"
+  muster: 4
+  pfad: "M378.3 281.3L378.3 243.6L409.6 237.8L411.6 272.6L395.9 284.2Z"
+  x: 394.7
+  y: 263.9
+- id: "rheinland-kath"
+  name:
+    { "de": "Kurköln, Kurmainz, Kurtrier (katholisch)", "en": "Cologne, Mainz and Trier (church states) (Catholic)" }
+  kuerzel: "Rh"
+  muster: 1
+  pfad: "M333.2 301.6L337.1 255.2L368.5 249.4L378.3 281.3L380.2 292.9L356.7 301.6Z"
+  x: 359.0
+  y: 280.3
+- id: "pfalz-kath"
+  name: { "de": "Kurpfalz (katholisch)", "en": "Electoral Palatinate (Catholic)" }
+  kuerzel: "Pf"
+  muster: 1
+  pfad: "M372.4 316.1L372.4 292.9L390.0 292.9L392.0 310.3L382.2 319.0Z"
+  x: 381.8
+  y: 306.2
+- id: "pfalz-luth"
+  name: { "de": "Kurpfalz (lutherisch)", "en": "Electoral Palatinate (Lutheran)" }
+  kuerzel: "Pf"
+  muster: 2
+  pfad: "M372.4 316.1L372.4 292.9L390.0 292.9L392.0 310.3L382.2 319.0Z"
+  x: 381.8
+  y: 306.2
+- id: "pfalz-ref"
+  name: { "de": "Kurpfalz (reformiert)", "en": "Electoral Palatinate (Reformed)" }
+  kuerzel: "Pf"
+  muster: 3
+  pfad: "M372.4 316.1L372.4 292.9L390.0 292.9L392.0 310.3L382.2 319.0Z"
+  x: 381.8
+  y: 306.2
+- id: "wuerttemberg-kath"
+  name: { "de": "Württemberg (katholisch)", "en": "Württemberg (Catholic)" }
+  kuerzel: "Wü"
+  muster: 1
+  pfad: "M380.2 339.3L382.2 316.1L409.6 307.4L413.6 336.4L399.8 348.0Z"
+  x: 397.1
+  y: 329.4
+- id: "wuerttemberg-luth"
+  name: { "de": "Württemberg (lutherisch)", "en": "Württemberg (Lutheran)" }
+  kuerzel: "Wü"
+  muster: 2
+  pfad: "M380.2 339.3L382.2 316.1L409.6 307.4L413.6 336.4L399.8 348.0Z"
+  x: 397.1
+  y: 329.4
+- id: "bayern-kath"
+  name: { "de": "Bayern (katholisch)", "en": "Bavaria (Catholic)" }
+  kuerzel: "Ba"
+  muster: 1
+  pfad: "M417.5 359.6L413.6 310.3L431.2 284.2L458.6 287.1L474.3 330.6L470.4 359.6L441.0 365.4Z"
+  x: 443.8
+  y: 328.1
+- id: "oesterreich-kath"
+  name: { "de": "Österreich (katholisch)", "en": "Austria (Catholic)" }
+  kuerzel: "Ös"
+  muster: 1
+  pfad: "M403.8 377.0L415.5 362.5L470.4 359.6L486.1 330.6L539.0 327.7L539.0 388.6L480.2 391.5L435.1 388.6Z"
+  x: 471.1
+  y: 365.8
+- id: "boehmen-kath"
+  name: { "de": "Böhmen (katholisch)", "en": "Bohemia (Catholic)" }
+  kuerzel: "Bö"
+  muster: 1
+  pfad: "M460.6 281.3L505.7 261.0L542.9 272.6L548.8 304.5L509.6 324.8L486.1 327.7L464.5 310.3Z"
+  x: 502.6
+  y: 297.5
+- id: "boehmen-gem"
+  name: { "de": "Böhmen (gemischt)", "en": "Bohemia (mixed)" }
+  kuerzel: "Bö"
+  muster: 4
+  pfad: "M460.6 281.3L505.7 261.0L542.9 272.6L548.8 304.5L509.6 324.8L486.1 327.7L464.5 310.3Z"
+  x: 502.6
+  y: 297.5
+- id: "schweiz-ref"
+  name: { "de": "Schweiz (Zürich, Bern, Basel) (reformiert)", "en": "Switzerland (Zurich, Bern, Basel) (Reformed)" }
+  kuerzel: "Sz"
+  muster: 3
+  pfad: "M333.2 400.2L350.8 365.4L384.2 356.7L405.7 365.4L419.4 388.6L384.2 406.0L352.8 408.9Z"
+  x: 375.8
+  y: 384.5
+- id: "niederlande-ref"
+  name: { "de": "Niederlande (reformiert)", "en": "Netherlands (Reformed)" }
+  kuerzel: "Nl"
+  muster: 3
+  pfad: "M282.2 252.3L282.2 226.2L309.7 194.3L352.8 191.4L354.8 226.2L333.2 261.0Z"
+  x: 319.2
+  y: 225.2
+- id: "elsass-fr"
+  name: { "de": "Elsass (französisch ab 1648) (französisch)", "en": "Alsace (French from 1648) (French)" }
+  kuerzel: "El"
+  muster: 6
+  pfad: "M352.8 362.5L356.7 321.9L376.3 319.0L364.6 359.6Z"
+  x: 362.6
+  y: 340.8
+- id: "vorpommern-schw"
+  name:
+    { "de": "Vorpommern (schwedisch ab 1648) (schwedisch)", "en": "Western Pomerania (Swedish from 1648) (Swedish)" }
+  kuerzel: "Vp"
+  muster: 5
+  pfad: "M462.6 176.9L478.2 156.6L495.9 174.0L497.8 194.3L474.3 197.2Z"
+  x: 481.8
+  y: 179.8

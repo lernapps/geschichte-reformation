@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-labelledby="t">
+  <title id="t">Zwei Bilder nebeneinander: links wäscht ein Mann einem anderen die Füße, rechts sitzt ein Mann mit hoher Krone auf einem Thron und lässt sich die Füße küssen.</title>
+  <rect width="800" height="400" fill="#f4ead2"/>
+  <rect x="10" y="10" width="385" height="380" fill="none" stroke="#222" stroke-width="3"/>
+  <rect x="405" y="10" width="385" height="380" fill="none" stroke="#222" stroke-width="3"/>
+  <!-- links: Fusswaschung -->
+  <g stroke="#222" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="260" cy="130" r="26" fill="#f4ead2"/>
+    <path d="M260 156 L260 270 L205 330 M260 270 L330 330 M232 190 L290 190"/>
+    <circle cx="125" cy="270" r="22" fill="#f4ead2"/>
+    <path d="M125 292 L130 340 L205 340 M105 310 L160 330 M133 270 L200 320"/>
+    <ellipse cx="180" cy="352" rx="55" ry="14" fill="#c8d8e4"/>
+    <path d="M210 200 L225 225"/>
+  </g>
+  <!-- rechts: Papst -->
+  <g stroke="#222" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M440 380 L440 190 L740 190 L740 380" fill="#e5d3a0"/>
+    <path d="M560 130 L585 40 L610 130 Z" fill="#e5c04a"/>
+    <path d="M540 130 L630 130 L620 150 L550 150 Z" fill="#e5c04a"/>
+    <circle cx="585" cy="170" r="22" fill="#f4ead2"/>
+    <path d="M585 192 L585 290 L640 350 M585 290 L545 350 M555 225 L615 225"/>
+    <circle cx="470" cy="345" r="18" fill="#f4ead2"/>
+    <path d="M470 363 L480 385 M488 340 L540 348"/>
+  </g>
+  <g fill="#222" font-family="sans-serif" font-size="28" font-weight="bold">
+    <circle cx="35" cy="35" r="18" fill="#fff" stroke="#222" stroke-width="3"/><text x="28" y="45">1</text>
+    <circle cx="430" cy="35" r="18" fill="#fff" stroke="#222" stroke-width="3"/><text x="423" y="45">2</text>
+  </g>
+</svg>

@@ -1,0 +1,205 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Kirchenkritik und Ablasshandel
+  en: Church abuses and indulgences
+description:
+  de: Welche Missstände in der Kirche um 1500 kritisiert wurden, zum Beispiel den Ablasshandel.
+  en: Which abuses in the Church around 1500 were criticised, for example the sale of indulgences.
+competencies: [kritik-an-der-kirche]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Eine Münze für die Seele
+      en: A coin for the soul
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Warum kritisierten Menschen um 1500 die Kirche?**
+
+            Nach dieser Seite kannst du erklären, welche Missstände Menschen kritisierten und was der Ablass war. Du weißt schon aus dem Mittelalter, wie wichtig die Kirche im Leben war.
+
+            Hans, ein erfundener Bauer aus Thüringen, hört einen Prediger auf dem Markt. Der sagt: Wer eine Münze zahlt, dem erlässt Gott Strafen im Jenseits. Hans fragt sich, ob das stimmt.
+          en: |
+            **Key question: Why did people criticise the Church around 1500?**
+
+            After this page you can explain which abuses people criticised and what an indulgence was. You already know from the Middle Ages how important the Church was in life.
+
+            Hans, an invented farmer from Thuringia, hears a preacher in the market. He says: whoever pays a coin, God remits punishments in the afterlife. Hans wonders whether that is true.
+      - type: single-choice
+        id: einstieg-ablass
+        text:
+          de: "Was glaubst du: Wofür zahlte man beim Ablass?"
+          en: "What do you think: what did people pay for with an indulgence?"
+        options:
+          - text:
+              {
+                de: "Dafür, dass Strafen für Sünden erlassen werden sollten",
+                en: "So that punishments for sins would be remitted",
+              }
+            correct: true
+            info: { de: "So lehrte es die Kirche damals.", en: "That is what the Church taught then." }
+          - text: { de: "Für ein neues Haus der Kirche", en: "For a new building of the Church" }
+            correct: false
+            info:
+              {
+                de: "Das Geld half dabei, aber der Ablass selbst war etwas anderes.",
+                en: "The money helped with that, but the indulgence itself was something else.",
+              }
+          - text: { de: "Für die Taufe eines Kindes", en: "For the baptism of a child" }
+            correct: false
+            info: { de: "Die Taufe war kein Ablass.", en: "Baptism was not an indulgence." }
+        explanation:
+          de: "Ein Ablass sollte Strafen für Sünden verkürzen. Die Kirche verkaufte ihn gegen Geld."
+          en: "An indulgence was meant to shorten punishments for sins. The Church sold it for money."
+  - type: section
+    id: erklaerung
+    title:
+      de: Was die Menschen störte
+      en: What bothered people
+    blocks:
+      - type: text
+        text:
+          de: |
+            Ein **Ablass** war ein Brief der Kirche. Er sagte: Strafen für Sünden werden ganz oder zum Teil erlassen. Man bekam ihn für Gebete, gute Taten oder Geld. Um 1517 sammelte die Kirche damit Geld, auch für den Bau der Peterskirche in Rom.
+
+            Viele Menschen kritisierten das und anderes:
+
+            - **Geld:** Der Ablass wurde verkauft. Bischöfe und Päpste lebten reich.
+            - **Ämter:** Manche Geistliche kauften sich Ämter und kümmerten sich nicht um die Gemeinde.
+            - **Wissen:** Viele Pfarrer konnten schlecht lesen. Die Bibel war lateinisch und teuer.
+            - **Abgaben:** Bauern zahlten an den Grundherrn und an die Kirche.
+          en: |
+            An **indulgence** was a letter from the Church. It said: punishments for sins are remitted in whole or in part. People got it for prayers, good deeds or money. Around 1517 the Church collected money with it, also for the building of St Peter's in Rome.
+
+            Many people criticised this and other things:
+
+            - **Money:** Indulgences were sold. Bishops and popes lived richly.
+            - **Offices:** Some clergy bought their offices and did not care about the community.
+            - **Knowledge:** Many priests could hardly read. The Bible was in Latin and expensive.
+            - **Payments:** Farmers paid the landlord and the Church.
+      - type: definition
+        term: { de: Ablass, en: Indulgence }
+        explanation:
+          de: Ein Brief der Kirche, der Strafen für Sünden erlassen sollte. Die Kirche verkaufte ihn auch gegen Geld.
+          en: A letter of the Church that was meant to remit punishments for sins. The Church also sold it for money.
+  - type: section
+    id: quelle
+    title:
+      de: Eine Quelle der Kritik
+      en: A source of the criticism
+    blocks:
+      - type: quote
+        text:
+          de: "Warum baut der Papst, der doch reicher ist als der reichste Kaufmann, die Peterskirche nicht lieber von seinem eigenen Geld statt vom Geld der armen Gläubigen?"
+          en: "Why does the pope, who is richer than the richest merchant, not build St Peter's with his own money rather than with the money of poor believers?"
+        origin:
+          author: Martin Luther
+          work: { de: "95 Thesen, These 86 (Latein)", en: "95 Theses, thesis 86 (Latin)" }
+          year: 1517
+        source:
+          de: "eigene Übersetzung aus dem Lateinischen, gekürzt"
+          en: "own translation from the Latin, shortened"
+        licence: CC0-1.0
+      - type: table
+        caption:
+          de: Quellenkärtchen zu Luthers These 86
+          en: Source card for Luther's thesis 86
+        header:
+          - { de: Frage, en: Question }
+          - { de: Antwort, en: Answer }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - { de: "Ein Satz, der eine Frage an den Papst stellt", en: "A sentence that asks the pope a question" }
+          - - { de: "Wer?", en: "Who?" }
+            - {
+                de: "Martin Luther, Mönch und Professor in Wittenberg",
+                en: "Martin Luther, monk and professor in Wittenberg",
+              }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "1517", en: "1517" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - { de: "Für Gelehrte, die darüber streiten sollten", en: "For scholars who were to argue about it" }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Luther wollte zeigen, dass der Ablass nicht zur Lehre passt.",
+                en: "Luther wanted to show that indulgences do not fit the teaching.",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Unintentional or intentional?" }
+            - {
+                de: "Tradition: Er schrieb es, damit andere es lesen.",
+                en: "Intentional: He wrote it so that others would read it.",
+              }
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: multiple-choice
+        id: missstaende
+        text:
+          de: "Welche Dinge kritisierten Menschen um 1500 an der Kirche? Wähle alle."
+          en: "Which things did people criticise about the Church around 1500? Choose all."
+        options:
+          - text: { de: "Der Verkauf von Ablässen", en: "The sale of indulgences" }
+            correct: true
+            info: { de: "Das war der Anlass für Luthers Thesen.", en: "That was the occasion for Luther's theses." }
+          - text: { de: "Reiche Bischöfe und gekaufte Ämter", en: "Rich bishops and bought offices" }
+            correct: true
+            info: { de: "Viele sahen darin keinen Dienst am Glauben.", en: "Many saw no service to the faith in it." }
+          - text: { de: "Dass es überhaupt Gottesdienste gab", en: "That there were church services at all" }
+            correct: false
+            info:
+              { de: "Gottesdienste wollten fast alle behalten.", en: "Almost everyone wanted to keep church services." }
+          - text: { de: "Dass Pfarrer die Bibel in Latein lasen", en: "That priests read the Bible in Latin" }
+            correct: true
+            info:
+              { de: "Wer kein Latein konnte, verstand sie nicht.", en: "Whoever knew no Latin did not understand it." }
+        explanation:
+          de: "Die Kritik galt dem Geld, den Ämtern und dem Wissen. Den Glauben stellten die meisten nicht infrage."
+          en: "The criticism was about money, offices and knowledge. Most did not question the faith."
+      - type: true-false
+        id: ablass-geld
+        text:
+          de: "Wer einen Ablass kaufte, bekam einen Brief der Kirche."
+          en: "Whoever bought an indulgence received a letter from the Church."
+        answer: true
+        explanation:
+          de: "Richtig. Der Ablassbrief sagte, dass Strafen für Sünden erlassen werden."
+          en: "True. The indulgence letter said that punishments for sins are remitted."
+      - type: matching
+        id: begriffe
+        text:
+          de: "Ordne die Wörter ihrer Bedeutung zu."
+          en: "Match the words with their meaning."
+        pairs:
+          - left: { de: Ablass, en: Indulgence }
+            right:
+              { de: "Brief, der Strafen für Sünden erlassen soll", en: "Letter meant to remit punishments for sins" }
+          - left: { de: Geistliche, en: Clergy }
+            right: { de: "Pfarrer, Mönche und Bischöfe", en: "Priests, monks and bishops" }
+          - left: { de: Peterskirche, en: "St Peter's" }
+            right:
+              {
+                de: "Große Kirche in Rom, deren Bau Geld kostete",
+                en: "Large church in Rome whose building cost money",
+              }
+        explanation:
+          de: "Diese Wörter brauchst du auf den nächsten Seiten."
+          en: "You need these words on the next pages."
+      - type: ordering
+        id: weg-des-geldes
+        text:
+          de: "Ordne den Weg des Geldes beim Ablass."
+          en: "Put the path of the money in the indulgence in order."
+        items:
+          - { de: "Ein Prediger kommt in die Stadt.", en: "A preacher comes to town." }
+          - { de: "Menschen zahlen Geld für einen Ablassbrief.", en: "People pay money for an indulgence letter." }
+          - { de: "Das Geld geht an die Kirche.", en: "The money goes to the Church." }
+          - { de: "Die Kirche baut davon die Peterskirche.", en: "The Church builds St Peter's with it." }
+        explanation:
+          de: "So floss das Geld vom Markt bis nach Rom."
+          en: "That is how money flowed from the market to Rome."

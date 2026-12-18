@@ -1,0 +1,325 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Ausbreitung der Reformation
+  en: Spread of the Reformation
+description:
+  de: Warum sich die Reformation schnell ausbreitete und welche Rolle Buchdruck und Flugblätter spielten.
+  en: Why the Reformation spread quickly and what role printing and flysheets played.
+competencies: [ausbreitung-der-reformation]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Ein Blatt geht von Hand zu Hand
+      en: A sheet passes from hand to hand
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Wie wurde aus Luthers Streit eine Bewegung?**
+
+            Nach dieser Seite kannst du erklären, warum sich die Reformation so schnell ausbreitete. Du kennst Luthers Thesen von der Seite davor und weißt, was Gutenbergs Buchdruck ermöglichte.
+
+            Hans, der erfundene Bauer aus Thüringen, bekommt 1521 ein Blatt zugesteckt. Es ist ein **Flugblatt**: ein einzelnes bedrucktes Blatt mit Bild und kurzem Text. Es ist billig und wird laut vorgelesen. Das Blatt will überzeugen.
+          en: |
+            **Key question: How did Luther's dispute become a movement?**
+
+            After this page you can explain why the Reformation spread so quickly. You know Luther's theses from the page before and what Gutenberg's printing press made possible.
+
+            Hans, the invented farmer from Thuringia, is handed a sheet in 1521. It is a **flysheet**: a single printed sheet with a picture and a short text. It is cheap and read out loud. The sheet wants to convince.
+  - type: section
+    id: quelle
+    title:
+      de: Ein Flugblatt lesen
+      en: Reading a flysheet
+    blocks:
+      - type: labelled-figure
+        image: images/passional.svg
+        alt:
+          de: "Zwei Bilder: 1 links wäscht Christus einem Jünger die Füße, 2 rechts lässt sich der Papst mit hoher Krone auf dem Thron die Füße küssen."
+          en: "Two pictures: 1 left, Christ washes a disciple's feet; 2 right, the pope with a tall crown sits on a throne and has his feet kissed."
+        caption:
+          de: "Nachzeichnung (Darstellung, Idee: Passional Christi und Antichristi, Wittenberg 1521). Links Christus, rechts der Papst."
+          en: "Redrawn (account, idea: Passional of Christ and Antichrist, Wittenberg 1521). Left Christ, right the pope."
+        legend: true
+        labels:
+          - {
+              marker: "1",
+              x: 10,
+              y: 10,
+              text: { de: "Christus dient: Er wäscht Füße.", en: "Christ serves: he washes feet." },
+            }
+          - {
+              marker: "2",
+              x: 55,
+              y: 10,
+              text:
+                {
+                  de: "Der Papst lässt sich dienen: Man küsst ihm die Füße.",
+                  en: "The pope is served: his feet are kissed.",
+                },
+            }
+        source: { de: "eigene Zeichnung", en: "own drawing" }
+        licence: CC0-1.0
+      - type: text
+        text:
+          de: |
+            Das Original, das **Passional Christi und Antichristi**, entstand 1521 in Wittenberg. Bilder von Lucas Cranach standen neben Bibelversen und Sätzen aus dem Kirchenrecht. So sah man: Christus dient. Der Papst lässt sich dienen.
+          en: |
+            The original, the **Passional of Christ and Antichrist**, was made in Wittenberg in 1521. Pictures by Lucas Cranach stood next to Bible verses and sentences from Church law. So you could see: Christ serves. The pope lets himself be served.
+      - type: quote
+        text:
+          de: "Ein Beispiel habe ich euch gegeben, dass ihr tut, wie ich euch getan habe."
+          en: "I have given you an example, that you should do as I have done to you."
+        origin:
+          author: Jesus Christus
+          work:
+            { de: "Evangelium nach Johannes 13,15 (Lutherbibel 1545)", en: "Gospel of John 13:15 (Luther Bible 1545)" }
+          year: 1545
+        source: { de: "Lutherbibel 1545, gemeinfrei", en: "Luther Bible 1545, public domain" }
+        licence: CC0-1.0
+      - type: table
+        caption:
+          de: Quellenkärtchen zum Passional
+          en: Source card for the Passional
+        header:
+          - { de: Frage, en: Question }
+          - { de: Antwort, en: Answer }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - {
+                de: "Ein Heft mit Holzschnitten und kurzen Texten, die zwei Bilder vergleichen",
+                en: "A booklet with woodcuts and short texts that compare two pictures",
+              }
+          - - { de: "Wer?", en: "Who?" }
+            - {
+                de: "Bilder von Lucas Cranach, Texte aus dem Kreis um Luther",
+                en: "Pictures by Lucas Cranach, texts from the circle around Luther",
+              }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "1521, in Wittenberg", en: "1521, in Wittenberg" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - {
+                de: "Für Menschen, die kaum lesen konnten, und zum Vorlesen",
+                en: "For people who could hardly read, and for reading aloud",
+              }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Es soll zeigen, dass der Papst nicht wie Christus lebt. Es wirbt für Luthers Sache.",
+                en: "It is meant to show that the pope does not live like Christ. It promotes Luther's cause.",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Unintentional or intentional?" }
+            - {
+                de: "Tradition: Es wurde absichtlich gemacht, um zu überzeugen.",
+                en: "Intentional: It was made on purpose to convince.",
+              }
+      - type: single-choice
+        id: flugblatt-merke
+        text:
+          de: "Was zeigt dieses Flugblatt?"
+          en: "What does this flysheet show?"
+        options:
+          - text: { de: "Wie jemand will, dass du den Papst siehst", en: "How someone wants you to see the pope" }
+            correct: true
+            info:
+              {
+                de: "Es will überzeugen und wirbt für Luthers Sache.",
+                en: "It wants to convince and promotes Luther's cause.",
+              }
+          - text: { de: "Wie der Papst wirklich lebte", en: "How the pope really lived" }
+            correct: false
+            info:
+              {
+                de: "Ein Flugblatt zeigt eine Sicht, nicht den ganzen Alltag.",
+                en: "A flysheet shows a view, not everyday life.",
+              }
+        explanation:
+          de: "Ein Flugblatt zeigt nicht, wie es war. Es zeigt, wie jemand will, dass du es siehst."
+          en: "A flysheet does not show how things were. It shows how someone wants you to see it."
+  - type: section
+    id: erklaerung
+    title:
+      de: Warum sich die Lehre ausbreitete
+      en: Why the teaching spread
+    blocks:
+      - type: text
+        text:
+          de: |
+            Der Buchdruck machte Flugblätter und Schriften billig. Städte und Märkte trugen sie weiter. Viele hörten die Texte im Wirtshaus oder auf dem Markt. Auch Gegner Luthers druckten Blätter, mit anderen Bildern.
+
+            Auch Fürsten wirkten mit. Sie sahen die Chance, selbst über die Kirche in ihrem Land zu bestimmen. Der Kurfürst von Sachsen schützte Luther. Ein Landgraf von Hessen führte die Lehre früh ein. 1529 protestierten lutherische Fürsten bei einem Reichstag in Speyer gegen einen Beschluss. Seitdem heißen die Anhänger **Protestanten**.
+
+            Eine **Konfession** ist eine christliche Glaubensrichtung mit eigener Lehre und eigenem Gottesdienst. Die Karte zeigt, wie sich die lutherische Konfession ausbreitete.
+          en: |
+            Printing made flysheets and writings cheap. Towns and markets carried them on. Many heard the texts in the inn or in the market. Luther's opponents also printed sheets, with other pictures.
+
+            Princes joined in too. They saw the chance to decide about the Church in their own land. The Elector of Saxony protected Luther. A landgrave of Hesse introduced the teaching early. In 1529 Lutheran princes protested at a Diet in Speyer against a decision. Since then the followers are called **Protestants**.
+
+            A **denomination** is a Christian faith with its own teaching and its own service. The map shows how the Lutheran denomination spread.
+      - type: definition
+        term: { de: Flugblatt, en: Flysheet }
+        explanation:
+          de: Ein einzelnes bedrucktes Blatt mit Bild und kurzem Text, das Meinungen verbreiten sollte.
+          en: A single printed sheet with a picture and a short text that was meant to spread opinions.
+      - type: definition
+        term: { de: Konfession, en: Denomination }
+        explanation:
+          de: Eine christliche Glaubensrichtung mit eigener Lehre und eigenem Gottesdienst, zum Beispiel katholisch oder lutherisch.
+          en: A Christian faith with its own teaching and its own service, for example Catholic or Lutheran.
+      - type: text
+        text:
+          de: |
+            **Die Karte:** Wähle oben den Stand. Gebiete haben Farbe, Muster und Namen. Neu seit dem Stand davor ist ein Gebiet mit dickem Rand. Das Muster sagt die Konfession: Der Name im Gebiet nennt sie.
+          en: |
+            **The map:** Choose the stage above. Areas have colour, pattern and name. An area with a thick border is new since the stage before. The pattern tells the denomination: the name in the area says it.
+      - type: vue-component
+        component: KarteAnzeige
+        props:
+          grundkarte: { data: europa-grundkarte }
+          gebiete: { data: konfessionen-gebiete }
+          orte: { data: orte }
+          start: s1517
+          staende:
+            - id: s1517
+              name: { de: "1517", en: "1517" }
+              gebiete:
+                [
+                  sachsen-kath,
+                  brandenburg-kath,
+                  norddeutschland-kath,
+                  hessen-kath,
+                  rheinland-kath,
+                  pfalz-kath,
+                  wuerttemberg-kath,
+                  bayern-kath,
+                  oesterreich-kath,
+                  boehmen-kath,
+                ]
+              orte: [wittenberg, worms]
+              satz:
+                { de: "1517: Die Gebiete im Reich sind katholisch.", en: "1517: The areas in the Empire are Catholic." }
+              ausschnitt: { west: 3, ost: 19, sued: 45.5, nord: 55 }
+            - id: s1530
+              name: { de: "1530", en: "1530" }
+              gebiete:
+                [
+                  sachsen-luth,
+                  brandenburg-kath,
+                  norddeutschland-luth,
+                  hessen-luth,
+                  rheinland-kath,
+                  pfalz-kath,
+                  wuerttemberg-kath,
+                  bayern-kath,
+                  oesterreich-kath,
+                  boehmen-kath,
+                  schweiz-ref,
+                ]
+              orte: [wittenberg, worms]
+              satz:
+                {
+                  de: "1530: Sachsen, Hessen und Norddeutschland sind lutherisch. In der Schweiz entsteht eine zweite Richtung, die reformierte.",
+                  en: "1530: Saxony, Hesse and Northern Germany are Lutheran. In Switzerland a second branch appears, the Reformed.",
+                }
+              ausschnitt: { west: 3, ost: 19, sued: 45.5, nord: 55 }
+          texte:
+            staende: { de: "Stand der Karte", en: "Stage of the map" }
+            gebiete: { de: "Gebiete:", en: "Areas:" }
+            orte: { de: "Orte:", en: "Places:" }
+            neu: { de: "neu", en: "new" }
+            neuLegende: { de: "Neu:", en: "New:" }
+            schmal:
+              {
+                de: "Die Kürzel stehen in der Karte, die Namen in der Liste.",
+                en: "The letters are in the map, the names in the list.",
+              }
+            karte: { de: "Konfessionskarte des Reiches.", en: "Map of the denominations in the Empire." }
+        nojs:
+          de: "Karte des Reiches: 1517 sind alle Gebiete katholisch. 1530 sind Sachsen mit Thüringen, Hessen und Norddeutschland lutherisch, in der Schweiz entsteht die reformierte Richtung."
+          en: "Map of the Empire: in 1517 all areas are Catholic. By 1530 Saxony with Thuringia, Hesse and Northern Germany are Lutheran and in Switzerland the Reformed branch arises."
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: single-choice
+        id: warum-schnell
+        text:
+          de: "Warum breitete sich die Reformation schnell aus?"
+          en: "Why did the Reformation spread quickly?"
+        options:
+          - text: { de: "Der Buchdruck machte Texte und Bilder billig.", en: "Printing made texts and pictures cheap." }
+            correct: true
+            info: { de: "Flugblätter erreichten viele Menschen.", en: "Flysheets reached many people." }
+          - text: { de: "Alle Menschen konnten damals lesen.", en: "Everyone could read at that time." }
+            correct: false
+            info:
+              {
+                de: "Viele konnten nicht lesen, darum wurde vorgelesen.",
+                en: "Many could not read, so texts were read aloud.",
+              }
+          - text: { de: "Der Kaiser unterstützte Luther.", en: "The emperor supported Luther." }
+            correct: false
+            info: { de: "Der Kaiser war gegen Luther.", en: "The emperor was against Luther." }
+        explanation:
+          de: "Druck, Vorlesen und Fürsten halfen zusammen."
+          en: "Printing, reading aloud and princes helped together."
+      - type: multiple-choice
+        id: flugblatt-mittel
+        text:
+          de: "Womit will das Passional überzeugen? Wähle alle."
+          en: "What does the Passional use to convince? Choose all."
+        options:
+          - text: { de: "Ein Bild, das zwei Dinge gegenüberstellt", en: "A picture that sets two things side by side" }
+            correct: true
+            info: { de: "Der Vergleich ist das Mittel.", en: "The comparison is the means." }
+          - text: { de: "Bibelverse als Beleg", en: "Bible verses as evidence" }
+            correct: true
+            info: { de: "Sie sollen zeigen, was Christus wollte.", en: "They are meant to show what Christ wanted." }
+          - text: { de: "Genaue Zahlen zum Besitz des Papstes", en: "Exact figures on the pope's property" }
+            correct: false
+            info: { de: "Das Blatt nennt keine Zahlen.", en: "The sheet names no figures." }
+        explanation:
+          de: "Ein Flugblatt arbeitet mit Bild und Beleg, nicht mit Zahlen."
+          en: "A flysheet works with picture and evidence, not with figures."
+      - type: true-false
+        id: alle-fuersten
+        text:
+          de: "Bis 1530 wurden alle Gebiete im Reich lutherisch."
+          en: "By 1530 all areas in the Empire had become Lutheran."
+        answer: false
+        explanation:
+          de: "Falsch. Bayern, Österreich und viele andere Gebiete blieben katholisch."
+          en: "False. Bavaria, Austria and many other areas stayed Catholic."
+      - type: ordering
+        id: weg-des-blattes
+        text:
+          de: "Ordne den Weg eines Flugblatts."
+          en: "Put the path of a flysheet in order."
+        items:
+          - { de: "Ein Maler zeichnet das Bild.", en: "A painter draws the picture." }
+          - { de: "Der Drucker druckt viele Blätter.", en: "The printer prints many sheets." }
+          - { de: "Händler tragen sie in die Städte.", en: "Traders carry them to the towns." }
+          - { de: "Jemand liest es im Wirtshaus laut vor.", en: "Someone reads it aloud in the inn." }
+        explanation:
+          de: "So kamen Bild und Text zu Menschen, die nicht lesen konnten."
+          en: "That is how picture and text reached people who could not read."
+      - type: matching
+        id: begriffe-ausbreitung
+        text:
+          de: "Ordne zu."
+          en: "Match."
+        pairs:
+          - left: { de: Protestanten, en: Protestants }
+            right:
+              {
+                de: "Anhänger der Lehre, die 1529 protestierten",
+                en: "Followers of the teaching who protested in 1529",
+              }
+          - left: { de: Konfession, en: Denomination }
+            right: { de: "Glaubensrichtung mit eigener Lehre", en: "Faith with its own teaching" }
+        explanation:
+          de: "Beide Wörter brauchst du im nächsten Kapitel."
+          en: "You need both words in the next chapter."
