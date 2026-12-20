@@ -1,0 +1,44 @@
+# Gebiete der Kriegskarte (grob gezeichnet, eigene Zeichnung)
+# Zug der Schweden 1630 bis 1632 als Band; Gebiete mit besonders hohen Bevölkerungsverlusten.
+- id: "schwedenzug"
+  name: { "de": "Zug der Schweden 1630 bis 1632", "en": "Swedish march 1630 to 1632" }
+  kuerzel: "Sw"
+  muster: 5
+  pfad: "M493.1 180.7L454.2 221.0L448.2 226.7L463.1 256.9L413.3 303.5L382.9 285.6L432.0 329.4L445.1 337.6L440.8 352.6L426.5 343.4L373.7 294.4L409.9 288.1L454.1 247.7L437.7 231.5L447.4 208.2L486.9 167.3Z"
+  x: 462.6
+  y: 261.0
+- id: "verlust-mecklenburg"
+  name: { "de": "Mecklenburg (hohe Verluste)", "en": "Mecklenburg (heavy losses)" }
+  kuerzel: "Me"
+  muster: 6
+  pfad: "M425.3 185.6L441.0 168.2L470.4 162.4L474.3 194.3L450.8 203.0L431.2 200.1Z"
+  x: 448.8
+  y: 185.6
+- id: "verlust-pfalz"
+  name: { "de": "Kurpfalz (hohe Verluste)", "en": "Electoral Palatinate (heavy losses)" }
+  kuerzel: "Pf"
+  muster: 6
+  pfad: "M372.4 316.1L372.4 292.9L390.0 292.9L392.0 310.3L382.2 319.0Z"
+  x: 381.8
+  y: 306.2
+- id: "verlust-wuerttemberg"
+  name: { "de": "Württemberg (hohe Verluste)", "en": "Württemberg (heavy losses)" }
+  kuerzel: "Wü"
+  muster: 6
+  pfad: "M380.2 339.3L382.2 316.1L409.6 307.4L413.6 336.4L399.8 348.0Z"
+  x: 397.1
+  y: 329.4
+- id: "verlust-sachsen"
+  name: { "de": "Sachsen und Thüringen (hohe Verluste)", "en": "Saxony and Thuringia (heavy losses)" }
+  kuerzel: "Sa"
+  muster: 6
+  pfad: "M409.6 272.6L415.5 243.6L450.8 234.9L470.4 229.1L503.7 237.8L509.6 261.0L486.1 266.8L456.7 278.4L427.3 284.2Z"
+  x: 458.9
+  y: 256.5
+- id: "verlust-brandenburg"
+  name: { "de": "Brandenburg (hohe Verluste)", "en": "Brandenburg (heavy losses)" }
+  kuerzel: "Br"
+  muster: 6
+  pfad: "M435.1 226.2L460.6 211.7L490.0 188.5L505.7 205.9L505.7 229.1L470.4 226.2Z"
+  x: 477.9
+  y: 214.6

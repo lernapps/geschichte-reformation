@@ -323,3 +323,43 @@ blocks:
         explanation:
           de: "Beide Wörter brauchst du im nächsten Kapitel."
           en: "You need both words in the next chapter."
+  - type: section
+    id: urteil
+    title:
+      de: Urteil zur Leitfrage des Kapitels
+      en: Judgement on the key question of the chapter
+    blocks:
+      - type: multiple-choice
+        id: urteil-spaltung
+        text:
+          de: "Wollte Luther die Kirche spalten? Welche Belege sprechen dagegen? Wähle alle."
+          en: "Did Luther want to split the Church? Which pieces of evidence speak against it? Choose all."
+        options:
+          - text:
+              {
+                de: "Er schickte die Thesen an den Erzbischof und wollte eine Aussprache.",
+                en: "He sent the theses to the archbishop and wanted a debate.",
+              }
+            correct: true
+            info: { de: "Das ist kein Plan für eine neue Kirche.", en: "That is no plan for a new church." }
+          - text:
+              {
+                de: "Er stand 1521 vor dem Kaiser und verweigerte den Widerruf.",
+                en: "In 1521 he stood before the emperor and refused to recant.",
+              }
+            correct: false
+            info:
+              {
+                de: "Das zeigt, dass er bei seiner Lehre blieb. Es spricht eher für die Spaltung.",
+                en: "That shows that he stuck to his teaching. It speaks rather for the split.",
+              }
+          - text:
+              {
+                de: "Er wollte den Ablass kritisieren und die Kirche erneuern.",
+                en: "He wanted to criticise indulgences and renew the Church.",
+              }
+            correct: true
+            info: { de: "Erneuern ist etwas anderes als gründen.", en: "Renewing is something other than founding." }
+        explanation:
+          de: "Luther wollte erneuern. Die Spaltung kam aus dem Streit, aus Verboten und aus dem Eingreifen der Fürsten."
+          en: "Luther wanted to renew. The split came from the dispute, from bans and from the princes' intervention."

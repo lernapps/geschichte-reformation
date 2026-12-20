@@ -1,0 +1,239 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Westfälischer Friede
+  en: Peace of Westphalia
+description:
+  de: Was der Westfälische Friede von 1648 regelte und warum er als Friedensordnung für Europa gilt.
+  en: What the Peace of Westphalia of 1648 settled and why it counts as a peace order for Europe.
+competencies: [westfaelischer-friede]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Verhandeln statt kämpfen
+      en: Negotiating instead of fighting
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Wie kann man einen Krieg um den Glauben beenden?**
+
+            Nach dieser Seite kannst du erklären, was der Westfälische Friede 1648 regelte und warum er als Friedensordnung gilt. Du kennst die Folgen des Krieges.
+
+            Anna hört 1648 die Glocken läuten. In Münster und Osnabrück haben Gesandte von Kaiser, Fürsten, Frankreich und Schweden jahrelang verhandelt. Der Krieg ist aus.
+          en: |
+            **Key question: How can a war about faith be ended?**
+
+            After this page you can explain what the Peace of Westphalia settled in 1648 and why it counts as a peace order. You know the effects of the war.
+
+            Anna hears the bells ring in 1648. In Münster and Osnabrück envoys of the emperor, princes, France and Sweden negotiated for years. The war is over.
+  - type: section
+    id: erklaerung
+    title:
+      de: Was der Friede regelte
+      en: What the peace settled
+    blocks:
+      - type: text
+        text:
+          de: |
+            Der **Westfälische Friede** regelte vor allem:
+
+            - **Glaube:** Katholiken, Lutheraner und Reformierte haben im Reich gleiche Rechte. Als Maßstab dient der Stand von 1624. Wer damals zu einer Kirche gehörte, durfte dabei bleiben.
+            - **Macht:** Die Fürsten im Reich behalten ihre Rechte. Die Macht des Kaisers wird kleiner.
+            - **Gebiete:** Schweden bekommt Vorpommern, Frankreich Teile des Elsass. Die Niederlande und die Schweiz gelten als eigene Staaten.
+
+            Der Friede gilt als **Friedensordnung**, weil Staaten ihre Streitigkeiten danach öfter auf Konferenzen klärten. Er beendete aber nicht jeden Streit in Europa.
+          en: |
+            The **Peace of Westphalia** settled mainly:
+
+            - **Faith:** Catholics, Lutherans and Reformed have equal rights in the Empire. The yardstick is the state of 1624. Whoever then belonged to a church could stay with it.
+            - **Power:** The princes in the Empire keep their rights. The emperor's power gets smaller.
+            - **Territory:** Sweden gets Western Pomerania, France parts of Alsace. The Netherlands and Switzerland count as states of their own.
+
+            The peace counts as a **peace order** because states afterwards settled their disputes more often at conferences. But it did not end every dispute in Europe.
+      - type: vue-component
+        component: KarteAnzeige
+        props:
+          grundkarte: { data: europa-grundkarte }
+          gebiete: { data: konfessionen-gebiete }
+          orte: { data: orte }
+          start: s1648
+          staende:
+            - id: s1618
+              name: { de: "1618", en: "1618" }
+              gebiete:
+                [
+                  sachsen-luth,
+                  brandenburg-luth,
+                  norddeutschland-luth,
+                  hessen-gem,
+                  rheinland-kath,
+                  pfalz-ref,
+                  wuerttemberg-luth,
+                  bayern-kath,
+                  oesterreich-kath,
+                  boehmen-gem,
+                  schweiz-ref,
+                  niederlande-ref,
+                ]
+              orte: [muenster, osnabrueck]
+              satz: { de: "1618: Der Krieg beginnt.", en: "1618: The war begins." }
+              ausschnitt: { west: 3, ost: 19, sued: 45.5, nord: 55 }
+            - id: s1648
+              name: { de: "1648", en: "1648" }
+              gebiete:
+                [
+                  sachsen-luth,
+                  brandenburg-luth,
+                  norddeutschland-luth,
+                  hessen-gem,
+                  rheinland-kath,
+                  pfalz-ref,
+                  wuerttemberg-luth,
+                  bayern-kath,
+                  oesterreich-kath,
+                  boehmen-kath,
+                  schweiz-ref,
+                  niederlande-ref,
+                  elsass-fr,
+                  vorpommern-schw,
+                ]
+              orte: [muenster, osnabrueck]
+              satz:
+                {
+                  de: "1648: Böhmen ist wieder katholisch. Frankreich hat Teile des Elsass, Schweden Vorpommern.",
+                  en: "1648: Bohemia is Catholic again. France has parts of Alsace, Sweden Western Pomerania.",
+                }
+              ausschnitt: { west: 3, ost: 19, sued: 45.5, nord: 55 }
+          texte:
+            staende: { de: "Stand der Karte", en: "Stage of the map" }
+            gebiete: { de: "Gebiete:", en: "Areas:" }
+            orte: { de: "Orte:", en: "Places:" }
+            neu: { de: "neu", en: "new" }
+            neuLegende: { de: "Neu:", en: "New:" }
+            schmal:
+              {
+                de: "Die Kürzel stehen in der Karte, die Namen in der Liste.",
+                en: "The letters are in the map, the names in the list.",
+              }
+            karte: { de: "Karte des Reiches 1648.", en: "Map of the Empire in 1648." }
+        nojs:
+          de: "Karte des Reiches: 1648 ist Böhmen wieder katholisch, Frankreich hat Teile des Elsass und Schweden Vorpommern. Münster und Osnabrück sind die Orte der Verhandlungen."
+          en: "Map of the Empire: in 1648 Bohemia is Catholic again, France has parts of Alsace and Sweden Western Pomerania. Münster and Osnabrück are the places of the negotiations."
+  - type: section
+    id: quelle
+    title:
+      de: Eine Regel im Friedensvertrag
+      en: A rule in the peace treaty
+    blocks:
+      - type: quote
+        text:
+          de: "Katholiken, Lutheraner und Reformierte sollen im Reich gleiche Rechte haben. Niemand darf wegen seiner Religion benachteiligt werden."
+          en: "Catholics, Lutherans and Reformed shall have equal rights in the Empire. No one may be disadvantaged because of religion."
+        origin:
+          author: { de: "Gesandte in Münster und Osnabrück", en: "Envoys in Münster and Osnabrück" }
+          work: { de: "Friedensvertrag von Osnabrück, Artikel 5", en: "Treaty of Osnabrück, article 5" }
+          year: 1648
+        source:
+          de: "eigene Nacherzählung nach dem Original, nicht wörtlich"
+          en: "own retelling after the original, not word for word"
+        licence: CC0-1.0
+      - type: table
+        caption:
+          de: Quellenkärtchen zum Friedensvertrag
+          en: Source card for the peace treaty
+        header:
+          - { de: Frage, en: Question }
+          - { de: Antwort, en: Answer }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - { de: "Ein Vertrag mit Regeln für Glaube und Macht", en: "A treaty with rules for faith and power" }
+          - - { de: "Wer?", en: "Who?" }
+            - {
+                de: "Gesandte des Kaisers, der Fürsten, Frankreichs und Schwedens",
+                en: "Envoys of the emperor, the princes, France and Sweden",
+              }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "1648", en: "1648" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - {
+                de: "Für alle, die im Reich lebten, und für die Mächte Europas",
+                en: "For everyone who lived in the Empire and for the powers of Europe",
+              }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Man wollte den Krieg beenden und neue verhindern.",
+                en: "People wanted to end the war and prevent new ones.",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Unintentional or intentional?" }
+            - {
+                de: "Tradition: Er wurde absichtlich als Vertrag aufgeschrieben.",
+                en: "Intentional: It was written down on purpose as a treaty.",
+              }
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: single-choice
+        id: glaube-friede
+        text:
+          de: "Wer hatte nach dem Westfälischen Frieden im Reich gleiche Rechte?"
+          en: "Who had equal rights in the Empire after the Peace of Westphalia?"
+        options:
+          - text: { de: "Katholiken, Lutheraner und Reformierte", en: "Catholics, Lutherans and Reformed" }
+            correct: true
+            info: { de: "Die Reformierten kamen neu dazu.", en: "The Reformed were new." }
+          - text: { de: "Nur Katholiken und Lutheraner", en: "Only Catholics and Lutherans" }
+            correct: false
+            info: { de: "Das galt 1555.", en: "That was the rule in 1555." }
+          - text: { de: "Nur Katholiken", en: "Only Catholics" }
+            correct: false
+            info: { de: "Die Konfessionen blieben gleichberechtigt.", en: "The denominations stayed equal." }
+        explanation:
+          de: "1648 gehörte zu den Rechten der Frieden auch die reformierte Konfession."
+          en: "In 1648 the Reformed denomination was also covered by the rights."
+      - type: multiple-choice
+        id: gebiete-friede
+        text:
+          de: "Was änderte sich 1648 bei den Gebieten? Wähle alle."
+          en: "What changed for territories in 1648? Choose all."
+        options:
+          - text: { de: "Schweden bekam Vorpommern.", en: "Sweden got Western Pomerania." }
+            correct: true
+            info: { de: "So kam Schweden ins Reich.", en: "That is how Sweden got a place in the Empire." }
+          - text: { de: "Frankreich bekam Teile des Elsass.", en: "France got parts of Alsace." }
+            correct: true
+            info: { de: "Das war ein Gewinn für Frankreich.", en: "That was a gain for France." }
+          - text: { de: "Der Kaiser bekam ganz Europa.", en: "The emperor got the whole of Europe." }
+            correct: false
+            info: { de: "Seine Macht wurde kleiner.", en: "His power became smaller." }
+        explanation:
+          de: "Die Mächte von außen gewannen Land und Einfluss."
+          en: "The outside powers gained land and influence."
+      - type: ordering
+        id: friede-reihenfolge
+        text:
+          de: "Ordne die Glaubensregeln nach ihrer Zeit."
+          en: "Put the faith rules in order of time."
+        items:
+          - { de: "Der Kaiser verbietet Luthers Lehre.", en: "The emperor bans Luther's teaching." }
+          - {
+              de: "Der Landesherr wählt zwischen katholisch und lutherisch.",
+              en: "The ruler chooses between Catholic and Lutheran.",
+            }
+          - { de: "Auch die Reformierten haben gleiche Rechte.", en: "The Reformed also have equal rights." }
+        explanation:
+          de: "Vom Verbot über die Wahl des Fürsten zu mehr Gleichheit."
+          en: "From the ban through the prince's choice to more equality."
+      - type: true-false
+        id: urteil-friede
+        text:
+          de: "Der Westfälische Friede brachte allen Menschen im Reich Religionsfreiheit."
+          en: "The Peace of Westphalia brought religious freedom to all people in the Empire."
+        answer: false
+        explanation:
+          de: "Falsch. Er schützte die drei Konfessionen, aber nicht alle Menschen. Freie Wahl des Glaubens kam viel später."
+          en: "False. It protected the three denominations, but not all people. Free choice of faith came much later."

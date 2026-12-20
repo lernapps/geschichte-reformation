@@ -1,0 +1,84 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das brauchst du hier
+  en: What you need here
+description:
+  de: Der Zeitstrahl und eine Sache, die du für Krieg und Angst schon können solltest.
+  en: The timeline and one thing you should already know for war and fear.
+recap: geschichte/pest
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Wo wir in der Zeit sind
+      en: Where we are in time
+    blocks:
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt: { von: 1618, bis: 1648, name: { de: "Dreißigjähriger Krieg", en: "Thirty Years' War" } }
+          frueher:
+            - { name: { de: Rom, en: Rome }, jahr: 476 }
+            - { name: { de: Frankenreich, en: Frankish Empire }, jahr: 800 }
+            - { name: { de: Neue Welten, en: New worlds }, jahr: 1492 }
+          texte:
+            massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: big timeline" }
+            kaestchen: { de: "", en: "" }
+            satz:
+              {
+                de: "Zeitstrahl: Der Dreißigjährige Krieg von 1618 bis 1648, in der Neuzeit, nach Rom, Frankenreich und Neuen Welten.",
+                en: "Timeline: the Thirty Years' War from 1618 to 1648, in modern times, after Rome, the Frankish Empire and the new worlds.",
+              }
+            ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
+            antike: { de: "Antike", en: "Ancient times" }
+            mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
+            neuzeit: { de: "Neuzeit", en: "Modern times" }
+            schrift: { de: "ca. 3000 v. Chr.", en: "about 3000 BC" }
+            christi: { de: "Christi Geburt", en: "Birth of Christ" }
+            heute: { de: "heute", en: "today" }
+            vChr: { de: "v. Chr.", en: "BC" }
+            ereignisse: { de: "Eingetragen:", en: "Marked:" }
+            davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
+        nojs:
+          de: "Zeitstrahl: Der Dreißigjährige Krieg von 1618 bis 1648, in der Neuzeit, nach Rom, Frankenreich und Neuen Welten."
+          en: "Timeline: the Thirty Years' War from 1618 to 1648, in modern times, after Rome, the Frankish Empire and the new worlds."
+      - type: text
+        text:
+          de: |
+            **Leitfrage dieses Kapitels: Wie wurde aus einem Streit um den Glauben ein Krieg, und wie führt Angst zu Verfolgung?**
+
+            Kannst du das schon?
+
+            - **Pest im 14. Jahrhundert:** Ich kann erklären, wie die Pest im 14. Jahrhundert die Menschen in Europa traf und warum sie Sündenböcke suchten.
+          en: |
+            **Key question of this chapter: How did a dispute about faith become a war, and how does fear lead to persecution?**
+
+            Can you do this already?
+
+            - **The Black Death:** I can explain how the Black Death in the 14th century hit people in Europe and why they looked for scapegoats.
+      - type: self-test
+        question:
+          de: "Was ist ein Sündenbock?"
+          en: "What is a scapegoat?"
+        options:
+          - text:
+              {
+                de: "Jemand, dem man die Schuld für ein Unglück gibt, obwohl er nichts dafür kann",
+                en: "Someone who is blamed for a misfortune although he is not to blame",
+              }
+            correct: true
+            info:
+              {
+                de: "So wurden bei der Pest oft Minderheiten beschuldigt.",
+                en: "That is how minorities were often accused during the plague.",
+              }
+          - text: { de: "Ein Tier, das man opfert", en: "An animal that is sacrificed" }
+            correct: false
+            info:
+              {
+                de: "Das Wort kommt daher, bedeutet heute aber etwas anderes.",
+                en: "The word comes from that, but means something else today.",
+              }
+        right: { de: "Genau.", en: "Right." }
+        wrong: { de: "Nicht ganz. Lies die Antwort genau.", en: "Not quite. Read the answer again." }

@@ -1,0 +1,269 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Augsburger Religionsfriede
+  en: Peace of Augsburg
+description:
+  de: Wie Kaiser Karl V. auf die Reformation reagierte und was der Augsburger Religionsfriede von 1555 regelte.
+  en: How Emperor Charles V reacted to the Reformation and what the Peace of Augsburg of 1555 settled.
+competencies: [augsburger-religionsfriede]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Wer entscheidet, was geglaubt wird?
+      en: Who decides what is believed?
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Wer sollte im Reich über den Glauben entscheiden?**
+
+            Nach dieser Seite kannst du erklären, wie der Kaiser auf die Reformation reagierte und was der Religionsfriede von 1555 regelte. Du kennst die Macht der Fürsten und die Konfessionen aus dem Kapitel davor.
+
+            Hans, der erfundene Bauer aus Thüringen, fragt sich 1555: Muss ich glauben, was mein Landesherr glaubt?
+          en: |
+            **Key question: Who should decide about faith in the Empire?**
+
+            After this page you can explain how the emperor reacted to the Reformation and what the religious peace of 1555 settled. You know the power of the princes and the denominations from the chapter before.
+
+            Hans, the invented farmer from Thuringia, asks himself in 1555: Do I have to believe what my ruler believes?
+  - type: section
+    id: erklaerung
+    title:
+      de: Krieg, dann Frieden
+      en: War, then peace
+    blocks:
+      - type: text
+        text:
+          de: |
+            Kaiser Karl V. war katholisch. Er wollte die Einheit der Kirche und kämpfte gegen die Fürsten, die Luthers Lehre eingeführt hatten. Diese Fürsten schlossen sich zum Schmalkaldischen Bund zusammen. Der Kaiser siegte 1547, aber die Fürsten wehrten sich 1552 erneut. Der Kaiser war müde und gab nach.
+
+            1555 einigten sich Kaiser, Fürsten und Städte auf dem Reichstag in Augsburg. Der **Augsburger Religionsfriede** regelte: Jeder Landesherr darf zwischen katholisch und lutherisch wählen. Seine Untertanen müssen mitgehen oder auswandern. Später fasste man das so zusammen: **Wessen Land, dessen Religion.** Die reformierte Richtung schloss der Friede nicht ein.
+          en: |
+            Emperor Charles V was Catholic. He wanted the unity of the Church and fought the princes who had introduced Luther's teaching. These princes formed the Schmalkaldic League. The emperor won in 1547, but the princes resisted again in 1552. The emperor was tired and gave in.
+
+            In 1555 emperor, princes and towns agreed at the Diet in Augsburg. The **Peace of Augsburg** settled: every ruler may choose between Catholic and Lutheran. His subjects must go along or emigrate. Later this was summed up: **whose land, his religion.** The peace did not include the Reformed branch.
+      - type: definition
+        term: { de: Landesherr, en: Ruler of a territory }
+        explanation:
+          de: Der Fürst, der ein Gebiet im Reich regiert.
+          en: The prince who governs a territory in the Empire.
+  - type: section
+    id: quelle
+    title:
+      de: Die Regel in der Quelle
+      en: The rule in the source
+    blocks:
+      - type: quote
+        text:
+          de: "Wer wegen seiner Religion mit Frau und Kindern wegziehen will, dem soll das nicht verwehrt werden. Er soll sein Hab und Gut zu Geld machen dürfen."
+          en: "Whoever wants to move away because of his religion with wife and children shall not be prevented. He shall be allowed to turn his belongings into money."
+        origin:
+          author: { de: "Reichstag zu Augsburg", en: "Diet of Augsburg" }
+          work: { de: "Augsburger Reichs- und Religionsfrieden, Paragraf 24", en: "Peace of Augsburg, section 24" }
+          year: 1555
+        source:
+          de: "eigene Nacherzählung nach dem Original, nicht wörtlich"
+          en: "own retelling after the original, not word for word"
+        licence: CC0-1.0
+      - type: table
+        caption:
+          de: Quellenkärtchen zum Religionsfrieden
+          en: Source card for the religious peace
+        header:
+          - { de: Frage, en: Question }
+          - { de: Antwort, en: Answer }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - {
+                de: "Ein Vertrag mit Regeln für den Glauben im Reich",
+                en: "A treaty with rules for faith in the Empire",
+              }
+          - - { de: "Wer?", en: "Who?" }
+            - { de: "Kaiser, Fürsten und Städte auf dem Reichstag", en: "Emperor, princes and towns at the Diet" }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "1555, in Augsburg", en: "1555, in Augsburg" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - {
+                de: "Für alle im Reich, vor allem Fürsten und Untertanen",
+                en: "For everyone in the Empire, above all princes and subjects",
+              }
+          - - { de: "Warum?", en: "Why?" }
+            - { de: "Man wollte weitere Kriege vermeiden.", en: "People wanted to avoid more wars." }
+          - - { de: "Überrest oder Tradition?", en: "Unintentional or intentional?" }
+            - {
+                de: "Tradition: Er wurde absichtlich als Gesetz festgehalten.",
+                en: "Intentional: It was written down on purpose as law.",
+              }
+      - type: text
+        text:
+          de: |
+            **Die Karte:** Wähle den Stand. Neue Gebiete haben einen dicken Rand.
+          en: |
+            **The map:** Choose the stage. New areas have a thick border.
+      - type: vue-component
+        component: KarteAnzeige
+        props:
+          grundkarte: { data: europa-grundkarte }
+          gebiete: { data: konfessionen-gebiete }
+          orte: { data: orte }
+          start: s1555
+          staende:
+            - id: s1530
+              name: { de: "1530", en: "1530" }
+              gebiete:
+                [
+                  sachsen-luth,
+                  brandenburg-kath,
+                  norddeutschland-luth,
+                  hessen-luth,
+                  rheinland-kath,
+                  pfalz-kath,
+                  wuerttemberg-kath,
+                  bayern-kath,
+                  oesterreich-kath,
+                  boehmen-kath,
+                  schweiz-ref,
+                ]
+              orte: [wittenberg, augsburg]
+              satz:
+                {
+                  de: "1530: Der Norden und die Mitte sind lutherisch, Süden und Westen katholisch.",
+                  en: "1530: The north and the middle are Lutheran, the south and west Catholic.",
+                }
+              ausschnitt: { west: 3, ost: 19, sued: 45.5, nord: 55 }
+            - id: s1555
+              name: { de: "1555", en: "1555" }
+              gebiete:
+                [
+                  sachsen-luth,
+                  brandenburg-luth,
+                  norddeutschland-luth,
+                  hessen-luth,
+                  rheinland-kath,
+                  pfalz-luth,
+                  wuerttemberg-luth,
+                  bayern-kath,
+                  oesterreich-kath,
+                  boehmen-gem,
+                  schweiz-ref,
+                ]
+              orte: [wittenberg, augsburg]
+              satz:
+                {
+                  de: "1555: Brandenburg, die Pfalz und Württemberg sind lutherisch geworden. Böhmen ist gemischt.",
+                  en: "1555: Brandenburg, the Palatinate and Württemberg have become Lutheran. Bohemia is mixed.",
+                }
+              ausschnitt: { west: 3, ost: 19, sued: 45.5, nord: 55 }
+          texte:
+            staende: { de: "Stand der Karte", en: "Stage of the map" }
+            gebiete: { de: "Gebiete:", en: "Areas:" }
+            orte: { de: "Orte:", en: "Places:" }
+            neu: { de: "neu", en: "new" }
+            neuLegende: { de: "Neu:", en: "New:" }
+            schmal:
+              {
+                de: "Die Kürzel stehen in der Karte, die Namen in der Liste.",
+                en: "The letters are in the map, the names in the list.",
+              }
+            karte: { de: "Konfessionskarte des Reiches 1555.", en: "Map of the denominations in the Empire in 1555." }
+        nojs:
+          de: "Karte des Reiches 1555: Sachsen mit Thüringen, Brandenburg, Norddeutschland, Hessen, die Pfalz und Württemberg sind lutherisch. Bayern, Österreich und die geistlichen Fürstentümer am Rhein sind katholisch, Böhmen ist gemischt."
+          en: "Map of the Empire in 1555: Saxony with Thuringia, Brandenburg, Northern Germany, Hesse, the Palatinate and Württemberg are Lutheran. Bavaria, Austria and the church states on the Rhine are Catholic, Bohemia is mixed."
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: single-choice
+        id: friede-regel
+        text:
+          de: "Was regelte der Augsburger Religionsfriede?"
+          en: "What did the Peace of Augsburg settle?"
+        options:
+          - text:
+              {
+                de: "Der Landesherr wählt die Konfession, die Untertanen folgen oder wandern aus.",
+                en: "The ruler chooses the denomination, the subjects follow or emigrate.",
+              }
+            correct: true
+            info:
+              {
+                de: "Das ist der Grundsatz „Wessen Land, dessen Religion“.",
+                en: "That is the principle 'whose land, his religion'.",
+              }
+          - text: { de: "Jeder Mensch darf frei seinen Glauben wählen.", en: "Everyone may freely choose their faith." }
+            correct: false
+            info:
+              {
+                de: "Die Freiheit galt für den Fürsten, nicht für die Untertanen.",
+                en: "The freedom was the prince's, not the subjects'.",
+              }
+          - text: { de: "Das Reich wird wieder ganz katholisch.", en: "The Empire becomes fully Catholic again." }
+            correct: false
+            info: { de: "Der Friede erlaubte zwei Konfessionen.", en: "The peace allowed two denominations." }
+        explanation:
+          de: "Der Fürst entschied, nicht der einzelne Mensch."
+          en: "The prince decided, not the individual."
+      - type: true-false
+        id: reformierte
+        text:
+          de: "Die reformierte Richtung war 1555 im Frieden erlaubt."
+          en: "The Reformed branch was allowed in the peace in 1555."
+        answer: false
+        explanation:
+          de: "Falsch. Der Friede galt nur für katholisch und lutherisch. Das wurde später ein Streitpunkt."
+          en: "False. The peace applied only to Catholic and Lutheran. That later became a point of dispute."
+      - type: ordering
+        id: weg-zum-frieden
+        text:
+          de: "Ordne den Weg zum Frieden."
+          en: "Put the way to the peace in order."
+        items:
+          - { de: "Fürsten schließen den Schmalkaldischen Bund.", en: "Princes form the Schmalkaldic League." }
+          - { de: "Der Kaiser siegt über den Bund.", en: "The emperor defeats the League." }
+          - { de: "Die Fürsten wehren sich erneut.", en: "The princes resist again." }
+          - { de: "Der Reichstag in Augsburg regelt den Glauben.", en: "The Diet in Augsburg settles faith." }
+        explanation:
+          de: "Zwischen Krieg und Frieden vergingen nur wenige Jahre."
+          en: "Only a few years lay between war and peace."
+      - type: multiple-choice
+        id: urteil-bauern
+        text:
+          de: "Leitfrage des Kapitels: War die Reformation für die Bauern ein Gewinn? Welche Belege sprechen dagegen? Wähle alle."
+          en: "Key question of the chapter: Was the Reformation a gain for the farmers? Which pieces of evidence speak against it? Choose all."
+        options:
+          - text:
+              {
+                de: "Luther rief die Fürsten gegen den Aufstand auf.",
+                en: "Luther called on the princes against the uprising.",
+              }
+            correct: true
+            info:
+              {
+                de: "Die Bauern hatten damit keinen Fürsprecher im Glauben.",
+                en: "The farmers had no advocate in faith.",
+              }
+          - text:
+              {
+                de: "Der Religionsfriede band die Untertanen an den Glauben des Landesherrn.",
+                en: "The religious peace tied subjects to the faith of the ruler.",
+              }
+            correct: true
+            info:
+              {
+                de: "Die Bauern konnten ihre Konfession nicht wählen.",
+                en: "Farmers could not choose their denomination.",
+              }
+          - text:
+              {
+                de: "Die Bauern bekamen 1525 alle Forderungen erfüllt.",
+                en: "The farmers got all their demands met in 1525.",
+              }
+            correct: false
+            info: { de: "Der Aufstand wurde niedergeschlagen.", en: "The uprising was put down." }
+        explanation:
+          de: "Für die Bauern brachte die Reformation vor allem neue Hoffnung, aber kaum mehr Freiheit."
+          en: "For the farmers the Reformation brought mainly new hope, but hardly more freedom."

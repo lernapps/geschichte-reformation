@@ -1,0 +1,216 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Ursachen des Dreißigjährigen Krieges
+  en: Causes of the Thirty Years' War
+description:
+  de: Die religiösen und politischen Ursachen des Dreißigjährigen Krieges.
+  en: The religious and political causes of the Thirty Years' War.
+competencies: [dreissigjaehriger-krieg]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Ein Fenster in Prag
+      en: A window in Prague
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Wie wurde aus einem Streit um den Glauben ein Krieg?**
+
+            Nach dieser Seite kannst du erklären, welche religiösen und politischen Ursachen den Dreißigjährigen Krieg auslösten. Du kennst den Religionsfrieden von 1555.
+
+            Am 23. Mai 1618 werfen protestantische Adlige in Prag zwei Statthalter des katholischen Kaisers und einen Schreiber aus dem Fenster der Burg. Alle drei überleben. Der Streit ist nun offen. Hans, der erfundene Bauer aus Thüringen, hört die Nachricht Wochen später. Er ahnt nicht, wie lange es dauern wird.
+          en: |
+            **Key question: How did a dispute about faith become a war?**
+
+            After this page you can explain which religious and political causes triggered the Thirty Years' War. You know the religious peace of 1555.
+
+            On 23 May 1618 Protestant nobles in Prague throw two governors of the Catholic emperor and a clerk out of a window of the castle. All three survive. The dispute is now open. Hans, the invented farmer from Thuringia, hears the news weeks later. He does not guess how long it will last.
+  - type: section
+    id: erklaerung
+    title:
+      de: Glaube und Macht
+      en: Faith and power
+    blocks:
+      - type: text
+        text:
+          de: |
+            Der Frieden von 1555 hielt, aber er hatte Lücken. Die reformierte Richtung war nicht anerkannt, doch die Pfalz und andere Gebiete wurden reformiert. Katholische Fürsten wollten Gebiete zurückgewinnen. Bis 1618 gab es deshalb zwei Bündnisse: die protestantische **Union** und die katholische **Liga**.
+
+            Dazu kam Politik. Die Habsburger, die Kaiser, wollten im Reich mehr Macht. Fürsten wollten ihre Rechte behalten. Frankreich, Schweden und andere fürchteten oder nutzten die Macht der Habsburger. So wurde ein Streit in Böhmen zu einem Krieg, der das ganze Reich erfasste.
+          en: |
+            The peace of 1555 held, but it had gaps. The Reformed branch was not recognised, yet the Palatinate and other areas became Reformed. Catholic princes wanted to win areas back. By 1618 there were therefore two alliances: the Protestant **Union** and the Catholic **League**.
+
+            Politics came on top. The Habsburgs, the emperors, wanted more power in the Empire. Princes wanted to keep their rights. France, Sweden and others feared or used Habsburg power. So a dispute in Bohemia became a war that gripped the whole Empire.
+      - type: vue-component
+        component: KarteAnzeige
+        props:
+          grundkarte: { data: europa-grundkarte }
+          gebiete: { data: konfessionen-gebiete }
+          orte: { data: orte }
+          start: s1618
+          staende:
+            - id: s1555
+              name: { de: "1555", en: "1555" }
+              gebiete:
+                [
+                  sachsen-luth,
+                  brandenburg-luth,
+                  norddeutschland-luth,
+                  hessen-luth,
+                  rheinland-kath,
+                  pfalz-luth,
+                  wuerttemberg-luth,
+                  bayern-kath,
+                  oesterreich-kath,
+                  boehmen-gem,
+                  schweiz-ref,
+                ]
+              orte: [prag]
+              satz:
+                {
+                  de: "1555: Der Religionsfriede gilt für katholisch und lutherisch.",
+                  en: "1555: The religious peace applies to Catholic and Lutheran.",
+                }
+              ausschnitt: { west: 3, ost: 19, sued: 45.5, nord: 55 }
+            - id: s1618
+              name: { de: "1618", en: "1618" }
+              gebiete:
+                [
+                  sachsen-luth,
+                  brandenburg-luth,
+                  norddeutschland-luth,
+                  hessen-gem,
+                  rheinland-kath,
+                  pfalz-ref,
+                  wuerttemberg-luth,
+                  bayern-kath,
+                  oesterreich-kath,
+                  boehmen-gem,
+                  schweiz-ref,
+                  niederlande-ref,
+                ]
+              orte: [prag]
+              satz:
+                {
+                  de: "1618: Die Pfalz ist reformiert und Hessen gemischt. In Böhmen beginnt der Streit.",
+                  en: "1618: The Palatinate is Reformed and Hesse mixed. The dispute begins in Bohemia.",
+                }
+              ausschnitt: { west: 3, ost: 19, sued: 45.5, nord: 55 }
+          texte:
+            staende: { de: "Stand der Karte", en: "Stage of the map" }
+            gebiete: { de: "Gebiete:", en: "Areas:" }
+            orte: { de: "Orte:", en: "Places:" }
+            neu: { de: "neu", en: "new" }
+            neuLegende: { de: "Neu:", en: "New:" }
+            schmal:
+              {
+                de: "Die Kürzel stehen in der Karte, die Namen in der Liste.",
+                en: "The letters are in the map, the names in the list.",
+              }
+            karte: { de: "Konfessionskarte des Reiches 1618.", en: "Map of the denominations in the Empire in 1618." }
+        nojs:
+          de: "Karte des Reiches: 1555 gelten katholisch und lutherisch, 1618 ist die Pfalz reformiert, Hessen gemischt und Böhmen gemischt."
+          en: "Map of the Empire: in 1555 Catholic and Lutheran apply, by 1618 the Palatinate is Reformed, Hesse mixed and Bohemia mixed."
+      - type: definition
+        term: { de: Liga, en: League }
+        explanation:
+          de: Ein Bündnis katholischer Fürsten, 1609 gegründet.
+          en: An alliance of Catholic princes founded in 1609.
+  - type: section
+    id: quelle
+    title:
+      de: Die Quelle zum Fenstersturz
+      en: The source on the defenestration
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Darstellung** (Schulbuchtext, eigener Text): Der Prager Fenstersturz war die Tat einer Gruppe, die sich gegen den Kaiser stellte. Er gilt als Beginn des Krieges. Wir kennen den Ablauf aus Berichten, die Zeitgenossen schrieben.
+          en: |
+            **Account** (textbook text, own text): The defenestration of Prague was the act of a group that opposed the emperor. It is seen as the beginning of the war. We know the course from reports that contemporaries wrote.
+      - type: table
+        caption:
+          de: Quellenkärtchen zu einem Bericht über den Fenstersturz
+          en: Source card for a report on the defenestration
+        header:
+          - { de: Frage, en: Question }
+          - { de: Antwort, en: Answer }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - { de: "Ein Bericht über den Sturz aus dem Fenster", en: "A report on the fall from the window" }
+          - - { de: "Wer?", en: "Who?" }
+            - { de: "Ein Augenzeuge oder ein Anhänger einer Seite", en: "An eyewitness or a follower of one side" }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "Kurz nach dem 23. Mai 1618", en: "Soon after 23 May 1618" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - { de: "Für Leser, die die eigene Seite stützen sollten", en: "For readers who were to support one side" }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Jede Seite wollte die Tat anders erklären.",
+                en: "Each side wanted to explain the deed differently.",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Unintentional or intentional?" }
+            - { de: "Tradition: Berichte wollen etwas erzählen.", en: "Intentional: Reports want to tell something." }
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: multiple-choice
+        id: ursachen-waehlen
+        text:
+          de: "Welche Ursachen hatte der Krieg? Wähle alle."
+          en: "What causes did the war have? Choose all."
+        options:
+          - text: { de: "Die Lücken des Religionsfriedens", en: "The gaps of the religious peace" }
+            correct: true
+            info: { de: "Die Reformierten waren nicht anerkannt.", en: "The Reformed were not recognised." }
+          - text: { de: "Der Wunsch der Habsburger nach mehr Macht", en: "The Habsburgs' wish for more power" }
+            correct: true
+            info: { de: "Das ist eine politische Ursache.", en: "That is a political cause." }
+          - text: { de: "Ein Streit um Handelswege nach Amerika", en: "A dispute about trade routes to America" }
+            correct: false
+            info: { de: "Das war nicht der Anlass.", en: "That was not the occasion." }
+        explanation:
+          de: "Glaube und Macht gehörten zusammen."
+          en: "Faith and power belonged together."
+      - type: matching
+        id: buendnisse
+        text:
+          de: "Ordne zu."
+          en: "Match."
+        pairs:
+          - left: { de: Union, en: Union }
+            right: { de: "protestantisches Bündnis", en: "Protestant alliance" }
+          - left: { de: Liga, en: League }
+            right: { de: "katholisches Bündnis", en: "Catholic alliance" }
+        explanation:
+          de: "Zwei Bündnisse standen sich 1618 gegenüber."
+          en: "Two alliances faced each other in 1618."
+      - type: true-false
+        id: fenstersturz
+        text:
+          de: "Der Prager Fenstersturz war allein die Ursache des Krieges."
+          en: "The defenestration of Prague alone was the cause of the war."
+        answer: false
+        explanation:
+          de: "Falsch. Er war der Anlass. Die Ursachen lagen im Streit um Glauben und Macht."
+          en: "False. It was the occasion. The causes lay in the dispute about faith and power."
+      - type: number
+        id: jahre-seit-frieden
+        text:
+          de: "Wie viele Jahre liegen zwischen dem Religionsfrieden (1555) und dem Fenstersturz (1618)?"
+          en: "How many years lie between the religious peace (1555) and the defenestration (1618)?"
+        answer: 63
+        tolerance: 0
+        unit: { de: Jahre, en: years }
+        mistakes:
+          - answer: 64
+            message: { de: "Du hast ein Jahr zu viel gezählt.", en: "You counted one year too many." }
+        explanation:
+          de: "1618 minus 1555 ergibt 63 Jahre."
+          en: "1618 minus 1555 makes 63 years."

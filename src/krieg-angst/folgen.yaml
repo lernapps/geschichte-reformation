@@ -1,0 +1,218 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Folgen des Dreißigjährigen Krieges
+  en: Effects of the Thirty Years' War
+description:
+  de: Was der Dreißigjährige Krieg für die Menschen bedeutete, zum Beispiel Hunger, Seuchen und Zerstörung.
+  en: What the Thirty Years' War meant for people, for example hunger, disease and destruction.
+competencies: [folgen-des-dreissigjaehrigen-krieges]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Ein Dorf wartet
+      en: A village waits
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Was bedeutete der Krieg für die Menschen?**
+
+            Nach dieser Seite kannst du beschreiben, was der Krieg für die Menschen bedeutete. Du kennst die Ursachen des Krieges von der Seite davor.
+
+            Hans lebt nicht mehr. Seine erfundene Enkelin Anna lebt in einem Dorf in Thüringen. Sie sitzt 1634 im Keller, während Soldaten im Dorf sind. Die Soldaten sind Söldner, bezahlte Kämpfer. Sie nehmen, was sie brauchen. Die Karte zeigt, welche Gebiete der Krieg besonders traf.
+          en: |
+            **Key question: What did the war mean for people?**
+
+            After this page you can describe what the war meant for people. You know the causes of the war from the page before.
+
+            Hans is no longer alive. His invented granddaughter Anna lives in a village in Thuringia. In 1634 she sits in the cellar while soldiers are in the village. The soldiers are mercenaries, paid fighters. They take what they need. The map shows which areas the war hit especially hard.
+      - type: vue-component
+        component: KarteAnzeige
+        props:
+          grundkarte: { data: europa-grundkarte }
+          gebiete: { data: krieg-gebiete }
+          orte: { data: orte }
+          start: schweden
+          staende:
+            - id: schweden
+              name: { de: "1630 bis 1632", en: "1630 to 1632" }
+              gebiete: [schwedenzug]
+              orte: [magdeburg, leipzig, luetzen]
+              satz:
+                {
+                  de: "1630 bis 1632: Das Heer der Schweden zieht von der Ostsee bis nach Bayern.",
+                  en: "1630 to 1632: The Swedish army moves from the Baltic to Bavaria.",
+                }
+              ausschnitt: { west: 3, ost: 19, sued: 45.5, nord: 55 }
+            - id: verluste
+              name: { de: "bis 1648", en: "to 1648" }
+              gebiete:
+                [
+                  schwedenzug,
+                  verlust-mecklenburg,
+                  verlust-pfalz,
+                  verlust-wuerttemberg,
+                  verlust-sachsen,
+                  verlust-brandenburg,
+                ]
+              orte: [magdeburg]
+              satz:
+                {
+                  de: "Bis 1648: Mecklenburg, die Pfalz, Württemberg, Sachsen und Brandenburg verlieren sehr viele Menschen.",
+                  en: "By 1648: Mecklenburg, the Palatinate, Württemberg, Saxony and Brandenburg lose very many people.",
+                }
+              ausschnitt: { west: 3, ost: 19, sued: 45.5, nord: 55 }
+          texte:
+            staende: { de: "Stand der Karte", en: "Stage of the map" }
+            gebiete: { de: "Gebiete:", en: "Areas:" }
+            orte: { de: "Orte:", en: "Places:" }
+            neu: { de: "neu", en: "new" }
+            neuLegende: { de: "Neu:", en: "New:" }
+            schmal:
+              {
+                de: "Die Kürzel stehen in der Karte, die Namen in der Liste.",
+                en: "The letters are in the map, the names in the list.",
+              }
+            karte: { de: "Karte des Krieges im Reich.", en: "Map of the war in the Empire." }
+        nojs:
+          de: "Karte: 1630 bis 1632 zieht das schwedische Heer von der Ostsee über Magdeburg und Leipzig bis nach Bayern. Bis 1648 verlieren Mecklenburg, die Pfalz, Württemberg, Sachsen und Brandenburg besonders viele Menschen."
+          en: "Map: in 1630 to 1632 the Swedish army moves from the Baltic via Magdeburg and Leipzig to Bavaria. By 1648 Mecklenburg, the Palatinate, Württemberg, Saxony and Brandenburg lose especially many people."
+  - type: section
+    id: quelle
+    title:
+      de: Eine Stimme aus der Zeit
+      en: A voice from the time
+    blocks:
+      - type: quote
+        text:
+          de: "Die Soldaten banden den Bauern die Hände, setzten ihm einen Trichter in den Mund und gossen ihm Jauche hinein, damit er sagte, wo sein Geld versteckt sei."
+          en: "The soldiers tied the farmer's hands, put a funnel in his mouth and poured liquid manure into him so that he would say where his money was hidden."
+        origin:
+          author: Hans Jakob Christoffel von Grimmelshausen
+          work: { de: "Der abenteuerliche Simplicissimus, erstes Buch", en: "Simplicissimus, book one" }
+          year: 1668
+        source:
+          de: "eigene Nacherzählung der Szene, nicht wörtlich"
+          en: "own retelling of the scene, not word for word"
+        licence: CC0-1.0
+      - type: table
+        caption:
+          de: Quellenkärtchen zum Simplicissimus
+          en: Source card for Simplicissimus
+        header:
+          - { de: Frage, en: Question }
+          - { de: Antwort, en: Answer }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - { de: "Eine Szene aus einem Roman über den Krieg", en: "A scene from a novel about the war" }
+          - - { de: "Wer?", en: "Who?" }
+            - {
+                de: "Grimmelshausen, der selbst als junger Mann Soldat war",
+                en: "Grimmelshausen, who was himself a soldier as a young man",
+              }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "1668, zwanzig Jahre nach dem Krieg", en: "1668, twenty years after the war" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - { de: "Für Leser, die unterhalten werden wollten", en: "For readers who wanted to be entertained" }
+          - - { de: "Warum?", en: "Why?" }
+            - { de: "Er wollte zeigen, wie grausam der Krieg war.", en: "He wanted to show how cruel the war was." }
+          - - { de: "Überrest oder Tradition?", en: "Unintentional or intentional?" }
+            - {
+                de: "Tradition: ein Roman, erfunden, aber nach Erfahrung geschrieben",
+                en: "Intentional: a novel, invented but written from experience",
+              }
+  - type: section
+    id: erklaerung
+    title:
+      de: Hunger, Seuchen, Zerstörung
+      en: Hunger, disease, destruction
+    blocks:
+      - type: text
+        text:
+          de: |
+            Die Heere waren groß und ohne feste Versorgung. Sie nahmen sich Essen, Vieh und Geld von den Dörfern. Wer nichts gab, wurde oft misshandelt. Äcker blieben unbestellt, die Ernte fiel aus. So kam der Hunger. Seuchen wie die Pest breiteten sich aus, weil Soldaten und Flüchtende sie weitertrugen.
+
+            Städte wurden erobert und geplündert. Magdeburg brannte 1631 fast ganz nieder, Tausende Menschen starben. Viele Dörfer wurden aufgegeben. Insgesamt starb im Reich etwa ein Drittel der Menschen, in manchen Gebieten viel mehr, in anderen weniger. Es dauerte Jahrzehnte, bis das Land sich erholte.
+          en: |
+            The armies were large and had no fixed supplies. They took food, cattle and money from the villages. Whoever gave nothing was often mistreated. Fields lay unploughed, the harvest failed. So hunger came. Diseases like the plague spread because soldiers and refugees carried them on.
+
+            Towns were conquered and plundered. Magdeburg burned down almost completely in 1631, thousands of people died. Many villages were abandoned. Altogether about a third of the people in the Empire died, in some areas far more, in others fewer. It took decades for the land to recover.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: multiple-choice
+        id: folgen-waehlen
+        text:
+          de: "Was traf die Menschen im Krieg? Wähle alle."
+          en: "What hit people in the war? Choose all."
+        options:
+          - text: { de: "Plünderung und Misshandlung durch Soldaten", en: "Plunder and mistreatment by soldiers" }
+            correct: true
+            info: { de: "Söldner nahmen sich, was sie brauchten.", en: "Mercenaries took what they needed." }
+          - text: { de: "Hunger durch ausgefallene Ernten", en: "Hunger because harvests failed" }
+            correct: true
+            info: { de: "Äcker blieben unbestellt.", en: "Fields were left unploughed." }
+          - text: { de: "Seuchen wie die Pest", en: "Diseases like the plague" }
+            correct: true
+            info: { de: "Soldaten und Flüchtende trugen sie weiter.", en: "Soldiers and refugees carried them on." }
+          - text: { de: "Mehr Wohlstand durch Handel", en: "More wealth through trade" }
+            correct: false
+            info: { de: "Der Krieg zerstörte Handel und Felder.", en: "The war destroyed trade and fields." }
+        explanation:
+          de: "Gewalt, Hunger und Seuchen hingen zusammen."
+          en: "Violence, hunger and disease were linked."
+      - type: single-choice
+        id: quelle-simplicissimus
+        text:
+          de: "Warum darf man Grimmelshausens Szene nicht als bloßen Bericht lesen?"
+          en: "Why must one not read Grimmelshausen's scene as a plain report?"
+        options:
+          - text:
+              {
+                de: "Es ist ein Roman, der nach Erfahrung geschrieben, aber erfunden ist.",
+                en: "It is a novel that was written from experience but invented.",
+              }
+            correct: true
+            info:
+              {
+                de: "Der Verfasser wollte zeigen, wie grausam der Krieg war.",
+                en: "The author wanted to show how cruel the war was.",
+              }
+          - text: { de: "Er schrieb es 1618 selbst.", en: "He wrote it himself in 1618." }
+            correct: false
+            info: { de: "Es erschien 1668.", en: "It appeared in 1668." }
+        explanation:
+          de: "Eine Quelle will etwas. Hier will sie die Grausamkeit zeigen."
+          en: "A source wants something. Here it wants to show the cruelty."
+      - type: ordering
+        id: weg-zum-hunger
+        text:
+          de: "Ordne die Kette der Folgen im Dorf."
+          en: "Put the chain of effects in the village in order."
+        items:
+          - {
+              de: "Söldner ziehen durch das Dorf und nehmen Vieh und Vorräte.",
+              en: "Mercenaries pass through the village and take cattle and supplies.",
+            }
+          - { de: "Die Bauern können ihre Äcker nicht bestellen.", en: "The farmers cannot work their fields." }
+          - { de: "Die Ernte fällt aus.", en: "The harvest fails." }
+          - { de: "Hunger und Seuchen breiten sich aus.", en: "Hunger and disease spread." }
+        explanation:
+          de: "Aus der Gewalt wurde Hunger, aus dem Hunger Krankheit."
+          en: "Violence became hunger, hunger became illness."
+      - type: number
+        id: dauer
+        text:
+          de: "Wie viele Jahre dauerte der Krieg von 1618 bis 1648?"
+          en: "How many years did the war last from 1618 to 1648?"
+        answer: 30
+        tolerance: 0
+        unit: { de: Jahre, en: years }
+        explanation:
+          de: "1648 minus 1618 ergibt 30 Jahre, daher der Name."
+          en: "1648 minus 1618 makes 30 years, hence the name."

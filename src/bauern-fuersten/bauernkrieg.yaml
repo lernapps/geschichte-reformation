@@ -1,0 +1,205 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Bauernkrieg 1525
+  en: The Peasants' War of 1525
+description:
+  de: Was die Bauern 1525 forderten und warum der Bauernkrieg scheiterte.
+  en: What the farmers demanded in 1525 and why the Peasants' War failed.
+competencies: [bauernkrieg]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Hans hört die Forderungen
+      en: Hans hears the demands
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Was wollten die Bauern, und stand Luther auf ihrer Seite?**
+
+            Nach dieser Seite kannst du erklären, was die Bauern 1525 forderten und warum ihr Aufstand scheiterte. Du kennst Luthers Lehre und die Grundherrschaft.
+
+            Hans, der erfundene Bauer aus Thüringen, hört im Frühjahr 1525: Im Süden stehen Bauern auf. Sie haben ihre Wünsche in zwölf Artikeln aufgeschrieben. Sie berufen sich auf die Bibel.
+          en: |
+            **Key question: What did the farmers want, and was Luther on their side?**
+
+            After this page you can explain what the farmers demanded in 1525 and why their uprising failed. You know Luther's teaching and manorialism.
+
+            Hans, the invented farmer from Thuringia, hears in spring 1525: in the south farmers are rising. They have written their wishes down in twelve articles. They refer to the Bible.
+  - type: section
+    id: quelle
+    title:
+      de: Zwei Quellen nebeneinander
+      en: Two sources side by side
+    blocks:
+      - type: quote
+        text:
+          de: "Bisher hielt man uns für Eigentum der Herren. Das ist zu beklagen. Denn Christus hat uns alle erlöst. Wir sind frei und wollen frei sein."
+          en: "Until now we were treated as the property of the lords. That is lamentable. For Christ has redeemed us all. We are free and want to be free."
+        origin:
+          author: { de: "Bauernhaufen von Oberschwaben", en: "Peasant bands of Upper Swabia" }
+          work: { de: "Die Zwölf Artikel, Artikel 3", en: "The Twelve Articles, article 3" }
+          year: 1525
+        source:
+          de: "eigene Nacherzählung nach dem Original, nicht wörtlich"
+          en: "own retelling after the original, not word for word"
+        licence: CC0-1.0
+      - type: quote
+        text:
+          de: "Ein Christenmensch ist ein freier Herr über alle Dinge und niemandem untertan. Ein Christenmensch ist ein dienstbarer Knecht aller Dinge und jedermann untertan."
+          en: "A Christian is a free lord over all things and subject to no one. A Christian is a dutiful servant of all things and subject to everyone."
+        origin:
+          author: Martin Luther
+          work: { de: "Von der Freiheit eines Christenmenschen", en: "On the Freedom of a Christian" }
+          year: 1520
+        source:
+          de: "eigene Übertragung ins heutige Deutsch, gekürzt"
+          en: "own rendering into modern German, shortened"
+        licence: CC0-1.0
+      - type: table
+        caption:
+          de: Quellenkärtchen zu den Zwölf Artikeln
+          en: Source card for the Twelve Articles
+        header:
+          - { de: Frage, en: Question }
+          - { de: Antwort, en: Answer }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - { de: "Forderungen in zwölf Punkten", en: "Demands in twelve points" }
+          - - { de: "Wer?", en: "Who?" }
+            - { de: "Bauern, geschrieben von Lotzer und Schappeler", en: "Farmers, written by Lotzer and Schappeler" }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "März 1525", en: "March 1525" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - { de: "Für Herren, Städte und andere Bauern", en: "For lords, towns and other farmers" }
+          - - { de: "Warum?", en: "Why?" }
+            - { de: "Die Bauern wollten ihre Lage ändern.", en: "The farmers wanted to change their situation." }
+          - - { de: "Überrest oder Tradition?", en: "Unintentional or intentional?" }
+            - { de: "Tradition", en: "Intentional" }
+      - type: table
+        caption:
+          de: Quellenkärtchen zu Luthers Schrift
+          en: Source card for Luther's writing
+        header:
+          - { de: Frage, en: Question }
+          - { de: Antwort, en: Answer }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - { de: "Eine Schrift über den Glauben", en: "A writing about faith" }
+          - - { de: "Wer?", en: "Who?" }
+            - { de: "Martin Luther", en: "Martin Luther" }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "1520", en: "1520" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - { de: "Für Christen, die lesen oder zuhören", en: "For Christians who read or listen" }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Luther wollte erklären, was christliche Freiheit ist.",
+                en: "Luther wanted to explain what Christian freedom is.",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Unintentional or intentional?" }
+            - { de: "Tradition", en: "Intentional" }
+  - type: section
+    id: erklaerung
+    title:
+      de: Was die Bauern wollten und was geschah
+      en: What the farmers wanted and what happened
+    blocks:
+      - type: text
+        text:
+          de: |
+            Die Bauern forderten: ihren Pfarrer selbst wählen, weniger Abgaben und Frondienste, ein Ende der Leibeigenschaft, Wald und Wasser für alle. Sie beriefen sich auf die Bibel. Die Herren lehnten ab. Der Aufstand breitete sich im Süden und in der Mitte aus, auch in Thüringen.
+
+            Luther schrieb erst, beide Seiten hätten Unrecht. Dann schrieb er, die Fürsten sollten die Aufständischen niederschlagen. Er nannte sie räuberische und mörderische Rotten (eigene Nacherzählung). Für ihn war christliche Freiheit eine Freiheit im Glauben. Er wollte keinen Aufruhr gegen die Obrigkeit.
+
+            Im Mai 1525 besiegten Fürsten bei Frankenhausen in Thüringen das Bauernheer. Zehntausende Bauern starben. Ihr Anführer Thomas Müntzer wurde hingerichtet. Die Lage der Bauern wurde danach oft schlechter.
+          en: |
+            The farmers demanded: to choose their own priest, fewer dues and labour services, an end to serfdom, forest and water for all. They referred to the Bible. The lords refused. The uprising spread in the south and in the middle, also in Thuringia.
+
+            Luther first wrote that both sides were in the wrong. Then he wrote that the princes should strike down the rebels. He called them robbing and murdering gangs (own retelling). For him Christian freedom was freedom in faith. He did not want rebellion against the authorities.
+
+            In May 1525 princes defeated the farmers' army at Frankenhausen in Thuringia. Tens of thousands of farmers died. Their leader Thomas Müntzer was executed. The farmers' situation often got worse afterwards.
+      - type: definition
+        term: { de: Leibeigenschaft, en: Serfdom }
+        explanation:
+          de: Ein Bauer gehört zum Land seines Herrn und darf nicht frei wegziehen.
+          en: A farmer belongs to his lord's land and may not move away freely.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: matching
+        id: perspektiven-bauern
+        text:
+          de: "Wer sagt das? Ordne zu."
+          en: "Who says this? Match."
+        pairs:
+          - left:
+              de: "Wir sind frei, denn Christus hat uns erlöst."
+              en: "We are free, for Christ has redeemed us."
+            right: { de: "Bauern (Zwölf Artikel)", en: "Farmers (Twelve Articles)" }
+          - left:
+              de: "Freiheit heißt Freiheit im Glauben, nicht Aufruhr."
+              en: "Freedom means freedom in faith, not rebellion."
+            right: { de: Luther, en: Luther }
+        explanation:
+          de: "Dasselbe Wort Freiheit meinte für die Bauern ein Leben ohne Zwang, für Luther eine Freiheit im Glauben."
+          en: "The same word freedom meant for the farmers a life without coercion, for Luther freedom in faith."
+      - type: multiple-choice
+        id: forderungen
+        text:
+          de: "Was forderten die Bauern 1525? Wähle alle."
+          en: "What did the farmers demand in 1525? Choose all."
+        options:
+          - text: { de: "Ihren Pfarrer selbst wählen", en: "To choose their own priest" }
+            correct: true
+            info: { de: "Das war Artikel 1.", en: "That was article 1." }
+          - text: { de: "Ein Ende der Leibeigenschaft", en: "An end to serfdom" }
+            correct: true
+            info: { de: "Das war Artikel 3.", en: "That was article 3." }
+          - text: { de: "Einen König abschaffen", en: "To abolish the king" }
+            correct: false
+            info: { de: "Das forderten sie nicht.", en: "They did not demand that." }
+        explanation:
+          de: "Die Bauern wollten ihre Lage verbessern, nicht die Ordnung umstürzen."
+          en: "The farmers wanted to improve their situation, not overthrow the order."
+      - type: true-false
+        id: luther-fuer-bauern
+        text:
+          de: "Luther rief die Fürsten auf, den Aufstand niederzuschlagen."
+          en: "Luther called on the princes to put the uprising down."
+        answer: true
+        explanation:
+          de: "Richtig. Er sah im Aufstand Aufruhr gegen die Obrigkeit."
+          en: "True. He saw rebellion against the authorities in the uprising."
+      - type: ordering
+        id: bauernkrieg-reihenfolge
+        text:
+          de: "Bringe die Ereignisse in die richtige Reihenfolge."
+          en: "Put the events in the right order."
+        items:
+          - { de: "Bauern schreiben ihre Forderungen auf.", en: "Farmers write down their demands." }
+          - { de: "Luther schreibt gegen die Aufständischen.", en: "Luther writes against the rebels." }
+          - { de: "Fürsten besiegen die Bauern bei Frankenhausen.", en: "Princes defeat the farmers at Frankenhausen." }
+        explanation:
+          de: "Zuerst die Forderungen im März, dann Luthers Schrift, dann im Mai die Niederlage."
+          en: "First the demands in March, then Luther's writing, then in May the defeat."
+      - type: number
+        id: jahre-nach-thesen
+        text:
+          de: "Wie viele Jahre liegen zwischen Luthers Thesen (1517) und dem Bauernkrieg (1525)?"
+          en: "How many years lie between Luther's theses (1517) and the Peasants' War (1525)?"
+        answer: 8
+        tolerance: 0
+        unit: { de: Jahre, en: years }
+        mistakes:
+          - answer: 9
+            message: { de: "Du hast das erste Jahr mitgezählt.", en: "You counted the first year as well." }
+        explanation:
+          de: "1525 minus 1517 ergibt 8 Jahre."
+          en: "1525 minus 1517 makes 8 years."
