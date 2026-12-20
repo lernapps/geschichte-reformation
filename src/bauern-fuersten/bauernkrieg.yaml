@@ -133,73 +133,125 @@ blocks:
       de: Übung
       en: Practice
     blocks:
-      - type: matching
-        id: perspektiven-bauern
+      - type: single-choice
+        id: zwei-freiheiten
         text:
-          de: "Wer sagt das? Ordne zu."
-          en: "Who says this? Match."
-        pairs:
-          - left:
-              de: "Wir sind frei, denn Christus hat uns erlöst."
-              en: "We are free, for Christ has redeemed us."
-            right: { de: "Bauern (Zwölf Artikel)", en: "Farmers (Twelve Articles)" }
-          - left:
-              de: "Freiheit heißt Freiheit im Glauben, nicht Aufruhr."
-              en: "Freedom means freedom in faith, not rebellion."
-            right: { de: Luther, en: Luther }
-        explanation:
-          de: "Dasselbe Wort Freiheit meinte für die Bauern ein Leben ohne Zwang, für Luther eine Freiheit im Glauben."
-          en: "The same word freedom meant for the farmers a life without coercion, for Luther freedom in faith."
-      - type: multiple-choice
-        id: forderungen
-        text:
-          de: "Was forderten die Bauern 1525? Wähle alle."
-          en: "What did the farmers demand in 1525? Choose all."
+          {
+            de: "Ein Bauer sagt: Wir sind frei, denn Christus hat uns erlöst, also zahlen wir keine Dienste mehr. Wie hätte Luther geantwortet?",
+            en: "A farmer says: We are free, for Christ has redeemed us, so we pay no more labour services. How would Luther have answered?",
+          }
         options:
-          - text: { de: "Ihren Pfarrer selbst wählen", en: "To choose their own priest" }
+          - text:
+              {
+                de: "Christliche Freiheit gilt im Glauben, im Alltag bleibst du der Obrigkeit untertan.",
+                en: "Christian freedom holds in faith, in daily life you stay subject to authority.",
+              }
             correct: true
-            info: { de: "Das war Artikel 1.", en: "That was article 1." }
-          - text: { de: "Ein Ende der Leibeigenschaft", en: "An end to serfdom" }
-            correct: true
-            info: { de: "Das war Artikel 3.", en: "That was article 3." }
-          - text: { de: "Einen König abschaffen", en: "To abolish the king" }
+            info:
+              {
+                de: "So verband Luther Freiheit und Gehorsam.",
+                en: "That is how Luther combined freedom and obedience.",
+              }
+          - text:
+              {
+                de: "Du hast recht, Frondienste widersprechen der Bibel und müssen enden.",
+                en: "You are right, labour services contradict the Bible and must end.",
+              }
             correct: false
-            info: { de: "Das forderten sie nicht.", en: "They did not demand that." }
+            info:
+              { de: "So argumentierten die Bauern, nicht Luther.", en: "That is how the farmers argued, not Luther." }
+          - text:
+              {
+                de: "Frei bist du erst, wenn der Papst dir Freiheit gibt.",
+                en: "You are free only when the pope gives you freedom.",
+              }
+            correct: false
+            info: { de: "Luther lehnte den Papst als Quelle ab.", en: "Luther rejected the pope as a source." }
+          - text:
+              {
+                de: "Wer frei sein will, muss sich dem Kaiser anschließen.",
+                en: "Whoever wants to be free must join the emperor.",
+              }
+            correct: false
+            info: { de: "Davon sprach Luther nicht.", en: "Luther did not speak of that." }
         explanation:
-          de: "Die Bauern wollten ihre Lage verbessern, nicht die Ordnung umstürzen."
-          en: "The farmers wanted to improve their situation, not overthrow the order."
-      - type: true-false
-        id: luther-fuer-bauern
+          {
+            de: "Dasselbe Wort Freiheit meinte für die Bauern ein Leben ohne Zwang, für Luther Freiheit im Glauben.",
+            en: "The same word freedom meant for the farmers a life without coercion, for Luther freedom in faith.",
+          }
+      - type: multiple-choice
+        id: bauern-warum-gescheitert
+        text: { de: "Warum scheiterte der Aufstand? Wähle alle.", en: "Why did the uprising fail? Choose all." }
+        options:
+          - text:
+              {
+                de: "Die Bauern hatten weniger Waffen und kaum geübte Kämpfer.",
+                en: "The farmers had fewer weapons and hardly any trained fighters.",
+              }
+            correct: true
+            info: { de: "Die Fürsten hatten Söldner und Geschütze.", en: "The princes had mercenaries and cannon." }
+          - text:
+              {
+                de: "Die Haufen waren nicht gut verbunden und hatten keine gemeinsame Führung.",
+                en: "The bands were poorly linked and had no common leadership.",
+              }
+            correct: true
+            info: { de: "Jeder Haufen handelte für sich.", en: "Each band acted for itself." }
+          - text:
+              {
+                de: "Luther und viele Fürsten stellten sich gegen sie.",
+                en: "Luther and many princes turned against them.",
+              }
+            correct: true
+            info: { de: "Damit fehlte ihnen Rückhalt.", en: "So they lacked support." }
+          - text:
+              {
+                de: "Der Kaiser hatte ihre Forderungen sofort erfüllt.",
+                en: "The emperor had met their demands at once.",
+              }
+            correct: false
+            info: { de: "Das geschah nicht.", en: "That did not happen." }
+        explanation:
+          {
+            de: "Schwäche im Heer und fehlende Unterstützung kamen zusammen.",
+            en: "Weakness in the army and missing support came together.",
+          }
+      - type: matching
+        id: forderung-grund
         text:
-          de: "Luther rief die Fürsten auf, den Aufstand niederzuschlagen."
-          en: "Luther called on the princes to put the uprising down."
-        answer: true
+          {
+            de: "Welche Forderung gehört zu welchem Anliegen? Ordne zu.",
+            en: "Which demand belongs to which concern? Match.",
+          }
+        pairs:
+          - left: { de: "Den Pfarrer selbst wählen", en: "Choosing the priest themselves" }
+            right:
+              {
+                de: "Der Glaube soll nach der Bibel gelebt werden.",
+                en: "Faith should be lived according to the Bible.",
+              }
+          - left: { de: "Weniger Frondienste", en: "Fewer labour services" }
+            right:
+              {
+                de: "Die Arbeit für den Herrn soll Zeit für den eigenen Acker lassen.",
+                en: "Work for the lord should leave time for their own field.",
+              }
+          - left: { de: "Ende der Leibeigenschaft", en: "End of serfdom" }
+            right: { de: "Christus hat alle erlöst, also sind alle frei.", en: "Christ redeemed all, so all are free." }
+        distractors:
+          - { de: "Der König soll abgesetzt werden.", en: "The king should be deposed." }
         explanation:
-          de: "Richtig. Er sah im Aufstand Aufruhr gegen die Obrigkeit."
-          en: "True. He saw rebellion against the authorities in the uprising."
+          { de: "Die Bauern verbanden Alltag und Glauben.", en: "The farmers linked everyday life and faith." }
       - type: ordering
         id: bauernkrieg-reihenfolge
-        text:
-          de: "Bringe die Ereignisse in die richtige Reihenfolge."
-          en: "Put the events in the right order."
+        text: { de: "Bringe die Ereignisse in die richtige Reihenfolge.", en: "Put the events in the right order." }
         items:
           - { de: "Bauern schreiben ihre Forderungen auf.", en: "Farmers write down their demands." }
-          - { de: "Luther schreibt gegen die Aufständischen.", en: "Luther writes against the rebels." }
+          - { de: "Die Herren lehnen ab und der Aufstand wächst.", en: "The lords refuse and the uprising grows." }
           - { de: "Fürsten besiegen die Bauern bei Frankenhausen.", en: "Princes defeat the farmers at Frankenhausen." }
+          - { de: "Anführer wie Thomas Müntzer werden hingerichtet.", en: "Leaders like Thomas Müntzer are executed." }
         explanation:
-          de: "Zuerst die Forderungen im März, dann Luthers Schrift, dann im Mai die Niederlage."
-          en: "First the demands in March, then Luther's writing, then in May the defeat."
-      - type: number
-        id: jahre-nach-thesen
-        text:
-          de: "Wie viele Jahre liegen zwischen Luthers Thesen (1517) und dem Bauernkrieg (1525)?"
-          en: "How many years lie between Luther's theses (1517) and the Peasants' War (1525)?"
-        answer: 8
-        tolerance: 0
-        unit: { de: Jahre, en: years }
-        mistakes:
-          - answer: 9
-            message: { de: "Du hast das erste Jahr mitgezählt.", en: "You counted the first year as well." }
-        explanation:
-          de: "1525 minus 1517 ergibt 8 Jahre."
-          en: "1525 minus 1517 makes 8 years."
+          {
+            de: "Zuerst die Forderungen, dann Ablehnung und Aufstand, dann die Niederlage.",
+            en: "First the demands, then refusal and uprising, then the defeat.",
+          }

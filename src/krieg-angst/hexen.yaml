@@ -108,58 +108,111 @@ blocks:
       - type: multiple-choice
         id: hexen-ursachen
         text:
-          de: "Was trug dazu bei, dass Menschen als Hexen verfolgt wurden? Wähle alle."
-          en: "What contributed to people being persecuted as witches? Choose all."
+          {
+            de: "Was trug dazu bei, dass Menschen als Hexen verfolgt wurden? Wähle alle.",
+            en: "What contributed to people being persecuted as witches? Choose all.",
+          }
         options:
-          - text: { de: "Not durch Krieg, Hunger und Seuchen", en: "Hardship through war, hunger and disease" }
+          - text:
+              {
+                de: "Not durch Krieg, Hunger und Missernten, die man erklären wollte",
+                en: "Hardship through war, hunger and failed harvests that people wanted to explain",
+              }
             correct: true
             info:
               {
                 de: "Wer Not erklären will, sucht Schuldige.",
                 en: "Whoever wants to explain hardship looks for someone to blame.",
               }
-          - text: { de: "Folter, die Namen herauspresste", en: "Torture that forced out names" }
+          - text:
+              {
+                de: "Folter, die Geständnisse und Namen herauspresste",
+                en: "Torture that forced out confessions and names",
+              }
             correct: true
             info: { de: "Jeder Name zog neue Verfahren nach sich.", en: "Every name led to new trials." }
-          - text: { de: "Beweise, dass die Beschuldigten zaubern konnten", en: "Proof that the accused could do magic" }
+          - text:
+              {
+                de: "Anzeigen aus der Nachbarschaft genügten oft als Verdacht",
+                en: "Accusations from the neighbourhood were often enough as suspicion",
+              }
+            correct: true
+            info: { de: "Gerüchte konnten tödlich sein.", en: "Rumours could be deadly." }
+          - text:
+              {
+                de: "Es gab sichere Beweise, dass die Angeklagten zaubern konnten",
+                en: "There was sure proof that the accused could do magic",
+              }
             correct: false
-            info: { de: "Es gab keine echten Beweise.", en: "There was no real proof." }
+            info:
+              {
+                de: "Beweise gab es nicht, nur erzwungene Geständnisse.",
+                en: "There was no proof, only forced confessions.",
+              }
         explanation:
-          de: "Angst, Gerüchte und Folter verstärkten sich."
-          en: "Fear, rumours and torture reinforced each other."
+          { de: "Angst, Gerüchte und Folter verstärkten sich.", en: "Fear, rumours and torture reinforced each other." }
       - type: single-choice
         id: junius-brief
         text:
-          de: "Was zeigt der Brief von Junius?"
-          en: "What does the letter of Junius show?"
+          {
+            de: "Was zeigt der Brief von Junius über die Verfahren?",
+            en: "What does the letter of Junius show about the trials?",
+          }
         options:
           - text:
               {
-                de: "Dass auch angesehene Menschen verfolgt wurden und Folter Geständnisse erzwang",
-                en: "That respected people were also persecuted and torture forced confessions",
+                de: "Auch ein angesehener Bürgermeister geriet hinein, und Folter erzwang sein Geständnis.",
+                en: "Even a respected mayor was caught and torture forced his confession.",
               }
             correct: true
-            info: { de: "Junius war Bürgermeister.", en: "Junius was a mayor." }
-          - text: { de: "Dass es wirklich Hexen gab", en: "That there really were witches" }
-            correct: false
             info: { de: "Er schreibt, dass er unschuldig ist.", en: "He writes that he is innocent." }
+          - text: { de: "Wer Bürgermeister war, wurde nie verdächtigt.", en: "Whoever was mayor was never suspected." }
+            correct: false
+            info: { de: "Junius war Bürgermeister.", en: "Junius was a mayor." }
+          - text:
+              {
+                de: "Junius gestand freiwillig, um anderen zu helfen.",
+                en: "Junius confessed voluntarily to help others.",
+              }
+            correct: false
+            info: { de: "Der Brief sagt, Folter erzwang es.", en: "The letter says torture forced it." }
+          - text:
+              {
+                de: "Das Gericht prüfte genau, ob Zauberei bewiesen war.",
+                en: "The court checked carefully whether magic was proved.",
+              }
+            correct: false
+            info: { de: "Geständnisse unter Folter zählten.", en: "Confessions under torture counted." }
         explanation:
-          de: "Quellen aus der Sicht der Opfer sind selten und wichtig."
-          en: "Sources from the victims' view are rare and important."
-      - type: true-false
-        id: nur-frauen
-        text:
-          de: "Es wurden nur Frauen als Hexen verfolgt."
-          en: "Only women were persecuted as witches."
-        answer: false
+          { de: "Quellen der Opfer sind selten und wichtig.", en: "Sources from the victims are rare and important." }
+      - type: matching
+        id: hexen-sicht
+        text: { de: "Wer sieht die Verfolgung wie? Ordne zu.", en: "Who sees the persecution how? Match." }
+        pairs:
+          - left: { de: "Ein Richter in Bamberg", en: "A judge in Bamberg" }
+            right:
+              { de: "Wir bekämpfen das Böse, das uns Not bringt.", en: "We fight the evil that brings us hardship." }
+          - left: { de: "Johannes Junius", en: "Johannes Junius" }
+            right:
+              {
+                de: "Ich bin unschuldig, Folter hat mich zum Geständnis gebracht.",
+                en: "I am innocent, torture made me confess.",
+              }
+          - left: { de: "Ein Nachbar nach einer Missernte", en: "A neighbour after a failed harvest" }
+            right: { de: "Irgendjemand muss schuld sein.", en: "Someone must be to blame." }
+        distractors:
+          - {
+              de: "Ein Arzt, der Seuchen wissenschaftlich erklärt",
+              en: "A doctor who explains diseases scientifically",
+            }
         explanation:
-          de: "Falsch. Es traf vor allem Frauen, aber auch Männer und Kinder."
-          en: "False. It hit mainly women, but also men and children."
+          {
+            de: "Dieselbe Verfolgung sah für Richter, Opfer und Nachbarn anders aus.",
+            en: "The same persecution looked different to judges, victims and neighbours.",
+          }
       - type: ordering
         id: kette
-        text:
-          de: "Ordne die Kette einer Verfolgung."
-          en: "Put the chain of a persecution in order."
+        text: { de: "Ordne die Kette einer Verfolgung.", en: "Put the chain of a persecution in order." }
         items:
           - {
               de: "Ein Unglück geschieht, zum Beispiel eine Missernte.",
@@ -169,8 +222,7 @@ blocks:
           - { de: "Folter erzwingt ein Geständnis und Namen.", en: "Torture forces a confession and names." }
           - { de: "Weitere Menschen werden angeklagt.", en: "More people are accused." }
         explanation:
-          de: "So wuchs aus einer Anzeige eine Kette."
-          en: "That is how one accusation grew into a chain."
+          { de: "So wuchs aus einer Anzeige eine Kette.", en: "That is how one accusation grew into a chain." }
   - type: section
     id: heute
     title:
@@ -203,14 +255,19 @@ blocks:
         options:
           - text:
               {
-                de: "Man macht Menschen für ein Unglück verantwortlich, ohne Beweis.",
-                en: "People are blamed for misfortune without proof.",
+                de: "Man macht Menschen für ein Unglück verantwortlich, obwohl Beweise fehlen.",
+                en: "People are blamed for misfortune although proof is missing.",
               }
             correct: true
             info: { de: "Das ist die Suche nach Sündenböcken.", en: "That is the search for scapegoats." }
-          - text: { de: "Beides wird vom Staat geplant.", en: "Both are planned by the state." }
+          - text:
+              {
+                de: "Beides beginnt mit einem Beweis, den man prüfen kann.",
+                en: "Both begin with proof that can be checked.",
+              }
             correct: false
-            info: { de: "Gerüchte entstehen oft ohne Plan.", en: "Rumours often arise without a plan." }
+            info:
+              { de: "Gerade Beweise fehlen in beiden Fällen.", en: "In both cases proof is exactly what is missing." }
         explanation:
           de: "Beides beginnt mit Angst und einem Schuldigen."
           en: "Both begin with fear and someone to blame."

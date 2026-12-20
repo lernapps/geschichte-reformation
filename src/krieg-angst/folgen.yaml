@@ -145,55 +145,126 @@ blocks:
       de: Übung
       en: Practice
     blocks:
-      - type: multiple-choice
-        id: folgen-waehlen
-        text:
-          de: "Was traf die Menschen im Krieg? Wähle alle."
-          en: "What hit people in the war? Choose all."
-        options:
-          - text: { de: "Plünderung und Misshandlung durch Soldaten", en: "Plunder and mistreatment by soldiers" }
-            correct: true
-            info: { de: "Söldner nahmen sich, was sie brauchten.", en: "Mercenaries took what they needed." }
-          - text: { de: "Hunger durch ausgefallene Ernten", en: "Hunger because harvests failed" }
-            correct: true
-            info: { de: "Äcker blieben unbestellt.", en: "Fields were left unploughed." }
-          - text: { de: "Seuchen wie die Pest", en: "Diseases like the plague" }
-            correct: true
-            info: { de: "Soldaten und Flüchtende trugen sie weiter.", en: "Soldiers and refugees carried them on." }
-          - text: { de: "Mehr Wohlstand durch Handel", en: "More wealth through trade" }
-            correct: false
-            info: { de: "Der Krieg zerstörte Handel und Felder.", en: "The war destroyed trade and fields." }
-        explanation:
-          de: "Gewalt, Hunger und Seuchen hingen zusammen."
-          en: "Violence, hunger and disease were linked."
       - type: single-choice
-        id: quelle-simplicissimus
+        id: folgen-kette
         text:
-          de: "Warum darf man Grimmelshausens Szene nicht als bloßen Bericht lesen?"
-          en: "Why must one not read Grimmelshausen's scene as a plain report?"
+          {
+            de: "Warum traf der Krieg die Dörfer so hart, obwohl Schlachten meist weit weg waren?",
+            en: "Why did the war hit the villages so hard although battles were mostly far away?",
+          }
         options:
           - text:
               {
-                de: "Es ist ein Roman, der nach Erfahrung geschrieben, aber erfunden ist.",
-                en: "It is a novel that was written from experience but invented.",
+                de: "Die Heere versorgten sich bei den Bauern und nahmen Vieh und Vorräte.",
+                en: "The armies supplied themselves from the farmers and took cattle and supplies.",
+              }
+            correct: true
+            info: { de: "Daraus folgten Hunger und Not.", en: "Hunger and hardship followed." }
+          - text:
+              {
+                de: "Die Dörfer mussten selbst Soldaten für den Kaiser stellen.",
+                en: "The villages had to supply soldiers for the emperor themselves.",
+              }
+            correct: false
+            info:
+              { de: "Das war nicht der Hauptgrund für die Not.", en: "That was not the main reason for the hardship." }
+          - text:
+              {
+                de: "Der Kaiser zerstörte Dörfer, die ihm nicht gehorchten.",
+                en: "The emperor destroyed villages that did not obey him.",
+              }
+            correct: false
+            info: { de: "Das war nicht die Regel.", en: "That was not the rule." }
+          - text:
+              {
+                de: "Die Bauern verließen freiwillig ihre Äcker für den Krieg.",
+                en: "The farmers left their fields voluntarily for the war.",
+              }
+            correct: false
+            info: { de: "Die Not zwang sie dazu, nicht der Wunsch.", en: "Hardship forced them, not wishes." }
+        explanation:
+          {
+            de: "Das Heer lebte vom Land, also traf es die Dörfer.",
+            en: "The army lived off the land, so it hit the villages.",
+          }
+      - type: single-choice
+        id: quelle-simplicissimus
+        text:
+          {
+            de: "Warum ist Grimmelshausens Szene eine wertvolle, aber nicht fehlerfreie Quelle?",
+            en: "Why is Grimmelshausen's scene a valuable but not flawless source?",
+          }
+        options:
+          - text:
+              {
+                de: "Er schrieb nach eigener Erfahrung, aber als Roman mit erfundener Handlung.",
+                en: "He wrote from experience, but as a novel with an invented plot.",
               }
             correct: true
             info:
               {
-                de: "Der Verfasser wollte zeigen, wie grausam der Krieg war.",
-                en: "The author wanted to show how cruel the war was.",
+                de: "Das Kärtchen nennt es Tradition: absichtlich geschrieben.",
+                en: "The card calls it intentional: written on purpose.",
               }
-          - text: { de: "Er schrieb es 1618 selbst.", en: "He wrote it himself in 1618." }
+          - text:
+              {
+                de: "Er war als Kind im Krieg und erinnert sich an nichts mehr.",
+                en: "He was a child in the war and remembers nothing.",
+              }
             correct: false
-            info: { de: "Es erschien 1668.", en: "It appeared in 1668." }
+            info: { de: "Er war als junger Mann Soldat.", en: "He was a soldier as a young man." }
+          - text:
+              { de: "Er schrieb während des Krieges für den Kaiser.", en: "He wrote during the war for the emperor." }
+            correct: false
+            info:
+              {
+                de: "Sein Roman erschien 20 Jahre nach dem Krieg.",
+                en: "His novel appeared twenty years after the war.",
+              }
+          - text:
+              {
+                de: "Er schrieb die Szene aus Büchern anderer ab.",
+                en: "He copied the scene from other people's books.",
+              }
+            correct: false
+            info: { de: "Das sagt das Kärtchen nicht.", en: "The card does not say that." }
         explanation:
-          de: "Eine Quelle will etwas. Hier will sie die Grausamkeit zeigen."
-          en: "A source wants something. Here it wants to show the cruelty."
+          {
+            de: "Auch ein Roman kann zeigen, wie Menschen den Krieg erlebten.",
+            en: "Even a novel can show how people experienced the war.",
+          }
+      - type: multiple-choice
+        id: bevoelkerung
+        text:
+          {
+            de: "Was erklärt, dass in manchen Gebieten viel mehr Menschen starben als in anderen? Wähle alle.",
+            en: "What explains that in some areas far more people died than in others? Choose all.",
+          }
+        options:
+          - text:
+              {
+                de: "Heere zogen dort oft durch und blieben lange.",
+                en: "Armies passed through there often and stayed long.",
+              }
+            correct: true
+            info: { de: "Auf der Karte siehst du die Zugwege.", en: "On the map you see the routes." }
+          - text: { de: "Hunger und Seuchen folgten den Plünderungen.", en: "Hunger and disease followed the plunder." }
+            correct: true
+            info: { de: "Beides kam zusammen.", en: "Both came together." }
+          - text: { de: "Abgelegene Gegenden blieben oft verschont.", en: "Remote areas were often spared." }
+            correct: true
+            info: { de: "Auch das erklärt die Unterschiede.", en: "That also explains the differences." }
+          - text: { de: "In allen Gebieten starb genau ein Drittel.", en: "In all areas exactly a third died." }
+            correct: false
+            info: { de: "Ein Drittel ist nur ein Durchschnitt.", en: "A third is only an average." }
+        explanation:
+          {
+            de: "Die Zahl ist ein Durchschnitt: Wege der Heere, Hunger und Seuchen machten den Unterschied.",
+            en: "The figure is an average: routes of armies, hunger and disease made the difference.",
+          }
       - type: ordering
         id: weg-zum-hunger
-        text:
-          de: "Ordne die Kette der Folgen im Dorf."
-          en: "Put the chain of effects in the village in order."
+        text: { de: "Ordne die Kette der Folgen im Dorf.", en: "Put the chain of effects in the village in order." }
         items:
           - {
               de: "Söldner ziehen durch das Dorf und nehmen Vieh und Vorräte.",
@@ -201,18 +272,12 @@ blocks:
             }
           - { de: "Die Bauern können ihre Äcker nicht bestellen.", en: "The farmers cannot work their fields." }
           - { de: "Die Ernte fällt aus.", en: "The harvest fails." }
-          - { de: "Hunger und Seuchen breiten sich aus.", en: "Hunger and disease spread." }
+          - {
+              de: "Hunger schwächt die Menschen, Seuchen breiten sich aus.",
+              en: "Hunger weakens people, diseases spread.",
+            }
         explanation:
-          de: "Aus der Gewalt wurde Hunger, aus dem Hunger Krankheit."
-          en: "Violence became hunger, hunger became illness."
-      - type: number
-        id: dauer
-        text:
-          de: "Wie viele Jahre dauerte der Krieg von 1618 bis 1648?"
-          en: "How many years did the war last from 1618 to 1648?"
-        answer: 30
-        tolerance: 0
-        unit: { de: Jahre, en: years }
-        explanation:
-          de: "1648 minus 1618 ergibt 30 Jahre, daher der Name."
-          en: "1648 minus 1618 makes 30 years, hence the name."
+          {
+            de: "Aus der Gewalt wurde Hunger, aus dem Hunger Krankheit.",
+            en: "Violence became hunger, hunger became illness.",
+          }

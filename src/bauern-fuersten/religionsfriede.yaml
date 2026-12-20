@@ -179,15 +179,17 @@ blocks:
       en: Practice
     blocks:
       - type: single-choice
-        id: friede-regel
+        id: friede-fall
         text:
-          de: "Was regelte der Augsburger Religionsfriede?"
-          en: "What did the Peace of Augsburg settle?"
+          {
+            de: "1556 will ein Fürst, der vom katholischen zum lutherischen Glauben wechselt, dass seine Untertanen mitgehen. Was sagt der Religionsfriede?",
+            en: "In 1556 a prince who changes from Catholic to Lutheran wants his subjects to come along. What does the religious peace say?",
+          }
         options:
           - text:
               {
-                de: "Der Landesherr wählt die Konfession, die Untertanen folgen oder wandern aus.",
-                en: "The ruler chooses the denomination, the subjects follow or emigrate.",
+                de: "Er darf es, und wer nicht will, muss auswandern dürfen.",
+                en: "He may, and whoever does not want to must be allowed to emigrate.",
               }
             correct: true
             info:
@@ -195,46 +197,114 @@ blocks:
                 de: "Das ist der Grundsatz „Wessen Land, dessen Religion“.",
                 en: "That is the principle 'whose land, his religion'.",
               }
-          - text: { de: "Jeder Mensch darf frei seinen Glauben wählen.", en: "Everyone may freely choose their faith." }
-            correct: false
-            info:
+          - text:
               {
-                de: "Die Freiheit galt für den Fürsten, nicht für die Untertanen.",
-                en: "The freedom was the prince's, not the subjects'.",
+                de: "Er darf es nur, wenn die Untertanen einzeln zustimmen.",
+                en: "He may only if the subjects agree one by one.",
               }
-          - text: { de: "Das Reich wird wieder ganz katholisch.", en: "The Empire becomes fully Catholic again." }
             correct: false
-            info: { de: "Der Friede erlaubte zwei Konfessionen.", en: "The peace allowed two denominations." }
+            info: { de: "Die Untertanen wurden nicht gefragt.", en: "The subjects were not asked." }
+          - text: { de: "Er darf es nur mit Erlaubnis des Papstes.", en: "He may only with the pope's permission." }
+            correct: false
+            info: { de: "Der Friede ersetzte diese Erlaubnis.", en: "The peace replaced that permission." }
+          - text:
+              {
+                de: "Er darf es nicht, weil Gebiete katholisch bleiben müssen.",
+                en: "He may not, because areas must stay Catholic.",
+              }
+            correct: false
+            info: { de: "Der Fürst durfte wählen.", en: "The prince was allowed to choose." }
         explanation:
-          de: "Der Fürst entschied, nicht der einzelne Mensch."
-          en: "The prince decided, not the individual."
-      - type: true-false
-        id: reformierte
+          {
+            de: "Der Fürst entschied, die Untertanen konnten nur folgen oder gehen.",
+            en: "The prince decided, the subjects could only follow or leave.",
+          }
+      - type: multiple-choice
+        id: friede-grenzen
         text:
-          de: "Die reformierte Richtung war 1555 im Frieden erlaubt."
-          en: "The Reformed branch was allowed in the peace in 1555."
-        answer: false
+          {
+            de: "Welche Aussagen über den Religionsfrieden stimmen? Wähle alle.",
+            en: "Which statements about the religious peace are true? Choose all. Choose all.",
+          }
+        options:
+          - text:
+              {
+                de: "Die reformierte Richtung war nicht anerkannt, sie blieb ein Streitpunkt.",
+                en: "The Reformed branch was not recognised, it remained a point of dispute.",
+              }
+            correct: true
+            info: { de: "Sie blieb ein Streitpunkt.", en: "It remained a point of dispute." }
+          - text:
+              {
+                de: "Wer als Untertan eine andere Konfession wollte, hatte kein Recht darauf.",
+                en: "A subject who wanted another denomination had no right to it.",
+              }
+            correct: true
+            info: { de: "Nur Auswandern war erlaubt.", en: "Only emigrating was allowed." }
+          - text:
+              {
+                de: "Dass der Kaiser weiter über den Glauben in jedem Land entschied.",
+                en: "That the emperor went on deciding about faith in every land.",
+              }
+            correct: false
+            info: { de: "Das entschied nun der Landesherr.", en: "Now the ruler decided that." }
+          - text:
+              {
+                de: "Katholisch und lutherisch waren im Reich beide verboten.",
+                en: "Catholic and Lutheran were both banned in the Empire.",
+              }
+            correct: false
+            info: { de: "Beide Konfessionen waren erlaubt.", en: "Both denominations were allowed." }
         explanation:
-          de: "Falsch. Der Friede galt nur für katholisch und lutherisch. Das wurde später ein Streitpunkt."
-          en: "False. The peace applied only to Catholic and Lutheran. That later became a point of dispute."
+          {
+            de: "Der Friede regelte viel, ließ aber Streitpunkte offen.",
+            en: "The peace settled much but left points of dispute open.",
+          }
+      - type: matching
+        id: sicht-friede
+        text: { de: "Wie sah wer den Frieden? Ordne zu.", en: "How did each see the peace? Match." }
+        pairs:
+          - left: { de: "Ein lutherischer Fürst", en: "A Lutheran prince" }
+            right:
+              {
+                de: "Gewinn: Meine Konfession ist im Reich anerkannt.",
+                en: "Gain: my denomination is recognised in the Empire.",
+              }
+          - left: { de: "Ein reformierter Prediger", en: "A Reformed preacher" }
+            right: { de: "Verlust: Meine Richtung ist nicht eingeschlossen.", en: "Loss: my branch is not included." }
+          - left:
+              {
+                de: "Ein Bauer im lutherischen Land, der katholisch bleiben will",
+                en: "A farmer in a Lutheran land who wants to stay Catholic",
+              }
+            right: { de: "Zwang: Ich muss mitgehen oder wegziehen.", en: "Coercion: I must go along or move away." }
+        distractors:
+          - { de: "Der Kaiser, der alle Fürsten besiegt hat", en: "The emperor who has defeated all princes" }
+        explanation:
+          {
+            de: "Der Friede nutzte den Fürsten, nicht allen Menschen gleich.",
+            en: "The peace helped the princes, not all people equally.",
+          }
       - type: ordering
         id: weg-zum-frieden
-        text:
-          de: "Ordne den Weg zum Frieden."
-          en: "Put the way to the peace in order."
+        text: { de: "Ordne den Weg zum Frieden.", en: "Put the way to the peace in order." }
         items:
           - { de: "Fürsten schließen den Schmalkaldischen Bund.", en: "Princes form the Schmalkaldic League." }
           - { de: "Der Kaiser siegt über den Bund.", en: "The emperor defeats the League." }
           - { de: "Die Fürsten wehren sich erneut.", en: "The princes resist again." }
           - { de: "Der Reichstag in Augsburg regelt den Glauben.", en: "The Diet in Augsburg settles faith." }
         explanation:
-          de: "Zwischen Krieg und Frieden vergingen nur wenige Jahre."
-          en: "Only a few years lay between war and peace."
+          {
+            de: "Zwischen Krieg und Frieden vergingen nur wenige Jahre.",
+            en: "Only a few years lay between war and peace.",
+          }
       - type: multiple-choice
         id: urteil-bauern
         text:
-          de: "Leitfrage des Kapitels: War die Reformation für die Bauern ein Gewinn? Welche Belege sprechen dagegen? Wähle alle."
-          en: "Key question of the chapter: Was the Reformation a gain for the farmers? Which pieces of evidence speak against it? Choose all."
+          {
+            de: "War die Reformation für die Bauern ein Gewinn? Welche Belege sprechen dagegen, welche dafür? Wähle alle, die dagegen sprechen.",
+            en: "Was the Reformation a gain for the farmers? Which evidence speaks against it, which for it? Choose all that speak against it.",
+          }
         options:
           - text:
               {
@@ -242,29 +312,30 @@ blocks:
                 en: "Luther called on the princes against the uprising.",
               }
             correct: true
-            info:
-              {
-                de: "Die Bauern hatten damit keinen Fürsprecher im Glauben.",
-                en: "The farmers had no advocate in faith.",
-              }
+            info: { de: "Die Bauern hatten keinen Fürsprecher.", en: "The farmers had no advocate." }
           - text:
               {
                 de: "Der Religionsfriede band die Untertanen an den Glauben des Landesherrn.",
                 en: "The religious peace tied subjects to the faith of the ruler.",
               }
             correct: true
-            info:
-              {
-                de: "Die Bauern konnten ihre Konfession nicht wählen.",
-                en: "Farmers could not choose their denomination.",
-              }
+            info: { de: "Die Bauern konnten nicht wählen.", en: "Farmers could not choose." }
           - text:
               {
-                de: "Die Bauern bekamen 1525 alle Forderungen erfüllt.",
-                en: "The farmers got all their demands met in 1525.",
+                de: "Die Bibel gab es nun auf Deutsch, auch für die Bauern.",
+                en: "The Bible was now available in German, also for the farmers.",
               }
             correct: false
-            info: { de: "Der Aufstand wurde niedergeschlagen.", en: "The uprising was put down." }
+            info: { de: "Das spricht dafür.", en: "That speaks for it." }
+          - text:
+              {
+                de: "Die Bauern konnten ihre Pfarrer aus der Bibel messen.",
+                en: "The farmers could measure their priests by the Bible.",
+              }
+            correct: false
+            info: { de: "Auch das spricht dafür.", en: "That also speaks for it." }
         explanation:
-          de: "Für die Bauern brachte die Reformation vor allem neue Hoffnung, aber kaum mehr Freiheit."
-          en: "For the farmers the Reformation brought mainly new hope, but hardly more freedom."
+          {
+            de: "Für die Bauern brachte die Reformation neue Hoffnung und die Bibel, aber kaum mehr Freiheit.",
+            en: "For the farmers the Reformation brought new hope and the Bible, but hardly more freedom.",
+          }

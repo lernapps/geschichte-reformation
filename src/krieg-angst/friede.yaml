@@ -180,60 +180,123 @@ blocks:
       - type: single-choice
         id: glaube-friede
         text:
-          de: "Wer hatte nach dem Westfälischen Frieden im Reich gleiche Rechte?"
-          en: "Who had equal rights in the Empire after the Peace of Westphalia?"
+          {
+            de: "Wer hatte nach dem Westfälischen Frieden im Reich gleiche Rechte?",
+            en: "Who had equal rights in the Empire after the Peace of Westphalia?",
+          }
         options:
           - text: { de: "Katholiken, Lutheraner und Reformierte", en: "Catholics, Lutherans and Reformed" }
             correct: true
             info: { de: "Die Reformierten kamen neu dazu.", en: "The Reformed were new." }
-          - text: { de: "Nur Katholiken und Lutheraner", en: "Only Catholics and Lutherans" }
+          - text: { de: "Katholiken und Lutheraner, wie 1555", en: "Catholics and Lutherans, as in 1555" }
             correct: false
-            info: { de: "Das galt 1555.", en: "That was the rule in 1555." }
-          - text: { de: "Nur Katholiken", en: "Only Catholics" }
+            info: { de: "Das galt vor dem Krieg.", en: "That was the rule before the war." }
+          - text: { de: "Alle Menschen, auch ohne Konfession", en: "All people, even without a denomination" }
             correct: false
-            info: { de: "Die Konfessionen blieben gleichberechtigt.", en: "The denominations stayed equal." }
+            info: { de: "Freie Glaubenswahl kam viel später.", en: "Free choice of faith came much later." }
+          - text: { de: "Nur die Konfession des Kaisers", en: "Only the emperor's denomination" }
+            correct: false
+            info: { de: "Der Kaiser verlor Macht.", en: "The emperor lost power." }
         explanation:
-          de: "Der Friede von 1648 schloss auch die reformierte Konfession ein."
-          en: "The peace of 1648 also included the Reformed denomination."
+          {
+            de: "1648 schloss auch die reformierte Konfession ein.",
+            en: "1648 also included the Reformed denomination.",
+          }
       - type: multiple-choice
-        id: gebiete-friede
+        id: friede-folgen
         text:
-          de: "Was änderte sich 1648 bei den Gebieten? Wähle alle."
-          en: "What changed for territories in 1648? Choose all."
+          {
+            de: "Was änderte sich 1648 für Macht und Gebiete? Wähle alle.",
+            en: "What changed in 1648 for power and territory? Choose all.",
+          }
         options:
-          - text: { de: "Schweden bekam Vorpommern.", en: "Sweden got Western Pomerania." }
+          - text:
+              {
+                de: "Fürsten behielten Rechte, die Macht des Kaisers wurde kleiner.",
+                en: "The princes kept rights, the emperor's power became smaller.",
+              }
             correct: true
-            info: { de: "So kam Schweden ins Reich.", en: "That is how Sweden got a place in the Empire." }
-          - text: { de: "Frankreich bekam Teile des Elsass.", en: "France got parts of Alsace." }
+            info:
+              {
+                de: "Das Reich blieb ein Bund vieler Herrschaften.",
+                en: "The Empire stayed an association of many lordships.",
+              }
+          - text:
+              {
+                de: "Schweden bekam Vorpommern, Frankreich Teile des Elsass.",
+                en: "Sweden got Western Pomerania, France parts of Alsace.",
+              }
             correct: true
-            info: { de: "Das war ein Gewinn für Frankreich.", en: "That was a gain for France." }
-          - text: { de: "Der Kaiser bekam ganz Europa.", en: "The emperor got the whole of Europe." }
+            info: { de: "Mächte von außen gewannen Land.", en: "Outside powers gained land." }
+          - text:
+              {
+                de: "Die Niederlande und die Schweiz galten als eigene Staaten.",
+                en: "The Netherlands and Switzerland counted as states of their own.",
+              }
+            correct: true
+            info: { de: "Sie lösten sich vom Reich.", en: "They broke away from the Empire." }
+          - text:
+              {
+                de: "Der Kaiser bestimmte nun die Konfession jedes Landes.",
+                en: "The emperor now decided the denomination of every land.",
+              }
             correct: false
-            info: { de: "Seine Macht wurde kleiner.", en: "His power became smaller." }
+            info: { de: "Das taten weiter die Landesherren.", en: "The rulers still did that." }
         explanation:
-          de: "Die Mächte von außen gewannen Land und Einfluss."
-          en: "The outside powers gained land and influence."
-      - type: ordering
-        id: friede-reihenfolge
-        text:
-          de: "Ordne die Glaubensregeln nach ihrer Zeit."
-          en: "Put the faith rules in order of time."
-        items:
-          - { de: "Der Papst verbietet Luthers Lehre.", en: "The pope bans Luther's teaching." }
-          - {
-              de: "Der Landesherr wählt zwischen katholisch und lutherisch.",
-              en: "The ruler chooses between Catholic and Lutheran.",
-            }
-          - { de: "Auch die Reformierten haben gleiche Rechte.", en: "The Reformed also have equal rights." }
+          {
+            de: "Die Macht des Kaisers sank, Fürsten und äußere Mächte gewannen.",
+            en: "The emperor's power sank, princes and outside powers gained.",
+          }
+      - type: matching
+        id: friede-sicht
+        text: { de: "Wie bewertet wer den Frieden? Ordne zu.", en: "How does each judge the peace? Match." }
+        pairs:
+          - left: { de: "Ein reformierter Fürst", en: "A Reformed prince" }
+            right: { de: "Endlich sind wir im Reich anerkannt.", en: "At last we are recognised in the Empire." }
+          - left: { de: "Der Kaiser", en: "The emperor" }
+            right:
+              { de: "Meine Macht im Reich ist kleiner geworden.", en: "My power in the Empire has become smaller." }
+          - left: { de: "Anna im Dorf", en: "Anna in the village" }
+            right:
+              { de: "Hoffentlich ziehen keine Heere mehr durch.", en: "I hope armies will no longer pass through." }
+        distractors:
+          - { de: "Der Papst, der den Frieden begrüßte", en: "The pope who welcomed the peace" }
         explanation:
-          de: "Vom Verbot über die Wahl des Fürsten zu mehr Gleichheit."
-          en: "From the ban through the prince's choice to more equality."
-      - type: true-false
+          {
+            de: "Der Friede war für jede Seite etwas anderes.",
+            en: "The peace meant something different for each side.",
+          }
+      - type: single-choice
         id: urteil-friede
         text:
-          de: "Nach dem Westfälischen Frieden durfte jeder Mensch im Reich frei seinen Glauben wählen."
-          en: "After the Peace of Westphalia every person in the Empire could freely choose their faith."
-        answer: false
-        explanation:
-          de: "Falsch. Er schützte die drei Konfessionen, aber nicht alle Menschen. Freie Wahl des Glaubens kam viel später."
-          en: "False. It protected the three denominations, but not all people. Free choice of faith came much later."
+          {
+            de: "Der Friede gilt als Friedensordnung. Welche Aussage passt als Urteil?",
+            en: "The peace counts as a peace order. Which statement fits as a judgement?",
+          }
+        options:
+          - text:
+              {
+                de: "Er schuf Regeln für den Streit um den Glauben, löste aber nicht jeden Konflikt.",
+                en: "It created rules for the dispute about faith but did not solve every conflict.",
+              }
+            correct: true
+            info:
+              {
+                de: "Er schützte drei Konfessionen, nicht alle Menschen.",
+                en: "It protected three denominations, not all people.",
+              }
+          - text:
+              { de: "Er brachte allen Menschen Glaubensfreiheit.", en: "It brought freedom of faith to all people." }
+            correct: false
+            info: { de: "Das kam erst viel später.", en: "That came much later." }
+          - text: { de: "Er beendete danach jeden Krieg in Europa.", en: "It ended every war in Europe afterwards." }
+            correct: false
+            info: { de: "Es gab weiter Kriege.", en: "There were still wars." }
+          - text:
+              {
+                de: "Er brachte keine Veränderung, alles blieb wie 1555.",
+                en: "It brought no change, everything stayed as in 1555.",
+              }
+            correct: false
+            info: { de: "Reformierte und Gebiete änderten sich.", en: "The Reformed and territories changed." }
+        explanation: { de: "Ein Urteil nennt Gewinn und Grenze.", en: "A judgement names gain and limit." }

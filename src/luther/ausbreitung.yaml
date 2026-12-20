@@ -248,84 +248,169 @@ blocks:
       en: Practice
     blocks:
       - type: single-choice
-        id: warum-schnell
+        id: flugblatt-wirkung
         text:
-          de: "Warum breitete sich die Reformation schnell aus?"
-          en: "Why did the Reformation spread quickly?"
+          {
+            de: "Ein Gegner Luthers druckt ein Flugblatt, das Luther als Teufelsdiener zeigt. Was sagt es über die Zeit?",
+            en: "An opponent of Luther prints a flysheet that shows Luther as the devil's servant. What does it tell about the time?",
+          }
         options:
-          - text: { de: "Der Buchdruck machte Texte und Bilder billig.", en: "Printing made texts and pictures cheap." }
+          - text:
+              {
+                de: "Beide Seiten nutzten Bilder, um zu überzeugen, nicht um zu berichten.",
+                en: "Both sides used pictures to convince, not to report.",
+              }
             correct: true
-            info: { de: "Flugblätter erreichten viele Menschen.", en: "Flysheets reached many people." }
-          - text: { de: "Alle Menschen konnten damals lesen.", en: "Everyone could read at that time." }
+            info: { de: "Flugblätter waren Werbung für eine Sicht.", en: "Flysheets were advertising for a view." }
+          - text: { de: "Nur Luthers Anhänger druckten Flugblätter.", en: "Only Luther's followers printed flysheets." }
+            correct: false
+            info: { de: "Auch Gegner druckten Blätter.", en: "Opponents printed sheets too." }
+          - text:
+              {
+                de: "Das Blatt zeigt, wie Luther wirklich aussah und lebte.",
+                en: "The sheet shows how Luther really looked and lived.",
+              }
             correct: false
             info:
               {
-                de: "Viele konnten nicht lesen, darum wurde vorgelesen.",
-                en: "Many could not read, so texts were read aloud.",
+                de: "Ein Flugblatt zeichnet ein Bild nach eigenem Willen.",
+                en: "A flysheet draws a picture as it wants.",
               }
-          - text: { de: "Der Kaiser unterstützte Luther.", en: "The emperor supported Luther." }
+          - text:
+              {
+                de: "Flugblätter durften nur der Kaiser drucken lassen.",
+                en: "Only the emperor was allowed to have flysheets printed.",
+              }
+            correct: false
+            info: { de: "Drucker konnten sie billig herstellen.", en: "Printers could make them cheaply." }
+        explanation:
+          {
+            de: "Ein Flugblatt will überzeugen. Es zeigt eine Sicht.",
+            en: "A flysheet wants to convince. It shows a view.",
+          }
+      - type: multiple-choice
+        id: ausbreitung-gruende
+        text:
+          {
+            de: "Was half der Reformation, sich auszubreiten? Wähle alle.",
+            en: "What helped the Reformation to spread? Choose all.",
+          }
+        options:
+          - text:
+              {
+                de: "Billige Drucke, die man auch laut vorlesen konnte",
+                en: "Cheap prints that could also be read aloud",
+              }
+            correct: true
+            info:
+              {
+                de: "So erreichten sie auch Menschen, die nicht lesen konnten.",
+                en: "So they also reached people who could not read.",
+              }
+          - text:
+              {
+                de: "Fürsten, die selbst über die Kirche im Land bestimmen wollten",
+                en: "Princes who wanted to decide about the Church in their land",
+              }
+            correct: true
+            info:
+              {
+                de: "Sie schützten die Lehre oder führten sie ein.",
+                en: "They protected the teaching or introduced it.",
+              }
+          - text:
+              {
+                de: "Ein Befehl des Kaisers, überall Luthers Lehre einzuführen",
+                en: "An order of the emperor to introduce Luther's teaching everywhere",
+              }
             correct: false
             info: { de: "Der Kaiser war gegen Luther.", en: "The emperor was against Luther." }
-        explanation:
-          de: "Druck, Vorlesen und Fürsten halfen zusammen."
-          en: "Printing, reading aloud and princes helped together."
-      - type: multiple-choice
-        id: flugblatt-mittel
-        text:
-          de: "Womit will das Passional überzeugen? Wähle alle."
-          en: "What does the Passional use to convince? Choose all."
-        options:
-          - text: { de: "Ein Bild, das zwei Dinge gegenüberstellt", en: "A picture that sets two things side by side" }
+          - text: { de: "Städte, in denen Händler Neuigkeiten weitertrugen", en: "Towns where traders carried news on" }
             correct: true
-            info: { de: "Der Vergleich ist das Mittel.", en: "The comparison is the means." }
-          - text: { de: "Bibelverse als Beleg", en: "Bible verses as evidence" }
-            correct: true
-            info: { de: "Sie sollen zeigen, was Christus wollte.", en: "They are meant to show what Christ wanted." }
-          - text: { de: "Genaue Zahlen zum Besitz des Papstes", en: "Exact figures on the pope's property" }
-            correct: false
-            info: { de: "Das Blatt nennt keine Zahlen.", en: "The sheet names no figures." }
+            info: { de: "Märkte und Städte waren Orte der Neuigkeiten.", en: "Markets and towns were places of news." }
         explanation:
-          de: "Ein Flugblatt arbeitet mit Bild und Beleg, nicht mit Zahlen."
-          en: "A flysheet works with picture and evidence, not with figures."
-      - type: true-false
-        id: alle-fuersten
-        text:
-          de: "Bis 1530 wurden alle Gebiete im Reich lutherisch."
-          en: "By 1530 all areas in the Empire had become Lutheran."
-        answer: false
+          { de: "Druck, Fürsten und Städte wirkten zusammen.", en: "Printing, princes and towns worked together." }
+      - type: matching
+        id: begriffe-ausbreitung
+        text: { de: "Ordne zu.", en: "Match." }
+        pairs:
+          - left: { de: "Protestanten", en: "Protestants" }
+            right:
+              {
+                de: "Anhänger der Lehre, die 1529 in Speyer protestierten",
+                en: "Followers of the teaching who protested at Speyer in 1529",
+              }
+          - left: { de: "Konfession", en: "Denomination" }
+            right:
+              {
+                de: "Glaubensrichtung mit eigener Lehre und eigenem Gottesdienst",
+                en: "Faith with its own teaching and its own service",
+              }
+          - left: { de: "Flugblatt", en: "Flysheet" }
+            right:
+              {
+                de: "Einzelnes Blatt mit Bild und kurzem Text, das überzeugen soll",
+                en: "Single sheet with picture and short text meant to convince",
+              }
+        distractors:
+          - { de: "Tagebuch eines Mönchs, das nie gedruckt wurde", en: "Diary of a monk that was never printed" }
         explanation:
-          de: "Falsch. Bayern, Österreich und viele andere Gebiete blieben katholisch."
-          en: "False. Bavaria, Austria and many other areas stayed Catholic."
+          { de: "Diese Wörter brauchst du im nächsten Kapitel.", en: "You need these words in the next chapter." }
       - type: ordering
         id: weg-des-blattes
-        text:
-          de: "Ordne den Weg eines Flugblatts."
-          en: "Put the path of a flysheet in order."
+        text: { de: "Ordne den Weg eines Flugblatts.", en: "Put the path of a flysheet in order." }
         items:
           - { de: "Ein Maler zeichnet das Bild.", en: "A painter draws the picture." }
           - { de: "Der Drucker druckt viele Blätter.", en: "The printer prints many sheets." }
           - { de: "Händler tragen sie in die Städte.", en: "Traders carry them to the towns." }
           - { de: "Jemand liest es im Wirtshaus laut vor.", en: "Someone reads it aloud in the inn." }
         explanation:
-          de: "So kamen Bild und Text zu Menschen, die nicht lesen konnten."
-          en: "That is how picture and text reached people who could not read."
-      - type: matching
-        id: begriffe-ausbreitung
+          {
+            de: "So kamen Bild und Text zu Menschen, die nicht lesen konnten.",
+            en: "That is how picture and text reached people who could not read.",
+          }
+      - type: single-choice
+        id: karte-lesen
         text:
-          de: "Ordne zu."
-          en: "Match."
-        pairs:
-          - left: { de: Protestanten, en: Protestants }
-            right:
+          {
+            de: "Auf der Karte sind 1530 Sachsen und Hessen lutherisch, Bayern katholisch. Was folgt?",
+            en: "On the map in 1530 Saxony and Hesse are Lutheran, Bavaria Catholic. What follows?",
+          }
+        options:
+          - text:
               {
-                de: "Anhänger der Lehre, die 1529 protestierten",
-                en: "Followers of the teaching who protested in 1529",
+                de: "Der Glaube hing schon jetzt davon ab, welcher Fürst ein Gebiet regierte.",
+                en: "Faith already depended on which prince ruled an area.",
               }
-          - left: { de: Konfession, en: Denomination }
-            right: { de: "Glaubensrichtung mit eigener Lehre", en: "Faith with its own teaching" }
+            correct: true
+            info:
+              { de: "Die Fürsten bestimmten die Kirche im Land.", en: "The princes decided the Church in the land." }
+          - text:
+              {
+                de: "Die Menschen konnten ihre Konfession frei wählen.",
+                en: "People could choose their denomination freely.",
+              }
+            correct: false
+            info: { de: "Das kam erst viel später.", en: "That came much later." }
+          - text:
+              {
+                de: "Der Kaiser hatte die Konfessionen im Reich festgelegt.",
+                en: "The emperor had fixed the denominations in the Empire.",
+              }
+            correct: false
+            info: { de: "Er bekämpfte die neue Lehre.", en: "He fought the new teaching." }
+          - text:
+              {
+                de: "Katholiken und Lutheraner wohnten überall gemischt.",
+                en: "Catholics and Lutherans lived mixed everywhere.",
+              }
+            correct: false
+            info: { de: "Die Karte zeigt zusammenhängende Gebiete.", en: "The map shows connected areas." }
         explanation:
-          de: "Beide Wörter brauchst du im nächsten Kapitel."
-          en: "You need both words in the next chapter."
+          {
+            de: "Aus der Karte liest man: Die Konfession folgte dem Landesherrn.",
+            en: "From the map you read: the denomination followed the ruler.",
+          }
   - type: section
     id: urteil
     title:

@@ -214,46 +214,139 @@ blocks:
       de: Übung
       en: Practice
     blocks:
-      - type: true-false
-        id: neue-kirche
+      - type: single-choice
+        id: these-36
         text:
-          de: "Luther wollte 1517 eine neue Kirche gründen."
-          en: "In 1517 Luther wanted to found a new church."
-        answer: false
-        explanation:
-          de: "Falsch. Er wollte die Kirche erneuern und einen Streit unter Gelehrten über den Ablass führen. Die Spaltung kam später."
-          en: "False. He wanted to renew the Church and have a debate among scholars about indulgences. The split came later."
-      - type: multiple-choice
-        id: luthers-lehre
-        text:
-          de: "Welche Sätze gehören zu Luthers Lehre? Wähle alle."
-          en: "Which sentences belong to Luther's teaching? Choose all."
+          {
+            de: "Was folgt aus diesem Satz Luthers für den Ablassbrief?",
+            en: "What follows from this sentence of Luther's for the indulgence letter?",
+          }
+        material:
+          - type: quote
+            text:
+              {
+                de: "Jeder Christ, der wahre Reue hat, erhält volle Vergebung von Strafe und Schuld, auch ohne Ablassbrief.",
+                en: "Every Christian who is truly sorry receives full forgiveness of punishment and guilt, even without an indulgence letter.",
+              }
+            origin:
+              author: "Martin Luther"
+              work: { de: "95 Thesen, These 36 (Latein)", en: "95 Theses, thesis 36 (Latin)" }
+              year: 1517
+            source: { de: "eigene Übersetzung aus dem Lateinischen", en: "own translation from the Latin" }
+            licence: CC0-1.0
         options:
-          - text: { de: "Gnade kann man nicht kaufen.", en: "Grace cannot be bought." }
+          - text:
+              {
+                de: "Für die Vergebung ist er nicht nötig, wenn jemand echte Reue hat.",
+                en: "It is not needed for forgiveness if someone truly repents.",
+              }
             correct: true
             info:
               {
-                de: "Das ist der Kern seiner Kritik am Ablass.",
-                en: "This is the core of his criticism of indulgences.",
+                de: "Luther sah die Reue als den Weg, nicht den Brief.",
+                en: "Luther saw repentance as the way, not the letter.",
               }
           - text:
-              { de: "Die Bibel ist wichtiger als Kirchenregeln.", en: "The Bible is more important than Church rules." }
+              {
+                de: "Er ist nötig, aber nur für Menschen ohne Reue.",
+                en: "It is needed, but only for people without repentance.",
+              }
+            correct: false
+            info: { de: "Das dreht Luthers Satz um.", en: "That turns Luther's sentence around." }
+          - text:
+              {
+                de: "Er gilt nur, wenn ihn der Papst selbst unterschreibt.",
+                en: "It counts only if the pope signs it himself.",
+              }
+            correct: false
+            info: { de: "Davon spricht Luther hier nicht.", en: "Luther does not speak of that here." }
+          - text:
+              {
+                de: "Er ersetzt die Reue, wenn man genug dafür zahlt.",
+                en: "It replaces repentance if one pays enough for it.",
+              }
+            correct: false
+            info: { de: "Genau das lehnte Luther ab.", en: "Luther rejected exactly that." }
+        explanation:
+          {
+            de: "Luther setzt Reue und Gnade gegen den Kauf von Vergebung.",
+            en: "Luther sets repentance and grace against buying forgiveness.",
+          }
+      - type: multiple-choice
+        id: luther-gegen-papstkirche
+        text:
+          {
+            de: "Welche Aussagen vertrat Luther, nicht die Kirche des Papstes seiner Zeit? Wähle alle.",
+            en: "Which statements did Luther hold, and not the pope's Church of his time? Choose all.",
+          }
+        options:
+          - text:
+              {
+                de: "Die Bibel ist die höchste Richtschnur für den Glauben.",
+                en: "The Bible is the highest guide for faith.",
+              }
             correct: true
-            info: { de: "Darum übersetzte er sie ins Deutsche.", en: "That is why he translated it into German." }
-          - text: { de: "Der Papst entscheidet über alles.", en: "The pope decides everything." }
+            info:
+              {
+                de: "Luther: Was in der Bibel steht, zählt mehr als Kirchenregeln.",
+                en: "Luther: what the Bible says counts more than Church rules.",
+              }
+          - text:
+              {
+                de: "Wer Gott vertraut, wird gerettet, nicht durch Leistungen.",
+                en: "Whoever trusts God is saved, not by achievements.",
+              }
+            correct: true
+            info:
+              {
+                de: "Das ist sein Kern: Glauben statt Leistung.",
+                en: "That is his core: faith instead of achievement.",
+              }
+          - text:
+              {
+                de: "Der Papst hat bei Streitfragen des Glaubens das letzte Wort.",
+                en: "In questions of faith the pope has the last word.",
+              }
             correct: false
             info: { de: "Das war die Sicht der Papstkirche.", en: "That was the view of the papal Church." }
-          - text: { de: "Gute Werke sind der Weg zur Rettung.", en: "Good deeds are the way to salvation." }
+          - text:
+              {
+                de: "Fromme Werke und Ablässe verkürzen die Strafen nach dem Tod.",
+                en: "Pious works and indulgences shorten punishments after death.",
+              }
             correct: false
-            info: { de: "Luther sah Glauben als Weg.", en: "Luther saw faith as the way." }
+            info: { de: "Das lehrte die Kirche, Luther widersprach.", en: "The Church taught that, Luther disagreed." }
         explanation:
-          de: "Luther setzte auf Gnade, Glauben und Bibel."
-          en: "Luther relied on grace, faith and the Bible."
+          {
+            de: "Luther setzte auf Bibel und Glauben, die Papstkirche auf Tradition, Papst und Werke.",
+            en: "Luther relied on the Bible and faith, the papal Church on tradition, pope and works.",
+          }
+      - type: matching
+        id: folgen-zuordnen
+        text: { de: "Was folgte aus welchem Ereignis? Ordne zu.", en: "What followed from which event? Match." }
+        pairs:
+          - left: { de: "Die Thesen werden gedruckt und verbreitet", en: "The theses are printed and spread" }
+            right:
+              { de: "Der Streit um den Ablass wird öffentlich", en: "The dispute about indulgences becomes public" }
+          - left: { de: "Luther weigert sich in Worms zu widerrufen", en: "Luther refuses to recant at Worms" }
+            right:
+              {
+                de: "Der Kaiser spricht die Reichsacht über ihn aus",
+                en: "The emperor puts him under the imperial ban",
+              }
+          - left: { de: "Der Kurfürst versteckt Luther", en: "The elector hides Luther" }
+            right: { de: "Das Neue Testament entsteht auf Deutsch", en: "The New Testament appears in German" }
+        distractors:
+          - { de: "Der Papst wird Anhänger Luthers", en: "The pope becomes a follower of Luther" }
+          - { de: "Die Bauern bekommen ihre Freiheit", en: "The farmers get their freedom" }
+        explanation:
+          {
+            de: "Jede Folge hing am Ereignis davor, auch an den Entscheidungen von Kaiser und Kurfürst.",
+            en: "Each effect depended on the event before, also on decisions of emperor and elector.",
+          }
       - type: ordering
         id: luthers-weg
-        text:
-          de: "Bringe Luthers Weg in die richtige Reihenfolge."
-          en: "Put Luther's path in the right order."
+        text: { de: "Bringe Luthers Weg in die richtige Reihenfolge.", en: "Put Luther's path in the right order." }
         items:
           - { de: "Er schreibt die Thesen gegen den Ablass.", en: "He writes the theses against indulgences." }
           - { de: "Der Papst schließt ihn aus der Kirche aus.", en: "The pope expels him from the Church." }
@@ -261,21 +354,52 @@ blocks:
           - { de: "Er lebt versteckt auf der Wartburg.", en: "He lives in hiding at the Wartburg." }
           - { de: "Er übersetzt das Neue Testament ins Deutsche.", en: "He translates the New Testament into German." }
         explanation:
-          de: "Die Thesen 1517, der Ausschluss und Worms 1521, danach die Wartburg und die Übersetzung."
-          en: "The theses in 1517, the expulsion and Worms in 1521, then the Wartburg and the translation."
-      - type: number
-        id: jahre-bis-worms
+          {
+            de: "Von den Thesen über Bann und Worms zur Wartburg und zur Übersetzung.",
+            en: "From the theses through ban and Worms to the Wartburg and the translation.",
+          }
+      - type: single-choice
+        id: hans-hoffnung
         text:
-          de: "Wie viele Jahre liegen zwischen den Thesen (1517) und dem Reichstag in Worms (1521)?"
-          en: "How many years lie between the theses (1517) and the Diet at Worms (1521)?"
-        answer: 4
-        tolerance: 0
-        unit: { de: Jahre, en: years }
-        mistakes:
-          - answer: 5
-            message:
-              de: "Du hast das Anfangsjahr mitgezählt. Rechne 1521 minus 1517."
-              en: "You counted the first year as well. Work out 1521 minus 1517."
+          {
+            de: "Hans meint: Wenn Gnade ein Geschenk ist, muss er keine Abgaben mehr zahlen. Passt das zu Luthers Lehre?",
+            en: "Hans thinks: if grace is a gift, he need not pay dues any more. Does that fit Luther's teaching?",
+          }
+        options:
+          - text:
+              {
+                de: "Nein, Luther sprach von Gnade im Glauben, nicht von Abgaben an Herren.",
+                en: "No, Luther spoke of grace in faith, not of dues to lords.",
+              }
+            correct: true
+            info:
+              {
+                de: "Hans verbindet zwei Dinge, die bei Luther getrennt sind.",
+                en: "Hans links two things that are separate for Luther.",
+              }
+          - text:
+              {
+                de: "Ja, Luther wollte alle Abgaben an Grundherren abschaffen.",
+                en: "Yes, Luther wanted to abolish all dues to landlords.",
+              }
+            correct: false
+            info: { de: "Davon schrieb Luther nicht.", en: "Luther did not write about that." }
+          - text:
+              {
+                de: "Ja, aber nur die Abgaben an den Papst fielen weg.",
+                en: "Yes, but only the dues to the pope would end.",
+              }
+            correct: false
+            info: { de: "Auch das sagt Luthers Lehre nicht aus.", en: "Luther's teaching does not say that either." }
+          - text:
+              {
+                de: "Nein, denn Luther hielt Gnade für käuflich.",
+                en: "No, because Luther thought grace could be bought.",
+              }
+            correct: false
+            info: { de: "Das Gegenteil ist der Fall.", en: "The opposite is true." }
         explanation:
-          de: "1521 minus 1517 ergibt 4 Jahre."
-          en: "1521 minus 1517 makes 4 years."
+          {
+            de: "Hans liest seine Hoffnung in Luthers Worte hinein. Das ist eine Sicht, nicht Luthers Lehre.",
+            en: "Hans reads his hope into Luther's words. That is a view, not Luther's teaching.",
+          }

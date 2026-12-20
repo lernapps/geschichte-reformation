@@ -134,68 +134,126 @@ blocks:
       de: Übung
       en: Practice
     blocks:
-      - type: multiple-choice
-        id: missstaende
+      - type: single-choice
+        id: ablass-wirkung
         text:
-          de: "Welche Dinge kritisierten Menschen um 1500 an der Kirche? Wähle alle."
-          en: "Which things did people criticise about the Church around 1500? Choose all."
+          {
+            de: "Ein Händler zahlt 1517 für einen Ablassbrief. Was verspricht er sich davon?",
+            en: "In 1517 a merchant pays for an indulgence letter. What does he hope for?",
+          }
         options:
-          - text: { de: "Der Verkauf von Ablässen", en: "The sale of indulgences" }
+          - text:
+              {
+                de: "Dass Strafen für seine Sünden nach dem Tod kürzer werden",
+                en: "That punishments for his sins after death become shorter",
+              }
             correct: true
-            info: { de: "Das war der Anlass für Luthers Thesen.", en: "That was the occasion for Luther's theses." }
-          - text: { de: "Reiche Bischöfe und gekaufte Ämter", en: "Rich bishops and bought offices" }
-            correct: true
-            info: { de: "Viele sahen darin keinen Dienst am Glauben.", en: "Many saw no service to the faith in it." }
-          - text: { de: "Dass es überhaupt Gottesdienste gab", en: "That there were church services at all" }
+            info: { de: "So lehrte es die Kirche damals.", en: "That is what the Church taught then." }
+          - text:
+              {
+                de: "Dass er sein Geschäft in der Stadt steuerfrei führen darf",
+                en: "That he may run his business in town free of tax",
+              }
             correct: false
-            info:
-              { de: "Gottesdienste wollten fast alle behalten.", en: "Almost everyone wanted to keep church services." }
+            info: { de: "Das hat mit dem Ablass nichts zu tun.", en: "That has nothing to do with indulgences." }
+          - text:
+              {
+                de: "Dass der Pfarrer ihn von der Kirchensteuer befreit",
+                en: "That the priest exempts him from church dues",
+              }
+            correct: false
+            info: { de: "Abgaben und Ablass sind zweierlei.", en: "Dues and indulgences are two things." }
+          - text:
+              {
+                de: "Dass er das Recht bekommt, die Bibel vorzulesen",
+                en: "That he gets the right to read the Bible aloud",
+              }
+            correct: false
+            info: { de: "Das erlaubte kein Ablass.", en: "No indulgence allowed that." }
+        explanation:
+          {
+            de: "Ein Ablass sollte Strafen für Sünden verkürzen.",
+            en: "An indulgence was meant to shorten punishments for sins.",
+          }
+      - type: multiple-choice
+        id: kritik-gruende
+        text:
+          {
+            de: "Welche Missstände kritisierten Menschen um 1500? Wähle alle.",
+            en: "Which abuses did people criticise around 1500? Choose all.",
+          }
+        options:
+          - text:
+              {
+                de: "Geistliche, die Ämter kauften und sich kaum um ihre Gemeinde kümmerten",
+                en: "Clergy who bought offices and hardly cared for their community",
+              }
+            correct: true
+            info: { de: "Das kritisierten viele.", en: "Many criticised this." }
+          - text:
+              {
+                de: "Der Verkauf von Ablassbriefen, auch für den Bau in Rom",
+                en: "The sale of indulgence letters, also for building in Rome",
+              }
+            correct: true
+            info: { de: "Das löste Luthers Thesen aus.", en: "This triggered Luther's theses." }
+          - text:
+              {
+                de: "Dass die Kirche Taufe und Abendmahl überhaupt feierte",
+                en: "That the Church celebrated baptism and communion at all",
+              }
+            correct: false
+            info: { de: "Daran zweifelten fast alle nicht.", en: "Almost nobody doubted that." }
           - text: { de: "Dass die Bibel nur auf Latein zu lesen war", en: "That the Bible could only be read in Latin" }
             correct: true
             info:
               { de: "Wer kein Latein konnte, verstand sie nicht.", en: "Whoever knew no Latin did not understand it." }
         explanation:
-          de: "Die Kritik galt dem Geld, den Ämtern und dem Wissen. Den Glauben stellten die meisten nicht infrage."
-          en: "The criticism was about money, offices and knowledge. Most did not question the faith."
-      - type: true-false
-        id: ablass-geld
-        text:
-          de: "Wer einen Ablass kaufte, bekam einen Brief der Kirche."
-          en: "Whoever bought an indulgence received a letter from the Church."
-        answer: true
-        explanation:
-          de: "Richtig. Der Ablassbrief sagte, dass Strafen für Sünden erlassen werden."
-          en: "True. The indulgence letter said that punishments for sins are remitted."
+          {
+            de: "Kritisiert wurden Geld, Ämter und fehlender Zugang zur Bibel, nicht der Glaube an sich.",
+            en: "Criticised were money, offices and missing access to the Bible, not the faith itself.",
+          }
       - type: matching
-        id: begriffe
+        id: kritik-sicht
         text:
-          de: "Ordne die Wörter ihrer Bedeutung zu."
-          en: "Match the words with their meaning."
+          {
+            de: "Wer kritisiert was? Ordne die Sicht dem Menschen zu.",
+            en: "Who criticises what? Match the view with the person.",
+          }
         pairs:
-          - left: { de: Ablass, en: Indulgence }
-            right:
-              { de: "Brief, der Strafen für Sünden erlassen soll", en: "Letter meant to remit punishments for sins" }
-          - left: { de: Geistliche, en: Clergy }
-            right: { de: "Pfarrer, Mönche und Bischöfe", en: "Priests, monks and bishops" }
-          - left: { de: Peterskirche, en: "St Peter's" }
-            right:
+          - left:
               {
-                de: "Große Kirche in Rom, deren Bau Geld kostete",
-                en: "Large church in Rome whose building cost money",
+                de: "Ich zahle jedes Jahr Abgaben und verstehe die lateinische Messe nicht.",
+                en: "I pay dues every year and do not understand the Latin Mass.",
               }
+            right: { de: "Hans, Bauer", en: "Hans, farmer" }
+          - left:
+              {
+                de: "Ich frage die Gelehrten, ob der Ablass zum Evangelium passt.",
+                en: "I ask the scholars whether indulgences fit the gospel.",
+              }
+            right: { de: "Luther, Professor", en: "Luther, professor" }
+          - left:
+              {
+                de: "Mit dem Ablass bezahle ich den Bau der Peterskirche und meine Schulden.",
+                en: "With indulgences I pay for St Peter's and my debts.",
+              }
+            right: { de: "Erzbischof Albrecht", en: "Archbishop Albrecht" }
+        distractors:
+          - { de: "Kaiser Karl", en: "Emperor Charles" }
         explanation:
-          de: "Diese Wörter brauchst du auf den nächsten Seiten."
-          en: "You need these words on the next pages."
+          {
+            de: "Jede Sicht hängt an dem, was die Person wollte: Alltag, Glaube oder Geld.",
+            en: "Each view depends on what the person wanted: everyday life, faith or money.",
+          }
       - type: ordering
         id: weg-des-geldes
         text:
-          de: "Ordne den Weg des Geldes beim Ablass."
-          en: "Put the path of the money in the indulgence in order."
+          { de: "Ordne den Weg des Geldes beim Ablass.", en: "Put the path of the money in the indulgence in order." }
         items:
           - { de: "Ein Prediger kommt in die Stadt.", en: "A preacher comes to town." }
           - { de: "Menschen zahlen Geld für einen Ablassbrief.", en: "People pay money for an indulgence letter." }
           - { de: "Das Geld geht an die Kirche.", en: "The money goes to the Church." }
           - { de: "Die Kirche baut davon die Peterskirche.", en: "The Church builds St Peter's with it." }
         explanation:
-          de: "So floss das Geld vom Markt bis nach Rom."
-          en: "That is how money flowed from the market to Rome."
+          { de: "So floss das Geld vom Markt bis nach Rom.", en: "That is how money flowed from the market to Rome." }
