@@ -40,6 +40,27 @@ blocks:
           en: "own translation from the Latin, shortened"
         licence: CC0-1.0
   - type: section
+    id: person
+    title:
+      de: Martin Luther auf einem Bild seiner Zeit
+      en: Martin Luther in a picture of his time
+    blocks:
+      - type: figure
+        image: images/luther-cranach-1528.jpg
+        alt:
+          {
+            de: "Gemaltes Porträt eines Mannes mit dunklem Barett und schwarzem Gewand vor blaugrünem Hintergrund.",
+            en: "Painted portrait of a man with a dark cap and black gown against a blue-green background.",
+          }
+        caption:
+          {
+            de: "Martin Luther, gemalt 1528 von Lucas Cranach d. Ä., der in Wittenberg lebte und Luther kannte.",
+            en: "Martin Luther, painted in 1528 by Lucas Cranach the Elder, who lived in Wittenberg and knew Luther.",
+          }
+        author: "Lucas Cranach d. Ä. (Veste Coburg)"
+        source: "https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d.%C3%84._-_Martin_Luther,_1528_(Veste_Coburg).jpg"
+        licence: gemeinfrei
+  - type: section
     id: quelle
     title:
       de: Die Thesen als Quelle lesen

@@ -130,17 +130,50 @@ blocks:
             **Darstellung** (Schulbuchtext, eigener Text): Der Prager Fenstersturz war die Tat einer Gruppe, die sich gegen den Kaiser stellte. Er gilt als Beginn des Krieges. Wir kennen den Ablauf aus Berichten, die Zeitgenossen schrieben.
           en: |
             **Account** (textbook text, own text): The defenestration of Prague was the act of a group that opposed the emperor. It is seen as the beginning of the war. We know the course from reports that contemporaries wrote.
+      - type: figure
+        image: images/prager-fenstersturz-flugblatt-1618.jpg
+        alt:
+          {
+            de: "Holzschnitt: Aus einem Fenster stürzen zwei Männer, unten stehen eine Menge und Mönche.",
+            en: "Woodcut: two men fall from a window, a crowd and monks stand below.",
+          }
+        caption:
+          {
+            de: "Flugblatt von 1618, „Wahrhafftige Zeitung aus Prag“: Es zeigt den Sturz aus dem Fenster und will berichten und deuten.",
+            en: "Flysheet of 1618, 'True Report from Prague': it shows the fall from the window and wants to report and interpret.",
+          }
+        author: "unbekannt"
+        source: "https://commons.wikimedia.org/wiki/File:Prager_Fenstersturz_Wahrhafftige_Zeitung_aus_Prag.JPG"
+        licence: gemeinfrei
+      - type: figure
+        image: images/prager-fenstersturz-merian.jpg
+        alt:
+          {
+            de: "Kupferstich: Männer in Mänteln packen in einem Saal Gegner und drängen sie zum offenen Fenster.",
+            en: "Engraving: men in cloaks seize opponents in a hall and push them to the open window.",
+          }
+        caption:
+          {
+            de: "Kupferstich von Merian, 1662: Er ist 44 Jahre nach dem Ereignis entstanden und damit eine Darstellung.",
+            en: "Engraving by Merian, 1662: made 44 years after the event and so an account.",
+          }
+        author: "Matthäus Merian d. Ä."
+        source: "https://commons.wikimedia.org/wiki/File:Prager.Fenstersturz.1618.jpg"
+        licence: gemeinfrei
       - type: table
         caption:
-          de: Quellenkärtchen zu einem Bericht über den Fenstersturz
-          en: Source card for a report on the defenestration
+          de: Quellenkärtchen zum Flugblatt von 1618
+          en: Source card for the flysheet of 1618
         header:
           - { de: Frage, en: Question }
           - { de: Antwort, en: Answer }
         rowHeaders: true
         rows:
           - - { de: "Was?", en: "What?" }
-            - { de: "Ein Bericht über den Sturz aus dem Fenster", en: "A report on the fall from the window" }
+            - {
+                de: "Ein Flugblatt mit Holzschnitt über den Sturz aus dem Fenster",
+                en: "A flysheet with a woodcut about the fall from the window",
+              }
           - - { de: "Wer?", en: "Who?" }
             - { de: "Ein Augenzeuge oder ein Anhänger einer Seite", en: "An eyewitness or a follower of one side" }
           - - { de: "Wann?", en: "When?" }

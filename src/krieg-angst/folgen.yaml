@@ -96,6 +96,21 @@ blocks:
           de: "eigene Nacherzählung der Szene, nicht wörtlich"
           en: "own retelling of the scene, not word for word"
         licence: CC0-1.0
+      - type: figure
+        image: images/callot-pluenderung.jpg
+        alt:
+          {
+            de: "Radierung: In einer Stube durchwühlen Soldaten Truhen und Fässer, im Hintergrund wird ein Mensch über dem Feuer gequält.",
+            en: "Etching: in a room soldiers rummage through chests and barrels, in the background a person is tormented over a fire.",
+          }
+        caption:
+          {
+            de: "Jacques Callot, „Die Plünderung“, 1633: Callot zeigte die Gewalt des Krieges als Anklage. Im Hintergrund siehst du eine kleine Folterszene.",
+            en: "Jacques Callot, 'The Pillage', 1633: Callot showed the violence of the war as an indictment. In the background you can see a small scene of torture.",
+          }
+        author: "Jacques Callot (Exemplar des Rijksmuseum)"
+        source: "https://commons.wikimedia.org/wiki/File:Pillaging_from_The_Miseries_and_Misfortunes_of_War_by_Jacques_Callot.jpg"
+        licence: gemeinfrei
       - type: table
         caption:
           de: Quellenkärtchen zum Simplicissimus

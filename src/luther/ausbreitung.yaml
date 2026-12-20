@@ -33,48 +33,35 @@ blocks:
       de: Ein Flugblatt lesen
       en: Reading a flysheet
     blocks:
-      - type: labelled-figure
-        image: images/passional.svg
+      - type: figure
+        image: images/passional-christi-antichristi-1521.jpg
         alt:
-          de: "Zwei Bilder: 1 links wäscht Christus einem Jünger die Füße, 2 rechts lässt sich der Papst mit hoher Krone auf dem Thron die Füße küssen."
-          en: "Two pictures: 1 left, Christ washes a disciple's feet; 2 right, the pope with a tall crown sits on a throne and has his feet kissed."
+          {
+            de: "Aufgeschlagenes Buch: Links wird Christus mit Dornenkrone verspottet, rechts erhält ein Papst die Tiara von knienden Bischöfen.",
+            en: "Open book: on the left Christ is mocked with a crown of thorns, on the right a pope receives the tiara from kneeling bishops.",
+          }
         caption:
-          de: "Eigene Zeichnung (Darstellung) nach der Idee des Passional Christi und Antichristi, Wittenberg 1521. Links Christus, rechts der Papst."
-          en: "Own drawing (account) after the idea of the Passional of Christ and Antichrist, Wittenberg 1521. Left Christ, right the pope."
-        legend: true
-        labels:
-          - {
-              marker: "1",
-              x: 10,
-              y: 10,
-              text: { de: "Christus dient: Er wäscht Füße.", en: "Christ serves: he washes feet." },
-            }
-          - {
-              marker: "2",
-              x: 55,
-              y: 10,
-              text:
-                {
-                  de: "Der Papst lässt sich dienen: Man küsst ihm die Füße.",
-                  en: "The pope is served: his feet are kissed.",
-                },
-            }
-        source: { de: "eigene Zeichnung", en: "own drawing" }
-        licence: CC0-1.0
+          {
+            de: "Flugblatt-Heft von 1521: Links wird Christus verspottet, rechts wird der Papst gekrönt. Das Bild vergleicht beide.",
+            en: "Pamphlet of 1521: on the left Christ is mocked, on the right the pope is crowned. The picture compares the two.",
+          }
+        author: "Lucas Cranach d. Ä. (Holzschnitte), Exemplar der British Library"
+        source: "https://commons.wikimedia.org/wiki/File:Christ_mocked_-_pope_venerated.jpg"
+        licence: gemeinfrei
       - type: text
         text:
           de: |
-            Das Original, das **Passional Christi und Antichristi**, entstand 1521 in Wittenberg. Bilder von Lucas Cranach standen neben Bibelversen und Sätzen aus dem Kirchenrecht. So sah man: Christus dient. Der Papst lässt sich dienen.
+            Das Original, das **Passional Christi und Antichristi**, entstand 1521 in Wittenberg. Holzschnitte von Lucas Cranach standen neben Bibelversen und Sätzen aus dem Kirchenrecht. So sah man: Christus trägt eine Dornenkrone. Der Papst trägt eine prächtige Krone.
           en: |
-            The original, the **Passional of Christ and Antichrist**, was made in Wittenberg in 1521. Pictures by Lucas Cranach stood next to Bible verses and sentences from Church law. So you could see: Christ serves. The pope lets himself be served.
+            The original, the **Passional of Christ and Antichrist**, was made in Wittenberg in 1521. Pictures by Lucas Cranach stood next to Bible verses and sentences from Church law. So you could see: Christ wears a crown of thorns. The pope wears a splendid crown.
       - type: quote
         text:
-          de: "Ein Beispiel habe ich euch gegeben, dass ihr tut, wie ich euch getan habe."
-          en: "I have given you an example, that you should do as I have done to you."
+          de: "Mein Reich ist nicht von dieser Welt."
+          en: "My kingdom is not of this world."
         origin:
           author: Jesus Christus
           work:
-            { de: "Evangelium nach Johannes 13,15 (Lutherbibel 1545)", en: "Gospel of John 13:15 (Luther Bible 1545)" }
+            { de: "Evangelium nach Johannes 18,36 (Lutherbibel 1545)", en: "Gospel of John 18:36 (Luther Bible 1545)" }
           year: 1545
         source: { de: "Lutherbibel 1545, gemeinfrei", en: "Luther Bible 1545, public domain" }
         licence: CC0-1.0
@@ -94,7 +81,7 @@ blocks:
               }
           - - { de: "Wer?", en: "Who?" }
             - {
-                de: "Bilder von Lucas Cranach, Texte aus dem Kreis um Luther",
+                de: "Holzschnitte von Lucas Cranach, Texte aus dem Kreis um Luther",
                 en: "Pictures by Lucas Cranach, texts from the circle around Luther",
               }
           - - { de: "Wann?", en: "When?" }

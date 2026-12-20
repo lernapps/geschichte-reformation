@@ -77,6 +77,33 @@ blocks:
           de: Ein Brief der Kirche, der Strafen für Sünden erlassen sollte. Die Kirche verkaufte ihn auch gegen Geld.
           en: A letter of the Church that was meant to remit punishments for sins. The Church also sold it for money.
   - type: section
+    id: bild
+    title:
+      de: Ein Bild zur Kritik
+      en: A picture of the criticism
+    blocks:
+      - type: figure
+        image: images/passional-christi-antichristi-ablass.jpg
+        alt:
+          {
+            de: "Zwei Holzschnitte: Links vertreibt Christus mit einer Geißel die Händler aus dem Tempel, rechts stellt ein Papst Urkunden aus, davor liegen Münzen auf einem Tisch.",
+            en: "Two woodcuts: on the left Christ drives the traders out of the temple with a whip, on the right a pope issues documents with coins on a table in front.",
+          }
+        caption:
+          {
+            de: "Aus dem Passional Christi und Antichristi (1521): Links vertreibt Christus die Händler aus dem Tempel, rechts verkauft der Papst Urkunden.",
+            en: "From the Passional of Christ and Antichrist (1521): on the left Christ drives the traders out of the temple, on the right the pope sells documents.",
+          }
+        author: "Lucas Cranach d. Ä. (Holzschnitte), Wiedergabe aus der Web Gallery of Art"
+        source: "https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d._%C3%84._-_Passions_of_Christ_and_Antichrist_-_WGA05728.jpg"
+        licence: gemeinfrei
+      - type: text
+        text:
+          de: |
+            **Darstellung (1521):** Dieses Blatt will zeigen, dass der Papst mit Urkunden Geld verdient. Es ist ein Flugblatt der Seite Luthers und will überzeugen. Einen echten Ablassbrief siehst du hier nicht.
+          en: |
+            **Account (1521):** This sheet wants to show that the pope earns money with documents. It is a flysheet of Luther's side and wants to convince. You do not see a real indulgence letter here.
+  - type: section
     id: quelle
     title:
       de: Eine Quelle der Kritik
