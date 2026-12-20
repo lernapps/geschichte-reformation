@@ -269,29 +269,25 @@ blocks:
         options:
           - text:
               {
-                de: "Er zeigt, wie eine Seite die Tat sehen will, und ist mit anderen Berichten zu vergleichen.",
-                en: "It shows how one side wants to see the deed and must be compared with other reports.",
+                de: "Er zeigt die Sicht einer Seite und gehört verglichen.",
+                en: "It shows one side's view and must be compared.",
               }
             correct: true
             info: { de: "Quellen haben eine Sicht.", en: "Sources have a view." }
           - text:
               {
-                de: "Er ist sicher richtig, weil er aus der Zeit stammt.",
-                en: "It is certainly right because it comes from the time.",
+                de: "Er ist sicher richtig, weil er damals entstand.",
+                en: "It is certainly right because it arose then.",
               }
             correct: false
             info: { de: "Auch Quellen wollen etwas.", en: "Sources also want something." }
-          - text:
-              {
-                de: "Er ist wertlos, weil er nur eine Seite zeigt.",
-                en: "It is worthless because it shows only one side.",
-              }
+          - text: { de: "Er ist wertlos, weil er parteiisch ist.", en: "It is worthless because it is biased." }
             correct: false
             info: { de: "Er zeigt die Sicht dieser Seite.", en: "It shows this side's view." }
           - text:
               {
-                de: "Er ist eine Darstellung, weil er vom Kaiser handelt.",
-                en: "It is an account because it is about the emperor.",
+                de: "Er ist eine Darstellung, weil er vom Kaiser spricht.",
+                en: "It is an account because it speaks of the emperor.",
               }
             correct: false
             info:

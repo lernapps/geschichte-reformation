@@ -33,17 +33,13 @@ blocks:
           de: "Was glaubst du: Wofür zahlte man beim Ablass?"
           en: "What do you think: what did people pay for with an indulgence?"
         options:
-          - text:
-              {
-                de: "Dafür, dass Strafen für Sünden erlassen werden sollten",
-                en: "So that punishments for sins would be remitted",
-              }
+          - text: { de: "Dass Strafen für Sünden erlassen werden", en: "That punishments for sins are remitted" }
             correct: true
             info: { de: "So lehrte es die Kirche damals.", en: "That is what the Church taught then." }
-          - text: { de: "Für den Eintritt in ein Kloster", en: "For entry into a monastery" }
+          - text: { de: "Für die Aufnahme in ein Kloster", en: "For admission to a monastery" }
             correct: false
             info: { de: "Dafür zahlte man keinen Ablass.", en: "That was not what people paid an indulgence for." }
-          - text: { de: "Für die Taufe eines Kindes", en: "For the baptism of a child" }
+          - text: { de: "Für die Taufe eines Kindes in der Stadt", en: "For the baptism of a child in town" }
             correct: false
             info: { de: "Die Taufe war kein Ablass.", en: "Baptism was not an indulgence." }
         explanation:
@@ -144,30 +140,18 @@ blocks:
         options:
           - text:
               {
-                de: "Dass Strafen für seine Sünden nach dem Tod kürzer werden",
-                en: "That punishments for his sins after death become shorter",
+                de: "Dass Strafen für Sünden nach dem Tod kürzer werden",
+                en: "That punishments for sins after death are shorter",
               }
             correct: true
             info: { de: "So lehrte es die Kirche damals.", en: "That is what the Church taught then." }
-          - text:
-              {
-                de: "Dass er sein Geschäft in der Stadt steuerfrei führen darf",
-                en: "That he may run his business in town free of tax",
-              }
+          - text: { de: "Dass er sein Geschäft steuerfrei führen darf", en: "That he may run his business free of tax" }
             correct: false
             info: { de: "Das hat mit dem Ablass nichts zu tun.", en: "That has nothing to do with indulgences." }
-          - text:
-              {
-                de: "Dass der Pfarrer ihn von der Kirchensteuer befreit",
-                en: "That the priest exempts him from church dues",
-              }
+          - text: { de: "Dass der Pfarrer ihn von Abgaben befreit", en: "That the priest exempts him from dues" }
             correct: false
             info: { de: "Abgaben und Ablass sind zweierlei.", en: "Dues and indulgences are two things." }
-          - text:
-              {
-                de: "Dass er das Recht bekommt, die Bibel vorzulesen",
-                en: "That he gets the right to read the Bible aloud",
-              }
+          - text: { de: "Dass er die Bibel vorlesen darf", en: "That he may read the Bible aloud" }
             correct: false
             info: { de: "Das erlaubte kein Ablass.", en: "No indulgence allowed that." }
         explanation:

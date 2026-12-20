@@ -161,12 +161,16 @@ blocks:
         options:
           - text:
               {
-                de: "Auch ein angesehener Bürgermeister geriet hinein, und Folter erzwang sein Geständnis.",
-                en: "Even a respected mayor was caught and torture forced his confession.",
+                de: "Ein Bürgermeister geriet hinein, Folter erzwang sein Geständnis.",
+                en: "A mayor was caught, torture forced his confession.",
               }
             correct: true
             info: { de: "Er schreibt, dass er unschuldig ist.", en: "He writes that he is innocent." }
-          - text: { de: "Wer Bürgermeister war, wurde nie verdächtigt.", en: "Whoever was mayor was never suspected." }
+          - text:
+              {
+                de: "Ein Bürgermeister wurde nie verdächtigt, nur Arme.",
+                en: "A mayor was never suspected, only the poor.",
+              }
             correct: false
             info: { de: "Junius war Bürgermeister.", en: "Junius was a mayor." }
           - text:
@@ -177,10 +181,7 @@ blocks:
             correct: false
             info: { de: "Der Brief sagt, Folter erzwang es.", en: "The letter says torture forced it." }
           - text:
-              {
-                de: "Das Gericht prüfte genau, ob Zauberei bewiesen war.",
-                en: "The court checked carefully whether magic was proved.",
-              }
+              { de: "Das Gericht prüfte, ob Zauberei bewiesen war.", en: "The court checked whether magic was proved." }
             correct: false
             info: { de: "Geständnisse unter Folter zählten.", en: "Confessions under torture counted." }
         explanation:
