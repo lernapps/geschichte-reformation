@@ -40,13 +40,9 @@ blocks:
               }
             correct: true
             info: { de: "So lehrte es die Kirche damals.", en: "That is what the Church taught then." }
-          - text: { de: "Für ein neues Haus der Kirche", en: "For a new building of the Church" }
+          - text: { de: "Für den Eintritt in ein Kloster", en: "For entry into a monastery" }
             correct: false
-            info:
-              {
-                de: "Das Geld half dabei, aber der Ablass selbst war etwas anderes.",
-                en: "The money helped with that, but the indulgence itself was something else.",
-              }
+            info: { de: "Dafür zahlte man keinen Ablass.", en: "That was not what people paid an indulgence for." }
           - text: { de: "Für die Taufe eines Kindes", en: "For the baptism of a child" }
             correct: false
             info: { de: "Die Taufe war kein Ablass.", en: "Baptism was not an indulgence." }
@@ -154,7 +150,7 @@ blocks:
             correct: false
             info:
               { de: "Gottesdienste wollten fast alle behalten.", en: "Almost everyone wanted to keep church services." }
-          - text: { de: "Dass Pfarrer die Bibel in Latein lasen", en: "That priests read the Bible in Latin" }
+          - text: { de: "Dass die Bibel nur auf Latein zu lesen war", en: "That the Bible could only be read in Latin" }
             correct: true
             info:
               { de: "Wer kein Latein konnte, verstand sie nicht.", en: "Whoever knew no Latin did not understand it." }

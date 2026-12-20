@@ -32,8 +32,8 @@
 - id: "norddeutschland-kath"
   name:
     {
-      "de": "Norddeutschland (Braunschweig, Hansestädte) (katholisch)",
-      "en": "Northern Germany (Brunswick, Hanseatic cities) (Catholic)",
+      "de": "Norddeutschland (Hansestädte und Teile) (katholisch)",
+      "en": "Northern Germany (Hanseatic cities and parts) (Catholic)",
     }
   kuerzel: "No"
   muster: 1
@@ -43,8 +43,8 @@
 - id: "norddeutschland-luth"
   name:
     {
-      "de": "Norddeutschland (Braunschweig, Hansestädte) (lutherisch)",
-      "en": "Northern Germany (Brunswick, Hanseatic cities) (Lutheran)",
+      "de": "Norddeutschland (Hansestädte und Teile) (lutherisch)",
+      "en": "Northern Germany (Hanseatic cities and parts) (Lutheran)",
     }
   kuerzel: "No"
   muster: 2
@@ -144,14 +144,18 @@
   x: 502.6
   y: 297.5
 - id: "schweiz-ref"
-  name: { "de": "Schweiz (Zürich, Bern, Basel) (reformiert)", "en": "Switzerland (Zurich, Bern, Basel) (Reformed)" }
+  name:
+    {
+      "de": "Schweiz (vor allem Zürich, Bern, Basel) (reformiert)",
+      "en": "Switzerland (mainly Zurich, Bern, Basel) (Reformed)",
+    }
   kuerzel: "Sz"
   muster: 3
   pfad: "M333.2 400.2L350.8 365.4L384.2 356.7L405.7 365.4L419.4 388.6L384.2 406.0L352.8 408.9Z"
   x: 375.8
   y: 384.5
 - id: "niederlande-ref"
-  name: { "de": "Niederlande (reformiert)", "en": "Netherlands (Reformed)" }
+  name: { "de": "Nordniederlande (Republik) (reformiert)", "en": "Northern Netherlands (Republic) (Reformed)" }
   kuerzel: "Nl"
   muster: 3
   pfad: "M282.2 252.3L282.2 226.2L309.7 194.3L352.8 191.4L354.8 226.2L333.2 261.0Z"

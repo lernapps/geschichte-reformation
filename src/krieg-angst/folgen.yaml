@@ -20,13 +20,13 @@ blocks:
 
             Nach dieser Seite kannst du beschreiben, was der Krieg für die Menschen bedeutete. Du kennst die Ursachen des Krieges von der Seite davor.
 
-            Hans lebt nicht mehr. Seine erfundene Enkelin Anna lebt in einem Dorf in Thüringen. Sie sitzt 1634 im Keller, während Soldaten im Dorf sind. Die Soldaten sind Söldner, bezahlte Kämpfer. Sie nehmen, was sie brauchen. Die Karte zeigt, welche Gebiete der Krieg besonders traf.
+            Hans ist längst gestorben. Seine erfundene Enkelin Anna lebt in einem Dorf in Thüringen. Sie sitzt 1634 im Keller, während Soldaten im Dorf sind. Die Soldaten sind Söldner, bezahlte Kämpfer. Sie nehmen, was sie brauchen. Die Karte zeigt, welche Gebiete der Krieg besonders traf.
           en: |
             **Key question: What did the war mean for people?**
 
             After this page you can describe what the war meant for people. You know the causes of the war from the page before.
 
-            Hans is no longer alive. His invented granddaughter Anna lives in a village in Thuringia. In 1634 she sits in the cellar while soldiers are in the village. The soldiers are mercenaries, paid fighters. They take what they need. The map shows which areas the war hit especially hard.
+            Hans died long ago. His invented granddaughter Anna lives in a village in Thuringia. In 1634 she sits in the cellar while soldiers are in the village. The soldiers are mercenaries, paid fighters. They take what they need. The map shows which areas the war hit especially hard.
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -86,8 +86,8 @@ blocks:
     blocks:
       - type: quote
         text:
-          de: "Die Soldaten banden den Bauern die Hände, setzten ihm einen Trichter in den Mund und gossen ihm Jauche hinein, damit er sagte, wo sein Geld versteckt sei."
-          en: "The soldiers tied the farmer's hands, put a funnel in his mouth and poured liquid manure into him so that he would say where his money was hidden."
+          de: "Die Soldaten banden dem Knecht die Hände, steckten ihm ein Holz in den Mund und gossen ihm Jauche (flüssigen Mist) hinein, damit er sagt, wo sein Geld versteckt sei."
+          en: "The soldiers tied the farmhand's hands, put a piece of wood in his mouth and poured liquid manure (dung water) into him so that he would say where his money was hidden."
         origin:
           author: Hans Jakob Christoffel von Grimmelshausen
           work: { de: "Der abenteuerliche Simplicissimus, erstes Buch", en: "Simplicissimus, book one" }

@@ -194,7 +194,7 @@ blocks:
         source:
           de: "Grundgesetz für die Bundesrepublik Deutschland, amtliches Werk, gemeinfrei"
           en: "Basic Law for the Federal Republic of Germany, official work, public domain"
-        licence: CC0-1.0
+        licence: gemeinfrei
       - type: single-choice
         id: gegenwart
         text:

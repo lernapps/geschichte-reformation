@@ -45,6 +45,12 @@ blocks:
       de: Die Thesen als Quelle lesen
       en: Reading the theses as a source
     blocks:
+      - type: text
+        text:
+          de: |
+            Eine **Quelle** stammt aus der Zeit selbst. Eine **Darstellung** wurde später geschrieben. Das Kärtchen fragt auch: **Überrest** heißt, etwas blieb zufällig erhalten, zum Beispiel eine Münze. **Tradition** heißt, jemand schrieb es absichtlich auf, damit andere es lesen.
+          en: |
+            A **source** comes from the time itself. An **account** was written later. The card also asks: **unintentional** means something was left by chance, for example a coin. **Intentional** means someone wrote it down on purpose so that others would read it.
       - type: table
         caption:
           de: Quellenkärtchen zu Luthers 95 Thesen
@@ -156,9 +162,9 @@ blocks:
       - type: text
         text:
           de: |
-            Der Papst sah das anders. Er verbot Luthers Lehre und schloss ihn 1521 aus der Kirche aus. Im selben Jahr musste Luther auf den **Reichstag** nach Worms, eine Versammlung des Kaisers mit den Fürsten. Er sollte seine Schriften widerrufen. Er tat es nicht. Der Kaiser erklärte ihn zum Geächteten: Jeder durfte ihn ergreifen. Sein Landesherr, der Kurfürst Friedrich von Sachsen, ließ ihn zum Schein entführen und versteckte ihn auf der Wartburg bei Eisenach. Dort übersetzte Luther das Neue Testament ins Deutsche.
+            Der Papst sah das anders. Er verbot Luthers Lehre und schloss ihn 1521 aus der Kirche aus. Im selben Jahr musste Luther auf den **Reichstag** nach Worms, eine Versammlung des Kaisers mit den Fürsten. Er sollte seine Schriften widerrufen. Er tat es nicht. Der Kaiser erklärte ihn zum Geächteten, also zum Vogelfreien: Jeder durfte ihn ergreifen. Sein Landesherr, der Kurfürst Friedrich von Sachsen, ließ ihn zum Schein entführen (damit er in Sicherheit war) und versteckte ihn auf der Wartburg bei Eisenach. Dort übersetzte Luther das Neue Testament ins Deutsche.
           en: |
-            The pope saw it differently. He banned Luther's teaching and expelled him from the Church in 1521. In the same year Luther had to go to the **Diet** at Worms, an assembly of the emperor and the princes. He was supposed to take back his writings. He did not. The emperor declared him an outlaw: anyone was allowed to seize him. His ruler, Elector Frederick of Saxony, had him seized in a staged kidnapping and hid him in the Wartburg near Eisenach. There Luther translated the New Testament into German.
+            The pope saw it differently. He banned Luther's teaching and expelled him from the Church in 1521. In the same year Luther had to go to the **Diet** at Worms, an assembly of the emperor and the princes. He was supposed to take back his writings. He did not. The emperor declared him an outlaw, a person without legal protection: anyone was allowed to seize him. His ruler, Elector Frederick of Saxony, had him seized in a staged kidnapping (so that he was safe) and hid him in the Wartburg near Eisenach. There Luther translated the New Testament into German.
       - type: definition
         term: { de: Reformation, en: Reformation }
         explanation:

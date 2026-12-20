@@ -39,8 +39,8 @@ blocks:
           de: "Zwei Bilder: 1 links wäscht Christus einem Jünger die Füße, 2 rechts lässt sich der Papst mit hoher Krone auf dem Thron die Füße küssen."
           en: "Two pictures: 1 left, Christ washes a disciple's feet; 2 right, the pope with a tall crown sits on a throne and has his feet kissed."
         caption:
-          de: "Nachzeichnung (Darstellung, Idee: Passional Christi und Antichristi, Wittenberg 1521). Links Christus, rechts der Papst."
-          en: "Redrawn (account, idea: Passional of Christ and Antichrist, Wittenberg 1521). Left Christ, right the pope."
+          de: "Eigene Zeichnung (Darstellung) nach der Idee des Passional Christi und Antichristi, Wittenberg 1521. Links Christus, rechts der Papst."
+          en: "Own drawing (account) after the idea of the Passional of Christ and Antichrist, Wittenberg 1521. Left Christ, right the pope."
         legend: true
         labels:
           - {
@@ -194,11 +194,14 @@ blocks:
                   wuerttemberg-kath,
                   bayern-kath,
                   oesterreich-kath,
-                  boehmen-kath,
+                  boehmen-gem,
                 ]
               orte: [wittenberg, worms]
               satz:
-                { de: "1517: Die Gebiete im Reich sind katholisch.", en: "1517: The areas in the Empire are Catholic." }
+                {
+                  de: "1517: Die Gebiete im Reich sind katholisch, nur Böhmen ist gemischt.",
+                  en: "1517: The areas in the Empire are Catholic, only Bohemia is mixed.",
+                }
               ausschnitt: { west: 3, ost: 19, sued: 45.5, nord: 55 }
             - id: s1530
               name: { de: "1530", en: "1530" }
@@ -213,7 +216,7 @@ blocks:
                   wuerttemberg-kath,
                   bayern-kath,
                   oesterreich-kath,
-                  boehmen-kath,
+                  boehmen-gem,
                   schweiz-ref,
                 ]
               orte: [wittenberg, worms]
@@ -236,8 +239,8 @@ blocks:
               }
             karte: { de: "Konfessionskarte des Reiches.", en: "Map of the denominations in the Empire." }
         nojs:
-          de: "Karte des Reiches: 1517 sind alle Gebiete katholisch. 1530 sind Sachsen mit Thüringen, Hessen und Norddeutschland lutherisch, in der Schweiz entsteht die reformierte Richtung."
-          en: "Map of the Empire: in 1517 all areas are Catholic. By 1530 Saxony with Thuringia, Hesse and Northern Germany are Lutheran and in Switzerland the Reformed branch arises."
+          de: "Karte des Reiches (stark vereinfacht): 1517 sind alle Gebiete katholisch, nur Böhmen ist gemischt. 1530 sind das Kurfürstentum Sachsen mit Thüringen, Hessen und Norddeutschland lutherisch, in der Schweiz entsteht die reformierte Richtung."
+          en: "Map of the Empire: in 1517 all areas are Catholic, only Bohemia is mixed. By 1530 Saxony with Thuringia, Hesse and Northern Germany are Lutheran and in Switzerland the Reformed branch arises."
   - type: section
     id: uebung
     title:

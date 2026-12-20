@@ -38,7 +38,7 @@ blocks:
           de: |
             Der **Westfälische Friede** regelte vor allem:
 
-            - **Glaube:** Katholiken, Lutheraner und Reformierte haben im Reich gleiche Rechte. Als Maßstab dient der Stand von 1624. Wer damals zu einer Kirche gehörte, durfte dabei bleiben.
+            - **Glaube:** Katholiken, Lutheraner und Reformierte haben im Reich gleiche Rechte. Als Maßstab dient der Stand von 1624. Wer 1624 zu einer Kirche gehörte, durfte dabei bleiben.
             - **Macht:** Die Fürsten im Reich behalten ihre Rechte. Die Macht des Kaisers wird kleiner.
             - **Gebiete:** Schweden bekommt Vorpommern, Frankreich Teile des Elsass. Die Niederlande und die Schweiz gelten als eigene Staaten.
 
@@ -46,7 +46,7 @@ blocks:
           en: |
             The **Peace of Westphalia** settled mainly:
 
-            - **Faith:** Catholics, Lutherans and Reformed have equal rights in the Empire. The yardstick is the state of 1624. Whoever then belonged to a church could stay with it.
+            - **Faith:** Catholics, Lutherans and Reformed have equal rights in the Empire. The yardstick is the state of 1624. Whoever belonged in 1624 to a church could stay with it.
             - **Power:** The princes in the Empire keep their rights. The emperor's power gets smaller.
             - **Territory:** Sweden gets Western Pomerania, France parts of Alsace. The Netherlands and Switzerland count as states of their own.
 
@@ -193,8 +193,8 @@ blocks:
             correct: false
             info: { de: "Die Konfessionen blieben gleichberechtigt.", en: "The denominations stayed equal." }
         explanation:
-          de: "1648 gehörte zu den Rechten der Frieden auch die reformierte Konfession."
-          en: "In 1648 the Reformed denomination was also covered by the rights."
+          de: "Der Friede von 1648 schloss auch die reformierte Konfession ein."
+          en: "The peace of 1648 also included the Reformed denomination."
       - type: multiple-choice
         id: gebiete-friede
         text:
@@ -219,7 +219,7 @@ blocks:
           de: "Ordne die Glaubensregeln nach ihrer Zeit."
           en: "Put the faith rules in order of time."
         items:
-          - { de: "Der Kaiser verbietet Luthers Lehre.", en: "The emperor bans Luther's teaching." }
+          - { de: "Der Papst verbietet Luthers Lehre.", en: "The pope bans Luther's teaching." }
           - {
               de: "Der Landesherr wählt zwischen katholisch und lutherisch.",
               en: "The ruler chooses between Catholic and Lutheran.",
@@ -231,8 +231,8 @@ blocks:
       - type: true-false
         id: urteil-friede
         text:
-          de: "Der Westfälische Friede brachte allen Menschen im Reich Religionsfreiheit."
-          en: "The Peace of Westphalia brought religious freedom to all people in the Empire."
+          de: "Nach dem Westfälischen Frieden durfte jeder Mensch im Reich frei seinen Glauben wählen."
+          en: "After the Peace of Westphalia every person in the Empire could freely choose their faith."
         answer: false
         explanation:
           de: "Falsch. Er schützte die drei Konfessionen, aber nicht alle Menschen. Freie Wahl des Glaubens kam viel später."

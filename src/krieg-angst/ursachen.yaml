@@ -20,13 +20,13 @@ blocks:
 
             Nach dieser Seite kannst du erklären, welche religiösen und politischen Ursachen den Dreißigjährigen Krieg auslösten. Du kennst den Religionsfrieden von 1555.
 
-            Am 23. Mai 1618 werfen protestantische Adlige in Prag zwei Statthalter des katholischen Kaisers und einen Schreiber aus dem Fenster der Burg. Alle drei überleben. Der Streit ist nun offen. Hans, der erfundene Bauer aus Thüringen, hört die Nachricht Wochen später. Er ahnt nicht, wie lange es dauern wird.
+            Am 23. Mai 1618 werfen protestantische Adlige in Prag zwei Statthalter des katholischen Kaisers und einen Schreiber aus dem Fenster der Burg. Alle drei überleben. Der Streit ist nun offen. Peter, ein erfundener Bauer aus Thüringen und Sohn von Hans, hört die Nachricht Wochen später. Er ahnt nicht, wie lange es dauern wird.
           en: |
             **Key question: How did a dispute about faith become a war?**
 
             After this page you can explain which religious and political causes triggered the Thirty Years' War. You know the religious peace of 1555.
 
-            On 23 May 1618 Protestant nobles in Prague throw two governors of the Catholic emperor and a clerk out of a window of the castle. All three survive. The dispute is now open. Hans, the invented farmer from Thuringia, hears the news weeks later. He does not guess how long it will last.
+            On 23 May 1618 Protestant nobles in Prague throw two governors of the Catholic emperor and a clerk out of a window of the castle. All three survive. The dispute is now open. Peter, an invented farmer from Thuringia and son of Hans, hears the news weeks later. He does not guess how long it will last.
   - type: section
     id: erklaerung
     title:
@@ -36,7 +36,7 @@ blocks:
       - type: text
         text:
           de: |
-            Der Frieden von 1555 hielt, aber er hatte Lücken. Die reformierte Richtung war nicht anerkannt, doch die Pfalz und andere Gebiete wurden reformiert. Katholische Fürsten wollten Gebiete zurückgewinnen. Bis 1618 gab es deshalb zwei Bündnisse: die protestantische **Union** und die katholische **Liga**.
+            Der Friede von 1555 hielt, aber er hatte Lücken. Die reformierte Richtung war nicht anerkannt, doch die Pfalz und andere Gebiete wurden reformiert. Katholische Fürsten wollten Gebiete zurückgewinnen. Bis 1618 gab es deshalb zwei Bündnisse: die protestantische **Union** und die katholische **Liga**.
 
             Dazu kam Politik. Die Habsburger, die Kaiser, wollten im Reich mehr Macht. Fürsten wollten ihre Rechte behalten. Frankreich, Schweden und andere fürchteten oder nutzten die Macht der Habsburger. So wurde ein Streit in Böhmen zu einem Krieg, der das ganze Reich erfasste.
           en: |
@@ -60,7 +60,7 @@ blocks:
                   norddeutschland-luth,
                   hessen-luth,
                   rheinland-kath,
-                  pfalz-luth,
+                  pfalz-kath,
                   wuerttemberg-luth,
                   bayern-kath,
                   oesterreich-kath,
@@ -111,7 +111,7 @@ blocks:
               }
             karte: { de: "Konfessionskarte des Reiches 1618.", en: "Map of the denominations in the Empire in 1618." }
         nojs:
-          de: "Karte des Reiches: 1555 gelten katholisch und lutherisch, 1618 ist die Pfalz reformiert, Hessen gemischt und Böhmen gemischt."
+          de: "Karte des Reiches (stark vereinfacht): 1555 gelten katholisch und lutherisch, 1618 ist die Pfalz reformiert, Hessen gemischt und Böhmen gemischt."
           en: "Map of the Empire: in 1555 Catholic and Lutheran apply, by 1618 the Palatinate is Reformed, Hesse mixed and Bohemia mixed."
       - type: definition
         term: { de: Liga, en: League }
@@ -121,8 +121,8 @@ blocks:
   - type: section
     id: quelle
     title:
-      de: Die Quelle zum Fenstersturz
-      en: The source on the defenestration
+      de: Quelle und Darstellung zum Fenstersturz
+      en: Source and account on the defenestration
     blocks:
       - type: text
         text:
@@ -198,8 +198,8 @@ blocks:
           en: "The defenestration of Prague alone was the cause of the war."
         answer: false
         explanation:
-          de: "Falsch. Er war der Anlass. Die Ursachen lagen im Streit um Glauben und Macht."
-          en: "False. It was the occasion. The causes lay in the dispute about faith and power."
+          de: "Falsch. Er war der Anlass, also der Funke. Die Ursachen, also die tieferen Gründe, lagen im Streit um Glauben und Macht."
+          en: "False. It was the occasion, the spark. The causes, the deeper reasons, lay in the dispute about faith and power."
       - type: number
         id: jahre-seit-frieden
         text:

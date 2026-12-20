@@ -123,13 +123,13 @@ blocks:
                   wuerttemberg-kath,
                   bayern-kath,
                   oesterreich-kath,
-                  boehmen-kath,
+                  boehmen-gem,
                   schweiz-ref,
                 ]
               orte: [wittenberg, augsburg]
               satz:
                 {
-                  de: "1530: Der Norden und die Mitte sind lutherisch, Süden und Westen katholisch.",
+                  de: "1530: Der Norden und Thüringen sind lutherisch, Süden und Westen katholisch.",
                   en: "1530: The north and the middle are Lutheran, the south and west Catholic.",
                 }
               ausschnitt: { west: 3, ost: 19, sued: 45.5, nord: 55 }
@@ -142,7 +142,7 @@ blocks:
                   norddeutschland-luth,
                   hessen-luth,
                   rheinland-kath,
-                  pfalz-luth,
+                  pfalz-kath,
                   wuerttemberg-luth,
                   bayern-kath,
                   oesterreich-kath,
@@ -152,8 +152,8 @@ blocks:
               orte: [wittenberg, augsburg]
               satz:
                 {
-                  de: "1555: Brandenburg, die Pfalz und Württemberg sind lutherisch geworden. Böhmen ist gemischt.",
-                  en: "1555: Brandenburg, the Palatinate and Württemberg have become Lutheran. Bohemia is mixed.",
+                  de: "1555: Brandenburg und Württemberg sind lutherisch geworden. Böhmen ist gemischt.",
+                  en: "1555: Brandenburg and Württemberg have become Lutheran. Bohemia is mixed.",
                 }
               ausschnitt: { west: 3, ost: 19, sued: 45.5, nord: 55 }
           texte:
@@ -167,10 +167,11 @@ blocks:
                 de: "Die Kürzel stehen in der Karte, die Namen in der Liste.",
                 en: "The letters are in the map, the names in the list.",
               }
-            karte: { de: "Konfessionskarte des Reiches 1555.", en: "Map of the denominations in the Empire in 1555." }
+            karte:
+              { de: "Konfessionskarte Mitteleuropas 1555.", en: "Map of the denominations in Central Europe in 1555." }
         nojs:
-          de: "Karte des Reiches 1555: Sachsen mit Thüringen, Brandenburg, Norddeutschland, Hessen, die Pfalz und Württemberg sind lutherisch. Bayern, Österreich und die geistlichen Fürstentümer am Rhein sind katholisch, Böhmen ist gemischt."
-          en: "Map of the Empire in 1555: Saxony with Thuringia, Brandenburg, Northern Germany, Hesse, the Palatinate and Württemberg are Lutheran. Bavaria, Austria and the church states on the Rhine are Catholic, Bohemia is mixed."
+          de: "Karte Mitteleuropas 1555 (stark vereinfacht): Sachsen mit Thüringen, Brandenburg, Norddeutschland, Hessen und Württemberg sind lutherisch. Bayern, die Pfalz, Österreich und die geistlichen Fürstentümer am Rhein sind katholisch, Böhmen ist gemischt."
+          en: "Map of Central Europe in 1555 (much simplified): Saxony with Thuringia, Brandenburg, Northern Germany, Hesse and Württemberg are Lutheran. Bavaria, the Palatinate, Austria and the church states on the Rhine are Catholic, Bohemia is mixed."
   - type: section
     id: uebung
     title:
