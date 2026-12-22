@@ -1,0 +1,86 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das brauchst du hier
+  en: What you need here
+description:
+  de: Der Zeitstrahl und zwei Dinge, die dir in diesem Kapitel helfen.
+  en: The timeline and two things that help you in this chapter.
+recap: [geschichte/grundherrschaft, geschichte/fuerstenmacht]
+scope:
+  de: |
+    Diese Seite wiederholt, was du für das Kapitel „Bauern und Fürsten“ brauchst. Der Bauernkrieg und der Religionsfriede liegen zwischen 1524 und 1555, also in der Neuzeit. In der Grundherrschaft waren die meisten Bauern von einem Herrn abhängig, dem Grundherrn. Sie gaben ihm Abgaben, zum Beispiel einen Teil der Ernte, und leisteten Frondienste, also Arbeit für ihn, etwa auf seinem Feld. Im Heiligen Römischen Reich wurden die Fürsten immer mächtiger, und die Macht des Königs nahm ab.
+  en: |
+    This page repeats what you need for the chapter "Farmers and princes". The Peasants' War and the religious peace lie between 1524 and 1555, in modern times. Under manorialism most farmers depended on a lord. They gave him dues, for example a part of the harvest, and did labour services, that is work for him, for instance on his field. In the Holy Roman Empire the princes became ever more powerful, and the power of the king declined.
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Wo wir in der Zeit sind
+      en: Where we are in time
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Aufgabe:** Lies am Zeitstrahl ab, in welcher Epoche der Bauernkrieg und der Religionsfriede liegen.
+          en: |
+            **Task:** Read from the timeline in which period the Peasants' War and the religious peace lie.
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt: { von: 1524, bis: 1555, name: { de: "Bauern und Fürsten", en: "Farmers and princes" } }
+          texte:
+            massstab: { de: "Der ganze Zeitstrahl", en: "The whole timeline" }
+            kaestchen: { de: "", en: "" }
+            satz:
+              {
+                de: "Zeitstrahl: Bauernkrieg und Religionsfriede von 1524 bis 1555, in der Neuzeit.",
+                en: "Timeline: the Peasants' War and the religious peace from 1524 to 1555, in modern times.",
+              }
+            ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
+            antike: { de: "Antike", en: "Ancient times" }
+            mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
+            neuzeit: { de: "Neuzeit", en: "Modern times" }
+            schrift: { de: "ca. 3000 v. Chr.", en: "about 3000 BC" }
+            christi: { de: "Christi Geburt", en: "Birth of Christ" }
+            heute: { de: "heute", en: "today" }
+            vChr: { de: "v. Chr.", en: "BC" }
+            ereignisse: { de: "Eingetragen:", en: "Marked:" }
+            davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
+            ausschnitt: { de: "Ausschnitt", en: "Close-up" }
+        nojs:
+          de: "Zeitstrahl: Bauernkrieg und Religionsfriede von 1524 bis 1555, in der Neuzeit."
+          en: "Timeline: the Peasants' War and the religious peace from 1524 to 1555, in modern times."
+      - type: text
+        text:
+          de: |
+            **Leitfrage dieses Kapitels: War die Reformation für die Bauern ein Gewinn?**
+
+            In diesem Kapitel geht es um Bauern und Fürsten. Damit du verstehst, warum sie stritten, brauchst du zwei Dinge. Kannst du das schon?
+
+            - **Grundherrschaft:** Ich kann erklären, wie Bauern unter einem Grundherrn lebten und arbeiteten. Sie mussten ihm Abgaben geben, zum Beispiel einen Teil der Ernte. Sie mussten Frondienste leisten, also für ihn arbeiten.
+            - **Aufstieg der Landesfürsten:** Ich kann erklären, warum im Heiligen Römischen Reich die Fürsten immer mächtiger wurden und die Macht des Königs abnahm.
+          en: |
+            **Key question of this chapter: Was the Reformation a gain for the farmers?**
+
+            This chapter is about farmers and princes. To understand why they quarrelled, you need two things. Can you do this already?
+
+            - **Manorialism:** I can explain how farmers lived and worked under a lord. They had to give him dues, for example a part of the harvest. They had to do labour services, that is, work for him.
+            - **Rise of the territorial princes:** I can explain why the princes in the Holy Roman Empire became ever more powerful and the power of the king declined.
+      - type: self-test
+        question:
+          de: "Was musste ein Bauer seinem Grundherrn oft geben oder leisten?"
+          en: "What often did a farmer have to give or do for his landlord?"
+        options:
+          - text: { de: "Gar nichts, er war ja frei.", en: "Nothing at all, he was free." }
+            correct: false
+            info: { de: "Die meisten Bauern waren von einem Herrn abhängig.", en: "Most farmers depended on a lord." }
+          - text: { de: "Abgaben und Frondienste", en: "Dues and labour services" }
+            correct: true
+            info:
+              {
+                de: "Zum Beispiel einen Teil der Ernte und Arbeit auf dem Feld des Herrn.",
+                en: "For example a part of the harvest and work on the lord's field.",
+              }
+        right: { de: "Genau.", en: "Right." }
+        wrong: { de: "Nicht ganz. Lies die Antwort genau.", en: "Not quite. Read the answer again." }

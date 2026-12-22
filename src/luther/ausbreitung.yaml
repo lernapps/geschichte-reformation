@@ -1,0 +1,516 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Ausbreitung der Reformation
+  en: Spread of the Reformation
+description:
+  de: Warum sich die Reformation schnell ausbreitete und welche Rolle Buchdruck und Flugblätter spielten.
+  en: Why the Reformation spread quickly and what role printing and flysheets played.
+competencies: [ausbreitung-der-reformation]
+scope:
+  de: |
+    Aus Luthers Streit wurde eine Bewegung. Der Buchdruck machte Flugblätter und Schriften billig; Händler, Städte und Märkte trugen sie weiter, und Texte wurden in Wirtshäusern vorgelesen, sodass auch Menschen sie hörten, die nicht lesen konnten. Ein Flugblatt ist ein einzelnes bedrucktes Blatt mit Bild und kurzem Text, das überzeugen will; auch Luthers Gegner druckten Blätter. Das Passional Christi und Antichristi (1521, Holzschnitte von Lucas Cranach) ist eine Flugschrift, also ein kleines gedrucktes Heft, die Christus mit Dornenkrone neben den gekrönten Papst stellt und für Luthers Sache wirbt. Fürsten unterstützten die Lehre, auch weil sie selbst über die Kirche in ihrem Land bestimmen wollten: Der Kurfürst von Sachsen schützte Luther, ein Landgraf von Hessen führte die Lehre früh ein. Der Kaiser war gegen Luther. 1529 protestierten lutherische Fürsten auf dem Reichstag in Speyer gegen einen Beschluss, der die neue Lehre zurückdrängen sollte; seither heißen die Anhänger Protestanten. Eine Konfession ist eine christliche Glaubensrichtung mit eigener Lehre und eigenem Gottesdienst. 1517 waren die Gebiete im Reich katholisch, nur Böhmen war gemischt; 1530 waren Sachsen, Hessen und Norddeutschland lutherisch, Bayern katholisch, in der Schweiz entstanden die Reformierten, eine zweite protestantische Konfession. Die Konfession hing am Landesherrn, die Menschen wählten nicht frei. Urteil: Luther wollte die Kirche erneuern, nicht spalten; die Spaltung entstand aus dem Streit, den Verboten und dem Eingreifen der Fürsten.
+  en: |
+    Luther's dispute became a movement. Printing made flysheets and writings cheap; traders, towns and markets carried them on, and texts were read aloud in inns, so that people who could not read heard them too. A flysheet is a single printed sheet with a picture and a short text that wants to convince; Luther's opponents printed sheets as well. The Passional of Christ and Antichrist (1521, woodcuts by Lucas Cranach) is a pamphlet, a small printed booklet, that puts Christ with the crown of thorns next to the crowned pope and promotes Luther's cause. Princes supported the teaching, also because they wanted to decide about the Church in their own land: the Elector of Saxony protected Luther, a landgrave of Hesse introduced the teaching early. The emperor was against Luther. In 1529 Lutheran princes protested at the Diet in Speyer against a decision that was meant to push back the new teaching; since then the followers are called Protestants. A denomination is a Christian faith with its own teaching and its own service. In 1517 the areas in the Empire were Catholic, only Bohemia was mixed; in 1530 Saxony, Hesse and Northern Germany were Lutheran, Bavaria Catholic, and the Reformed, a second Protestant denomination, arose in Switzerland. The denomination depended on the ruler; people did not choose freely. Judgement: Luther wanted to renew the Church, not split it; the split came from the dispute, the bans and the intervention of the princes.
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Ein Blatt geht von Hand zu Hand
+      en: A sheet passes from hand to hand
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Wie wurde aus Luthers Streit eine Bewegung?**
+
+            Nach dieser Seite kannst du erklären, warum sich die Reformation so schnell ausbreitete.
+
+            Hans, der erfundene Bauer aus Thüringen, bekommt 1521 ein Blatt zugesteckt. Es ist ein **Flugblatt**, also ein einzelnes bedrucktes Blatt mit Bild und kurzem Text. Weil es billig ist, kaufen es viele. Weil jemand es laut vorliest, versteht auch Hans, was darin steht. Wer es gedruckt hat, will ihn überzeugen.
+          en: |
+            **Key question: How did Luther's dispute become a movement?**
+
+            After this page you can explain why the Reformation spread so quickly.
+
+            Hans, the invented farmer from Thuringia, is handed a sheet in 1521. It is a **flysheet**, a single printed sheet with a picture and a short text. Because it is cheap, many buy it. Because someone reads it aloud, Hans also understands what it says. Whoever printed it wants to convince him.
+  - type: section
+    id: quelle
+    title:
+      de: Eine Flugschrift lesen
+      en: Reading a pamphlet
+    blocks:
+      - type: text
+        text:
+          de: |
+            Wie brachte Luthers Seite die Menschen gegen den Papst auf? Dafür nutzte sie auch **Flugschriften**: kleine gedruckte Hefte, die wie Flugblätter überzeugen wollen. Vergleiche die linke und die rechte Seite.
+          en: |
+            How did Luther's side turn people against the pope? For this it also used **pamphlets**: small printed booklets that want to convince, like flysheets. Compare the left page and the right page.
+      - type: figure
+        image: images/passional-christi-antichristi-1521.jpg
+        alt:
+          {
+            de: "Aufgeschlagenes Buch: Links wird Christus mit Dornenkrone verspottet, rechts erhält ein Papst die Tiara von knienden Bischöfen.",
+            en: "Open book: on the left Christ is mocked with a crown of thorns, on the right a pope receives the tiara from kneeling bishops.",
+          }
+        caption:
+          {
+            de: "Flugschrift von 1521: Links wird Christus verspottet, rechts wird der Papst gekrönt. Sie vergleicht beide.",
+            en: "Pamphlet of 1521: on the left Christ is mocked, on the right the pope is crowned. It compares the two.",
+          }
+        author: "Lucas Cranach d. Ä. (Holzschnitte), Exemplar der British Library"
+        source: "https://commons.wikimedia.org/wiki/File:Christ_mocked_-_pope_venerated.jpg"
+        licence: gemeinfrei
+      - type: text
+        text:
+          de: |
+            Die Flugschrift heißt **Passional Christi und Antichristi** und entstand 1521 in Wittenberg. Darin standen Holzschnitte, also gedruckte Bilder, von Lucas Cranach neben Bibelversen und Sätzen aus dem Kirchenrecht, also den Gesetzen der Kirche.
+
+            So sah jeder den Gegensatz: Christus trägt eine Dornenkrone, der Papst dagegen eine prächtige Krone. Ein Vers aus der Bibel erklärt, warum das ein Vorwurf ist. Jesus sagt darin, dass er keine weltliche Macht will. Der Papst aber zeigt mit der Krone seine Macht:
+          en: |
+            The pamphlet is called **Passional of Christ and Antichrist** and was made in Wittenberg in 1521. In it, woodcuts, that is printed pictures, by Lucas Cranach stood next to Bible verses and sentences from Church law, that is, the Church's own laws.
+
+            So everyone could see the contrast: Christ wears a crown of thorns, the pope by contrast a splendid crown. A verse from the Bible explains why this is an accusation. In it Jesus says that he does not want worldly power. The pope, however, shows his power with the crown:
+      - type: quote
+        text:
+          de: "Mein Reich ist nicht von dieser Welt."
+          en: "My kingdom is not of this world."
+        origin:
+          author: Jesus Christus
+          work:
+            {
+              de: "Evangelium nach Johannes 18,36 (Lutherbibel, Ausgabe von 1545)",
+              en: "Gospel of John 18:36 (Luther Bible, edition of 1545)",
+            }
+          year: 1545
+        source: { de: "Lutherbibel 1545, gemeinfrei", en: "Luther Bible 1545, public domain" }
+        licence: CC0-1.0
+      - type: text
+        text:
+          de: |
+            Wer machte die Flugschrift, für wen und warum? Das Quellenkärtchen antwortet. Die letzte Zeile des Kärtchens fragt, ob sie zufällig erhalten blieb (**Überrest**) oder absichtlich gemacht wurde, damit andere es lesen (**Tradition**).
+          en: |
+            Who made the pamphlet, for whom and why? The source card answers. The last row of the card asks whether it was left by chance (**unintentional**) or made on purpose so that others would read it (**intentional**).
+      - type: table
+        caption:
+          de: Quellenkärtchen zum Passional
+          en: Source card for the Passional
+        header:
+          - { de: Frage, en: Question }
+          - { de: Antwort, en: Answer }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - {
+                de: "Eine Flugschrift mit Holzschnitten und kurzen Texten, die zwei Bilder vergleicht",
+                en: "A pamphlet with woodcuts and short texts that compares two pictures",
+              }
+          - - { de: "Wer?", en: "Who?" }
+            - {
+                de: "Holzschnitte von Lucas Cranach, Texte aus dem Kreis um Luther",
+                en: "Pictures by Lucas Cranach, texts from the circle around Luther",
+              }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "1521, in Wittenberg", en: "1521, in Wittenberg" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - {
+                de: "Für Menschen, die kaum lesen konnten, und zum Vorlesen",
+                en: "For people who could hardly read, and for reading aloud",
+              }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Es soll zeigen, dass der Papst nicht wie Christus lebt. Es wirbt für Luthers Sache.",
+                en: "It is meant to show that the pope does not live like Christ. It promotes Luther's cause.",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Unintentional or intentional?" }
+            - {
+                de: "Tradition: Es wurde absichtlich gemacht, um zu überzeugen.",
+                en: "Intentional: It was made on purpose to convince.",
+              }
+      - type: single-choice
+        id: flugblatt-merke
+        text:
+          de: "Was zeigt diese Flugschrift?"
+          en: "What does this pamphlet show?"
+        options:
+          - text: { de: "Wie der Papst wirklich lebte", en: "How the pope really lived" }
+            correct: false
+            info:
+              {
+                de: "Die Flugschrift wirbt wie ein Flugblatt: Sie zeigt eine Sicht, nicht den ganzen Alltag.",
+                en: "The pamphlet campaigns like a flysheet: it shows one view, not everyday life.",
+              }
+          - text: { de: "Wie jemand will, dass du den Papst siehst", en: "How someone wants you to see the pope" }
+            correct: true
+            info:
+              {
+                de: "Es will überzeugen und wirbt für Luthers Sache.",
+                en: "It wants to convince and promotes Luther's cause.",
+              }
+        explanation:
+          de: "Die Flugschrift zeigt nicht einfach, wie es war. Sie zeigt, wie jemand will, dass du es siehst."
+          en: "The pamphlet does not simply show how things were. It shows how someone wants you to see it."
+  - type: section
+    id: erklaerung
+    title:
+      de: Warum sich die Lehre ausbreitete
+      en: Why the teaching spread
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Der Druck.** Ein Maler zeichnete das Bild, und der Drucker druckte davon viele Blätter. Weil der Buchdruck Schriften billig machte, konnten Händler sie in viele Städte tragen. Auf dem Markt oder im Wirtshaus las jemand sie vor. So erfuhren auch Menschen davon, die nicht lesen konnten. Auch Luthers Gegner druckten Blätter, denn sie wollten den alten Glauben verteidigen.
+
+            **Die Fürsten.** Ein Fürst, der ein Gebiet regierte, hieß Landesherr. Manche Landesherren unterstützten Luther, auch weil sie dann selbst über die Kirche in ihrem Land bestimmen konnten. Der Kurfürst von Sachsen schützte Luther, und ein Landgraf von Hessen führte die Lehre früh ein. Der Kaiser dagegen wollte einen einzigen Glauben im Reich. Welche Konfession in einem Gebiet galt, hing vom Landesherrn ab. Die Menschen wählten nicht frei.
+
+            **Der Protest.** 1529 wollte der Reichstag in Speyer, also die Versammlung des Kaisers mit den Fürsten und Reichsstädten, die neue Lehre zurückdrängen. Die lutherischen Fürsten protestierten gegen diesen Beschluss. Seitdem heißen die Anhänger der Lehre **Protestanten**.
+
+            **Die Konfessionen.** So entstand neben der katholischen eine lutherische **Konfession**, also eine eigene Glaubensrichtung. Bald gab es auch die Reformierten, eine zweite protestantische Konfession aus der Schweiz.
+          en: |
+            **Printing.** A painter drew the picture, and the printer printed many sheets of it. Because printing made writings cheap, traders could carry them to many towns. In the market or in the inn someone read them aloud. So people who could not read heard of them too. Luther's opponents printed sheets as well, for they wanted to defend the old faith.
+
+            **The princes.** A prince who ruled an area was its ruler. Some rulers supported Luther, also because they could then decide about the Church in their own land. The Elector of Saxony protected Luther, and a landgrave of Hesse introduced the teaching early. The emperor, by contrast, wanted a single faith in the Empire. Which denomination was valid in an area depended on its ruler. People did not choose freely.
+
+            **The protest.** In 1529 the Diet in Speyer, the assembly of the emperor with the princes and imperial cities, wanted to push back the new teaching. The Lutheran princes protested against this decision. Since then the followers of the teaching are called **Protestants**.
+
+            **The denominations.** So a Lutheran **denomination** arose next to the Catholic one, that is, a branch of the faith of its own. Soon there were also the Reformed, a second Protestant denomination from Switzerland.
+      - type: definition
+        term: { de: Flugblatt, en: Flysheet }
+        explanation:
+          de: Ein einzelnes bedrucktes Blatt mit Bild und kurzem Text, das Meinungen verbreiten sollte.
+          en: A single printed sheet with a picture and a short text that was meant to spread opinions.
+      - type: definition
+        term: { de: Konfession, en: Denomination }
+        explanation:
+          de: Eine christliche Glaubensrichtung mit eigener Lehre und eigenem Gottesdienst, zum Beispiel katholisch oder lutherisch.
+          en: A Christian faith with its own teaching and its own service, for example Catholic or Lutheran.
+      - type: text
+        text:
+          de: |
+            **Die Karte** zeigt einen Ausschnitt von Europa. Die gemusterten Flächen sind Gebiete im Reich und in der Schweiz, stark vereinfacht. Punkte sind Orte. Farbe, Muster und Name eines Gebiets zeigen seine Konfession. „Gemischt“ heißt: Dort gibt es mehr als eine Glaubensrichtung. Unter der Karte stehen die Gebiete als Liste.
+
+            Mit den Knöpfen über der Karte wählst du den **Stand**, also das Jahr, das die Karte zeigt. Ein dicker Rand und das Wort „neu“ heißen: seit dem Stand davor neu oder verändert.
+
+            **Aufgabe:** In welchen Gebieten galt 1517 und 1530 welche Konfession?
+          en: |
+            **The map** shows a part of Europe. The patterned shapes are areas in the Empire and in Switzerland, much simplified. Dots are places. The colour, pattern and name of an area show its denomination. "Mixed" means: there is more than one branch of the faith there. Below the map the areas are listed.
+
+            With the buttons above the map you choose the **stage**, that is, the year the map shows. A thick border and the word "new" mean: new or changed since the stage before.
+
+            **Task:** Which denomination was valid in which areas in 1517 and in 1530?
+      - type: vue-component
+        component: KarteAnzeige
+        props:
+          grundkarte: { data: europa-grundkarte }
+          gebiete: { data: konfessionen-gebiete }
+          orte: { data: orte }
+          start: s1517
+          staende:
+            - id: s1517
+              name: { de: "1517", en: "1517" }
+              gebiete:
+                [
+                  sachsen-kath,
+                  brandenburg-kath,
+                  norddeutschland-kath,
+                  hessen-kath,
+                  rheinland-kath,
+                  pfalz-kath,
+                  wuerttemberg-kath,
+                  bayern-kath,
+                  oesterreich-kath,
+                  boehmen-gem,
+                ]
+              orte: [wittenberg]
+              satz:
+                {
+                  de: "1517: Die Gebiete im Reich sind katholisch, nur Böhmen ist gemischt.",
+                  en: "1517: The areas in the Empire are Catholic, only Bohemia is mixed.",
+                }
+              ausschnitt: { west: 3, ost: 19, sued: 45.5, nord: 55 }
+            - id: s1530
+              name: { de: "1530", en: "1530" }
+              gebiete:
+                [
+                  sachsen-luth,
+                  brandenburg-kath,
+                  norddeutschland-luth,
+                  hessen-luth,
+                  rheinland-kath,
+                  pfalz-kath,
+                  wuerttemberg-kath,
+                  bayern-kath,
+                  oesterreich-kath,
+                  boehmen-gem,
+                  schweiz-ref,
+                ]
+              orte: [wittenberg]
+              satz:
+                {
+                  de: "1530: Sachsen, Hessen und Norddeutschland sind lutherisch. In der Schweiz entstehen die Reformierten, eine zweite protestantische Konfession.",
+                  en: "1530: Saxony, Hesse and Northern Germany are Lutheran. In Switzerland the Reformed appear, a second Protestant denomination.",
+                }
+              ausschnitt: { west: 3, ost: 19, sued: 45.5, nord: 55 }
+          texte:
+            staende: { de: "Stand der Karte", en: "Stage of the map" }
+            gebiete: { de: "Gebiete:", en: "Areas:" }
+            orte: { de: "Orte:", en: "Places:" }
+            neu: { de: "neu", en: "new" }
+            neuLegende: { de: "neu", en: "new" }
+            schmal:
+              {
+                de: "Die Kürzel stehen in der Karte, die Namen in der Liste.",
+                en: "The letters are in the map, the names in the list.",
+              }
+            karte: { de: "Konfessionskarte des Reiches.", en: "Map of the denominations in the Empire." }
+        nojs:
+          de: "Karte des Reiches (stark vereinfacht): 1517 sind alle Gebiete katholisch, nur Böhmen ist gemischt. 1530 sind das Kurfürstentum Sachsen mit Thüringen, Hessen und Norddeutschland lutherisch, in der Schweiz entstehen die Reformierten, eine zweite protestantische Konfession."
+          en: "Map of the Empire: in 1517 all areas are Catholic, only Bohemia is mixed. By 1530 Saxony with Thuringia, Hesse and Northern Germany are Lutheran and in Switzerland the Reformed arise, a second Protestant denomination."
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: single-choice
+        id: flugblatt-wirkung
+        text:
+          {
+            de: "Ein Gegner Luthers druckt ein Flugblatt, das Luther als Teufelsdiener zeigt. Was sagt es über die Zeit?",
+            en: "An opponent of Luther prints a flysheet that shows Luther as the devil's servant. What does it tell about the time?",
+          }
+        options:
+          - text:
+              { de: "Nur die Anhänger Luthers druckten Flugblätter.", en: "Only Luther's followers printed flysheets." }
+            correct: false
+            info: { de: "Auch Gegner druckten Blätter.", en: "Opponents printed sheets too." }
+          - text:
+              {
+                de: "Das Blatt zeigt, wie Luther wirklich aussah und lebte.",
+                en: "The sheet shows how Luther really looked and lived.",
+              }
+            correct: false
+            info:
+              {
+                de: "Ein Flugblatt zeichnet ein Bild nach eigenem Willen.",
+                en: "A flysheet draws a picture as it wants.",
+              }
+          - text:
+              {
+                de: "Beide Seiten nutzten Bilder, um zu überzeugen, nicht um zu berichten.",
+                en: "Both sides used pictures to convince, not to report.",
+              }
+            correct: true
+            info: { de: "Flugblätter waren Werbung für eine Sicht.", en: "Flysheets were advertising for a view." }
+          - text:
+              {
+                de: "Flugblätter durften nur der Kaiser drucken lassen.",
+                en: "Only the emperor was allowed to have flysheets printed.",
+              }
+            correct: false
+            info: { de: "Drucker konnten sie billig herstellen.", en: "Printers could make them cheaply." }
+        explanation:
+          {
+            de: "Ein Flugblatt will überzeugen. Es zeigt eine Sicht.",
+            en: "A flysheet wants to convince. It shows a view.",
+          }
+      - type: multiple-choice
+        id: ausbreitung-gruende
+        text:
+          {
+            de: "Was half der Reformation, sich auszubreiten? Wähle alle.",
+            en: "What helped the Reformation to spread? Choose all.",
+          }
+        options:
+          - text:
+              {
+                de: "Ein Befehl des Kaisers, überall Luthers Lehre einzuführen",
+                en: "An order of the emperor to introduce Luther's teaching everywhere",
+              }
+            correct: false
+            info: { de: "Der Kaiser war gegen Luther.", en: "The emperor was against Luther." }
+          - text:
+              {
+                de: "Billige Drucke, die man auch laut vorlesen konnte",
+                en: "Cheap prints that could also be read aloud",
+              }
+            correct: true
+            info:
+              {
+                de: "So erreichten sie auch Menschen, die nicht lesen konnten.",
+                en: "So they also reached people who could not read.",
+              }
+          - text:
+              {
+                de: "Fürsten, die selbst über die Kirche im Land bestimmen wollten",
+                en: "Princes who wanted to decide about the Church in their land",
+              }
+            correct: true
+            info:
+              {
+                de: "Sie schützten die Lehre oder führten sie ein.",
+                en: "They protected the teaching or introduced it.",
+              }
+          - text: { de: "Städte, in denen Händler Neuigkeiten weitertrugen", en: "Towns where traders carried news on" }
+            correct: true
+            info: { de: "Märkte und Städte waren Orte der Neuigkeiten.", en: "Markets and towns were places of news." }
+        explanation:
+          { de: "Druck, Fürsten und Städte wirkten zusammen.", en: "Printing, princes and towns worked together." }
+      - type: matching
+        id: begriffe-ausbreitung
+        text: { de: "Ordne zu.", en: "Match." }
+        pairs:
+          - left: { de: "Protestanten", en: "Protestants" }
+            right:
+              {
+                de: "Anhänger der Lehre, die 1529 in Speyer protestierten",
+                en: "Followers of the teaching who protested at Speyer in 1529",
+              }
+          - left: { de: "Konfession", en: "Denomination" }
+            right:
+              {
+                de: "Glaubensrichtung mit eigener Lehre und eigenem Gottesdienst",
+                en: "Faith with its own teaching and its own service",
+              }
+          - left: { de: "Flugblatt", en: "Flysheet" }
+            right:
+              {
+                de: "Einzelnes Blatt mit Bild und kurzem Text, das überzeugen soll",
+                en: "Single sheet with picture and short text meant to convince",
+              }
+        distractors:
+          - { de: "Tagebuch eines Mönchs, das nie gedruckt wurde", en: "Diary of a monk that was never printed" }
+        explanation:
+          { de: "Diese Wörter brauchst du im nächsten Kapitel.", en: "You need these words in the next chapter." }
+      - type: ordering
+        id: weg-des-blattes
+        text: { de: "Ordne den Weg eines Flugblatts.", en: "Put the path of a flysheet in order." }
+        items:
+          - { de: "Ein Maler zeichnet das Bild.", en: "A painter draws the picture." }
+          - { de: "Der Drucker druckt viele Blätter.", en: "The printer prints many sheets." }
+          - { de: "Händler tragen sie in die Städte.", en: "Traders carry them to the towns." }
+          - { de: "Jemand liest es im Wirtshaus laut vor.", en: "Someone reads it aloud in the inn." }
+        explanation:
+          {
+            de: "So kamen Bild und Text zu Menschen, die nicht lesen konnten.",
+            en: "That is how picture and text reached people who could not read.",
+          }
+      - type: single-choice
+        id: karte-lesen
+        text:
+          {
+            de: "Auf der Karte sind 1530 Sachsen und Hessen lutherisch, Bayern katholisch. Was folgt?",
+            en: "On the map in 1530 Saxony and Hesse are Lutheran, Bavaria Catholic. What follows?",
+          }
+        options:
+          - text:
+              {
+                de: "Die Menschen konnten ihre Konfession frei wählen.",
+                en: "People could choose their denomination freely.",
+              }
+            correct: false
+            info: { de: "Das kam erst viel später.", en: "That came much later." }
+          - text:
+              {
+                de: "Der Kaiser hatte die Konfessionen im Reich festgelegt.",
+                en: "The emperor had fixed the denominations in the Empire.",
+              }
+            correct: false
+            info: { de: "Er bekämpfte die neue Lehre.", en: "He fought the new teaching." }
+          - text:
+              {
+                de: "Katholiken und Lutheraner wohnten überall gemischt.",
+                en: "Catholics and Lutherans lived mixed everywhere.",
+              }
+            correct: false
+            info: { de: "Die Karte zeigt zusammenhängende Gebiete.", en: "The map shows connected areas." }
+          - text:
+              {
+                de: "Der Glaube hing schon jetzt davon ab, welcher Fürst ein Gebiet regierte.",
+                en: "Faith already depended on which prince ruled an area.",
+              }
+            correct: true
+            info:
+              { de: "Die Fürsten bestimmten die Kirche im Land.", en: "The princes decided the Church in the land." }
+        explanation:
+          {
+            de: "Die Karte zeigt ganze Gebiete mit einer Konfession. Das liegt daran, dass der Landesherr über die Kirche in seinem Land bestimmte.",
+            en: "The map shows whole areas with one denomination. That is because the ruler decided about the Church in his land.",
+          }
+  - type: section
+    id: urteil
+    title:
+      de: Urteil zur Leitfrage des Kapitels
+      en: Judgement on the key question of the chapter
+    blocks:
+      - type: multiple-choice
+        id: urteil-spaltung
+        text:
+          de: "Wollte Luther die Kirche spalten? Welche Belege sprechen dagegen? Wähle alle."
+          en: "Did Luther want to split the Church? Which pieces of evidence speak against it? Choose all."
+        options:
+          - text:
+              {
+                de: "Er stand 1521 vor dem Kaiser und verweigerte den Widerruf.",
+                en: "In 1521 he stood before the emperor and refused to recant.",
+              }
+            correct: false
+            info:
+              {
+                de: "Das zeigt, dass er bei seiner Lehre blieb. Es spricht eher für die Spaltung.",
+                en: "That shows that he stuck to his teaching. It speaks rather for the split.",
+              }
+          - text:
+              {
+                de: "Er schickte die Thesen an den Erzbischof und wollte eine Aussprache.",
+                en: "He sent the theses to the archbishop and wanted a debate.",
+              }
+            correct: true
+            info: { de: "Das ist kein Plan für eine neue Kirche.", en: "That is no plan for a new church." }
+          - text:
+              {
+                de: "Er wollte den Ablass kritisieren und die Kirche erneuern.",
+                en: "He wanted to criticise indulgences and renew the Church.",
+              }
+            correct: true
+            info: { de: "Erneuern ist etwas anderes als gründen.", en: "Renewing is something other than founding." }
+        explanation:
+          de: "Luther wollte die Kirche erneuern, nicht spalten. Trotzdem kam es zur Spaltung, weil Papst und Kaiser seine Lehre verboten und Fürsten sie schützten."
+          en: "Luther wanted to renew the Church, not to split it. Still, a split came about because pope and emperor banned his teaching and princes protected it."
+      - type: open-task
+        id: lage-und-motive
+        task:
+          de: "Beschreibe in eigenen Worten, wie die Lage nach Luthers Thesen war und was die Menschen dazu brachte, für oder gegen Luther zu handeln. Gehe auf Luther, den Papst, den Kaiser und die Fürsten ein."
+          en: "Describe in your own words what the situation was like after Luther's theses and what made people act for or against Luther. Deal with Luther, the pope, the emperor and the princes."
+        points:
+          - text:
+              de: "Luther wollte die Kirche erneuern: Für ihn war Gnade ein Geschenk und die Bibel wichtiger als der Papst. Deshalb widerrief er nicht."
+              en: "Luther wanted to renew the Church: for him grace was a gift and the Bible more important than the pope. So he did not recant."
+            source: /luther/luther/#erklaerung
+          - text:
+              de: "Der Papst verbot die Lehre, weil Luther seine Macht und den Ablass angriff, der Geld brachte."
+              en: "The pope banned the teaching because Luther attacked his power and the indulgences, which brought in money."
+            source: /luther/luther/#erklaerung
+          - text:
+              de: "Der Kaiser wollte einen einzigen Glauben im Reich und verhängte deshalb die Reichsacht."
+              en: "The emperor wanted a single faith in the Empire and so imposed the imperial ban."
+            source: /luther/luther/#erklaerung
+          - text:
+              de: "Manche Fürsten schützten die Lehre, auch weil sie selbst über die Kirche in ihrem Land bestimmen wollten."
+              en: "Some princes protected the teaching, also because they wanted to decide about the Church in their own land."
+            source: /luther/ausbreitung/#erklaerung
+          - text:
+              de: "Flugblätter verbreiteten den Streit schnell, auch unter Menschen, die nicht lesen konnten."
+              en: "Flysheets spread the dispute quickly, also among people who could not read."
+            source: /luther/ausbreitung/#erklaerung
+        solution:
+          de: |
+            Viele Menschen ärgerten sich schon über den Ablass und das reiche Leben mancher Geistlicher. Als Luthers Thesen gedruckt wurden, stritten deshalb bald viele darüber. Luther wollte die Kirche erneuern. Er glaubte, dass Gnade ein Geschenk ist und die Bibel mehr zählt als der Papst. Deshalb widerrief er in Worms nicht.
+
+            Der Papst verbot Luthers Lehre, weil sie seine Macht angriff und der Ablass Geld brachte. Der Kaiser wollte einen einzigen Glauben im Reich und verhängte die Reichsacht.
+
+            Manche Fürsten schützten Luther oder führten seine Lehre ein, auch weil sie selbst über die Kirche in ihrem Land bestimmen wollten. Flugblätter trugen den Streit zu vielen Menschen. So wurde aus dem Streit eine Bewegung.
+          en: |
+            Many people were already angry about indulgences and the rich life of some clergy. So when Luther's theses were printed, many were soon arguing about them. Luther wanted to renew the Church. He believed that grace is a gift and that the Bible counts more than the pope. So he did not recant at Worms.
+
+            The pope banned Luther's teaching because it attacked his power and indulgences brought in money. The emperor wanted a single faith in the Empire and imposed the imperial ban.
+
+            Some princes protected Luther or introduced his teaching, also because they wanted to decide about the Church in their own land. Flysheets took the dispute to many people. So the dispute became a movement.

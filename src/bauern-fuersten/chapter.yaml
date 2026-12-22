@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Bauern und Fürsten
+  en: Farmers and princes
+summary:
+  de: Was die Bauern 1525 forderten und warum ab 1555 die Fürsten über den Glauben entschieden.
+  en: What the farmers demanded in 1525 and why from 1555 the princes decided about faith.
+pages: [start, bauernkrieg, religionsfriede]

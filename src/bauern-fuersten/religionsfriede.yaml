@@ -1,0 +1,438 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Augsburger Religionsfriede
+  en: Peace of Augsburg
+description:
+  de: Wie Kaiser Karl V. auf die Reformation reagierte und was der Augsburger Religionsfriede von 1555 regelte.
+  en: How Emperor Charles V reacted to the Reformation and what the Peace of Augsburg of 1555 settled.
+competencies: [augsburger-religionsfriede]
+scope:
+  de: |
+    Diese Seite erklärt den Augsburger Religionsfrieden. Kaiser Karl V. war katholisch und wollte die Einheit der Kirche, weil er sich als ihr Beschützer sah. Viele Fürsten hatten Luthers Lehre in ihrem Gebiet eingeführt. Sie wollten ihren Glauben behalten und selbst über die Kirche in ihrem Land bestimmen. Deshalb schlossen sie den Schmalkaldischen Bund. Der Kaiser siegte 1547, doch 1552 wehrten sich die Fürsten erneut. Er konnte sie nicht auf Dauer zwingen, war erschöpft und gab nach. 1555 einigten sich Kaiser, Fürsten und Städte auf dem Reichstag in Augsburg, um weitere Kriege zu vermeiden. Jeder Landesherr, also der Fürst, der ein Gebiet regiert, durfte zwischen katholisch und lutherisch wählen. Die Untertanen mussten mitgehen oder auswandern, und sie durften dabei ihren Besitz verkaufen. Später hieß das: Wessen Land, dessen Religion. Die Reformierten, eine zweite protestantische Konfession aus der Schweiz, waren nicht eingeschlossen. 1530 waren Sachsen mit Thüringen, Hessen und Norddeutschland lutherisch; bis 1555 kamen Brandenburg und Württemberg dazu, Böhmen war gemischt. Für die Bauern brachte die Reformation die Bibel auf Deutsch und neue Hoffnung, aber kaum mehr Freiheit: Luther stellte sich gegen ihren Aufstand, und über ihren Glauben entschied der Landesherr.
+  en: |
+    This page explains the Peace of Augsburg. Emperor Charles V was Catholic and wanted the unity of the Church, because he saw himself as its protector. Many princes had introduced Luther's teaching in their territory. They wanted to keep their faith and to decide themselves about the Church in their land. So they formed the Schmalkaldic League. The emperor won in 1547, but in 1552 the princes resisted again. He could not force them for good, was worn out and gave in. In 1555 emperor, princes and towns agreed at the Diet in Augsburg in order to avoid more wars. Every ruler, that is, the prince who governs a territory, could choose between Catholic and Lutheran. Subjects had to go along or emigrate, and they were allowed to sell their belongings. Later this was called: whose land, his religion. The Reformed, a second Protestant denomination from Switzerland, were not included. In 1530 Saxony with Thuringia, Hesse and northern Germany were Lutheran; by 1555 Brandenburg and Württemberg had joined them, and Bohemia was mixed. For the farmers the Reformation brought the Bible in German and new hope, but hardly more freedom: Luther turned against their uprising, and the ruler decided about their faith.
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Wer entscheidet, was geglaubt wird?
+      en: Who decides what is believed?
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Wer sollte im Reich über den Glauben entscheiden?**
+
+            Nach dieser Seite kannst du erklären, wie der Kaiser auf die Reformation antwortete und was der Religionsfriede von 1555 regelte.
+
+            Durch die Reformation gab es im Reich nun zwei Konfessionen, also zwei christliche Glaubensrichtungen: katholisch und lutherisch. Darüber stritten der Kaiser und die Fürsten.
+
+            Hans, der erfundene Bauer aus Thüringen, fragt sich 1555: Muss ich glauben, was mein Landesherr glaubt? Der Landesherr ist der Fürst, der das Gebiet regiert.
+          en: |
+            **Key question: Who should decide about faith in the Empire?**
+
+            After this page you can explain how the emperor responded to the Reformation and what the religious peace of 1555 settled.
+
+            Because of the Reformation the Empire now had two denominations, that is, two Christian branches of faith: Catholic and Lutheran. The emperor and the princes quarrelled about this.
+
+            Hans, the invented farmer from Thuringia, asks himself in 1555: Do I have to believe what my ruler believes? The ruler is the prince who governs the territory.
+  - type: section
+    id: erklaerung
+    title:
+      de: Krieg, dann Frieden
+      en: War, then peace
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Der Kaiser.** Kaiser Karl V. war katholisch. Er sah sich als Beschützer der Kirche und wollte, dass sie eine bleibt. Deshalb kämpfte er gegen die Fürsten, die Luthers Lehre eingeführt hatten.
+
+            **Die lutherischen Fürsten.** Sie wollten ihren Glauben behalten und selbst über die Kirche in ihrem Land bestimmen. Das machte sie auch mächtiger. Um sich gemeinsam zu wehren, schlossen sie den Schmalkaldischen Bund.
+
+            **Der Krieg.** Der Kaiser siegte 1547. Trotzdem wehrten sich die Fürsten 1552 erneut. Der Kaiser war nach den langen Kämpfen erschöpft und konnte sie nicht auf Dauer zwingen. Deshalb gab er nach.
+
+            **Der Friede.** 1555 einigten sich Kaiser, Fürsten und Städte auf dem Reichstag in Augsburg, der Versammlung des Reiches. Sie wollten weitere Kriege vermeiden. Der **Augsburger Religionsfriede** regelte: Jeder Landesherr darf zwischen katholisch und lutherisch wählen. Seine Untertanen, also die Menschen, die er regiert, müssen mitgehen oder auswandern. Später fasste man das so zusammen: **Wessen Land, dessen Religion.**
+
+            **Wer fehlte.** Die Reformierten, eine zweite protestantische Konfession aus der Schweiz, schloss der Friede nicht ein.
+          en: |
+            **The emperor.** Emperor Charles V was Catholic. He saw himself as the protector of the Church and wanted it to remain one. So he fought the princes who had introduced Luther's teaching.
+
+            **The Lutheran princes.** They wanted to keep their faith and to decide themselves about the Church in their land. This also made them more powerful. To defend themselves together, they formed the Schmalkaldic League.
+
+            **The war.** The emperor won in 1547. Still, the princes resisted again in 1552. After the long fighting the emperor was worn out and could not force them for good. So he gave in.
+
+            **The peace.** In 1555 emperor, princes and towns agreed at the Diet in Augsburg, the assembly of the Empire. They wanted to avoid more wars. The **Peace of Augsburg** settled: every ruler may choose between Catholic and Lutheran. His subjects, that is, the people he governs, must go along or emigrate. Later this was summed up: **whose land, his religion.**
+
+            **Who was missing.** The peace did not include the Reformed, a second Protestant denomination from Switzerland.
+      - type: definition
+        term: { de: Landesherr, en: Ruler of a territory }
+        explanation:
+          de: Der Fürst, der ein Gebiet im Reich regiert.
+          en: The prince who governs a territory in the Empire.
+  - type: section
+    id: quelle
+    title:
+      de: Die Regel in der Quelle
+      en: The rule in the source
+    blocks:
+      - type: text
+        text:
+          de: |
+            Was durfte ein Untertan tun, der nicht den Glauben seines Landesherrn annehmen wollte? Darauf antwortet die Quelle.
+          en: |
+            What could a subject do who did not want to take on the faith of the ruler? The source answers this.
+      - type: quote
+        text:
+          de: "Wer wegen seiner Religion mit Frau und Kindern wegziehen will, dem soll das nicht verwehrt werden. Er soll sein Hab und Gut zu Geld machen dürfen."
+          en: "Whoever wants to move away because of his religion with wife and children shall not be prevented. He shall be allowed to turn his belongings into money."
+        origin:
+          author: { de: "Reichstag zu Augsburg", en: "Diet of Augsburg" }
+          work: { de: "Augsburger Reichs- und Religionsfrieden, Paragraf 24", en: "Peace of Augsburg, section 24" }
+          year: 1555
+        source:
+          de: "eigene Nacherzählung nach dem Original, nicht wörtlich"
+          en: "own retelling after the original, not word for word"
+        licence: CC0-1.0
+      - type: text
+        text:
+          de: |
+            Das Kärtchen zeigt: Wer hat diese Regel beschlossen, wann, für wen und warum? Die letzte Zeile fragt: **Überrest** (zufällig erhalten) oder **Tradition** (absichtlich für andere gemacht)?
+          en: |
+            The card shows: who decided on this rule, when, for whom and why? The last row asks: **unintentional** (left by chance) or **intentional** (made on purpose for others)?
+      - type: table
+        caption:
+          de: Quellenkärtchen zum Religionsfrieden
+          en: Source card for the religious peace
+        header:
+          - { de: Frage, en: Question }
+          - { de: Antwort, en: Answer }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - {
+                de: "Ein Vertrag mit Regeln für den Glauben im Reich",
+                en: "A treaty with rules for faith in the Empire",
+              }
+          - - { de: "Wer?", en: "Who?" }
+            - { de: "Kaiser, Fürsten und Städte auf dem Reichstag", en: "Emperor, princes and towns at the Diet" }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "1555, in Augsburg", en: "1555, in Augsburg" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - {
+                de: "Für alle im Reich, vor allem Fürsten und Untertanen",
+                en: "For everyone in the Empire, above all princes and subjects",
+              }
+          - - { de: "Warum?", en: "Why?" }
+            - { de: "Man wollte weitere Kriege vermeiden.", en: "People wanted to avoid more wars." }
+          - - { de: "Überrest oder Tradition?", en: "Unintentional or intentional?" }
+            - {
+                de: "Tradition: Er wurde absichtlich als Gesetz festgehalten.",
+                en: "Intentional: It was written down on purpose as law.",
+              }
+      - type: text
+        text:
+          de: |
+            **Die Karte** beantwortet die Frage: Welche Gebiete waren 1530 und 1555 katholisch, welche lutherisch? Vergleiche die beiden Stände.
+          en: |
+            **The map** answers the question: which areas were Catholic and which Lutheran in 1530 and 1555? Compare the two stages.
+      - type: vue-component
+        component: KarteAnzeige
+        props:
+          grundkarte: { data: europa-grundkarte }
+          gebiete: { data: konfessionen-gebiete }
+          orte: { data: orte }
+          start: s1530
+          staende:
+            - id: s1530
+              name: { de: "1530", en: "1530" }
+              gebiete:
+                [
+                  sachsen-luth,
+                  brandenburg-kath,
+                  norddeutschland-luth,
+                  hessen-luth,
+                  rheinland-kath,
+                  pfalz-kath,
+                  wuerttemberg-kath,
+                  bayern-kath,
+                  oesterreich-kath,
+                  boehmen-gem,
+                  schweiz-ref,
+                ]
+              orte: [augsburg]
+              satz:
+                {
+                  de: "1530: Sachsen mit Thüringen, Hessen und Norddeutschland sind lutherisch. Brandenburg, der Süden und der Westen sind katholisch.",
+                  en: "1530: Saxony with Thuringia, Hesse and Northern Germany are Lutheran. Brandenburg, the south and the west are Catholic.",
+                }
+              ausschnitt: { west: 3, ost: 19, sued: 45.5, nord: 55 }
+            - id: s1555
+              name: { de: "1555", en: "1555" }
+              gebiete:
+                [
+                  sachsen-luth,
+                  brandenburg-luth,
+                  norddeutschland-luth,
+                  hessen-luth,
+                  rheinland-kath,
+                  pfalz-kath,
+                  wuerttemberg-luth,
+                  bayern-kath,
+                  oesterreich-kath,
+                  boehmen-gem,
+                  schweiz-ref,
+                ]
+              orte: [augsburg]
+              satz:
+                {
+                  de: "1555: Brandenburg und Württemberg sind lutherisch geworden. Böhmen ist gemischt.",
+                  en: "1555: Brandenburg and Württemberg have become Lutheran. Bohemia is mixed.",
+                }
+              ausschnitt: { west: 3, ost: 19, sued: 45.5, nord: 55 }
+          texte:
+            staende: { de: "Stand der Karte", en: "Stage of the map" }
+            gebiete: { de: "Gebiete:", en: "Areas:" }
+            orte: { de: "Orte:", en: "Places:" }
+            neu: { de: "neu", en: "new" }
+            neuLegende: { de: "neu", en: "new" }
+            schmal:
+              {
+                de: "Die Kürzel stehen in der Karte, die Namen in der Liste.",
+                en: "The letters are in the map, the names in the list.",
+              }
+            karte: { de: "Konfessionskarte des Reiches.", en: "Map of the denominations in the Empire." }
+        nojs:
+          de: "Karte Mitteleuropas 1555 (stark vereinfacht): Sachsen mit Thüringen, Brandenburg, Norddeutschland, Hessen und Württemberg sind lutherisch. Bayern, die Pfalz, Österreich und die Gebiete der Kirchenfürsten am Rhein sind katholisch, Böhmen ist gemischt."
+          en: "Map of Central Europe in 1555 (much simplified): Saxony with Thuringia, Brandenburg, Northern Germany, Hesse and Württemberg are Lutheran. Bavaria, the Palatinate, Austria and the lands of the church princes on the Rhine are Catholic, Bohemia is mixed."
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: text
+        text:
+          de: |
+            **War die Reformation für die Bauern ein Gewinn?** Gewonnen haben sie die Bibel auf Deutsch. Damit konnten sie ihre Pfarrer an der Bibel messen, und sie schöpften neue Hoffnung. Mehr Freiheit bekamen sie aber kaum: Luther stellte sich gegen ihren Aufstand, und über ihren Glauben entschied der Landesherr.
+          en: |
+            **Was the Reformation a gain for the farmers?** They gained the Bible in German. So they could judge their priests by the Bible, and they found new hope. But they got hardly any more freedom: Luther turned against their uprising, and the ruler decided about their faith.
+      - type: single-choice
+        id: friede-fall
+        text:
+          {
+            de: "1556 will ein Fürst, der vom katholischen zum lutherischen Glauben wechselt, dass seine Untertanen mitgehen. Was sagt der Religionsfriede?",
+            en: "In 1556 a prince who changes from Catholic to Lutheran wants his subjects to come along. What does the religious peace say?",
+          }
+        options:
+          - text:
+              {
+                de: "Er darf es, und wer nicht will, darf auswandern.",
+                en: "He may, and whoever does not want to may emigrate.",
+              }
+            correct: true
+            info:
+              {
+                de: "Das ist der Grundsatz „Wessen Land, dessen Religion“.",
+                en: "That is the principle 'whose land, his religion'.",
+              }
+          - text:
+              {
+                de: "Er darf es nur, wenn die Untertanen einzeln zustimmen.",
+                en: "He may only if the subjects agree one by one.",
+              }
+            correct: false
+            info:
+              {
+                de: "Der Landesherr musste seine Untertanen nicht fragen.",
+                en: "The ruler did not have to ask the subjects.",
+              }
+          - text: { de: "Er darf es nur mit Erlaubnis des Papstes.", en: "He may only with the pope's permission." }
+            correct: false
+            info:
+              {
+                de: "Die Wahl lag beim Landesherrn, nicht beim Papst.",
+                en: "The choice lay with the ruler, not with the pope.",
+              }
+          - text:
+              {
+                de: "Er darf es nicht, weil sein Gebiet katholisch bleiben muss.",
+                en: "He may not, because his area must stay Catholic.",
+              }
+            correct: false
+            info:
+              {
+                de: "Der Landesherr durfte zwischen katholisch und lutherisch wählen.",
+                en: "The ruler could choose between Catholic and Lutheran.",
+              }
+        explanation:
+          {
+            de: "Der Landesherr entschied. Die Untertanen konnten nur folgen oder wegziehen.",
+            en: "The ruler decided. The subjects could only follow or move away.",
+          }
+      - type: multiple-choice
+        id: friede-grenzen
+        text:
+          {
+            de: "Welche Aussagen über den Religionsfrieden stimmen? Wähle alle.",
+            en: "Which statements about the religious peace are true? Choose all.",
+          }
+        options:
+          - text:
+              {
+                de: "Der Kaiser entschied weiter über den Glauben in jedem Land.",
+                en: "The emperor went on deciding about faith in every land.",
+              }
+            correct: false
+            info: { de: "Das entschied nun der Landesherr.", en: "Now the ruler decided that." }
+          - text:
+              {
+                de: "Die Reformierten waren in dem Frieden nicht eingeschlossen.",
+                en: "The Reformed were not included in the peace.",
+              }
+            correct: true
+            info:
+              {
+                de: "Der Friede kannte nur katholisch und lutherisch.",
+                en: "The peace knew only Catholic and Lutheran.",
+              }
+          - text:
+              {
+                de: "Katholisch und lutherisch waren im Reich beide verboten.",
+                en: "Catholic and Lutheran were both banned in the Empire.",
+              }
+            correct: false
+            info: { de: "Beide Konfessionen waren erlaubt.", en: "Both denominations were allowed." }
+          - text:
+              {
+                de: "Ein Untertan durfte im Land keine andere Konfession wählen.",
+                en: "A subject could not choose another denomination in the land.",
+              }
+            correct: true
+            info: { de: "Er durfte nur auswandern.", en: "The only right was to emigrate." }
+        explanation:
+          {
+            de: "Der Friede beendete den Krieg, ließ aber Streit offen.",
+            en: "The peace ended the war but left some quarrels open.",
+          }
+      - type: matching
+        id: sicht-friede
+        text:
+          { de: "Wie sahen diese Menschen den Frieden? Ordne zu.", en: "How did these people see the peace? Match." }
+        pairs:
+          - left: { de: "Ein lutherischer Fürst", en: "A Lutheran prince" }
+            right:
+              {
+                de: "Gewinn: Meine Konfession ist im Reich anerkannt.",
+                en: "Gain: my denomination is recognised in the Empire.",
+              }
+          - left: { de: "Ein reformierter Prediger", en: "A Reformed preacher" }
+            right:
+              {
+                de: "Verlust: Meine Konfession ist nicht eingeschlossen.",
+                en: "Loss: my denomination is not included.",
+              }
+          - left:
+              {
+                de: "Ein Bauer im lutherischen Land, der katholisch bleiben will",
+                en: "A farmer in a Lutheran land who wants to stay Catholic",
+              }
+            right: { de: "Zwang: Ich muss mitgehen oder wegziehen.", en: "Coercion: I must go along or move away." }
+        distractors:
+          - {
+              de: "Sieg: Nun entscheide ich allein über den Glauben im Reich.",
+              en: "Victory: now I alone decide about faith in the Empire.",
+            }
+        explanation:
+          {
+            de: "Der Friede nutzte vor allem den Fürsten, denn sie durften wählen. Ihre Untertanen durften es nicht.",
+            en: "The peace helped the princes most, because they could choose. Their subjects could not.",
+          }
+      - type: ordering
+        id: weg-zum-frieden
+        text: { de: "Ordne den Weg zum Frieden.", en: "Put the way to the peace in order." }
+        items:
+          - { de: "Fürsten schließen den Schmalkaldischen Bund.", en: "Princes form the Schmalkaldic League." }
+          - { de: "Der Kaiser siegt über den Bund.", en: "The emperor defeats the League." }
+          - { de: "Die Fürsten wehren sich erneut.", en: "The princes resist again." }
+          - { de: "Der Reichstag in Augsburg regelt den Glauben.", en: "The Diet in Augsburg settles faith." }
+        explanation:
+          {
+            de: "Erst nach dem zweiten Widerstand der Fürsten gab der Kaiser nach.",
+            en: "Only after the princes resisted a second time did the emperor give in.",
+          }
+      - type: multiple-choice
+        id: urteil-bauern
+        text:
+          {
+            de: "War die Reformation für die Bauern ein Gewinn? Wähle alle Belege, die dagegen sprechen.",
+            en: "Was the Reformation a gain for the farmers? Choose all the evidence that speaks against it.",
+          }
+        options:
+          - text:
+              {
+                de: "Die Bibel gab es nun auf Deutsch, auch für die Bauern.",
+                en: "The Bible was now available in German, also for the farmers.",
+              }
+            correct: false
+            info: { de: "Das spricht für einen Gewinn.", en: "That speaks for a gain." }
+          - text:
+              {
+                de: "Luther forderte die Fürsten auf, den Aufstand niederzuschlagen.",
+                en: "Luther called on the princes to strike down the uprising.",
+              }
+            correct: true
+            info:
+              {
+                de: "So verloren die Bauern einen wichtigen Helfer, auf den sie gehofft hatten.",
+                en: "So the farmers lost an important helper they had hoped for.",
+              }
+          - text:
+              {
+                de: "Die Bauern konnten ihre Pfarrer nun an der Bibel messen.",
+                en: "The farmers could now judge their priests by the Bible.",
+              }
+            correct: false
+            info: { de: "Auch das spricht für einen Gewinn.", en: "That also speaks for a gain." }
+          - text:
+              {
+                de: "Der Religionsfriede band die Untertanen an den Glauben des Landesherrn.",
+                en: "The religious peace tied subjects to the faith of the ruler.",
+              }
+            correct: true
+            info:
+              {
+                de: "Die Bauern durften ihren Glauben nicht selbst wählen.",
+                en: "Farmers could not choose their faith themselves.",
+              }
+        explanation:
+          {
+            de: "Die Reformation brachte den Bauern die Bibel auf Deutsch und neue Hoffnung, aber kaum mehr Freiheit.",
+            en: "The Reformation brought the farmers the Bible in German and new hope, but hardly more freedom.",
+          }
+      - type: open-task
+        id: lage-religionsfriede
+        task:
+          de: Beschreibe in eigenen Worten, wie die Lage im Reich vor dem Religionsfrieden von 1555 war und was den Kaiser und die Fürsten dazu brachte, Frieden zu schließen.
+          en: Describe in your own words what the situation in the Empire was before the religious peace of 1555 and what led the emperor and the princes to make peace.
+        points:
+          - text:
+              de: Der Kaiser war katholisch und wollte, dass die Kirche eine bleibt.
+              en: The emperor was Catholic and wanted the Church to remain one.
+            source: /bauern-fuersten/religionsfriede/#erklaerung
+          - text:
+              de: Die lutherischen Fürsten wollten ihren Glauben behalten und in ihrem Land selbst bestimmen.
+              en: The Lutheran princes wanted to keep their faith and decide themselves in their land.
+            source: /bauern-fuersten/religionsfriede/#erklaerung
+          - text:
+              de: Der Kaiser siegte zwar, konnte die Fürsten aber nicht auf Dauer zwingen und war erschöpft.
+              en: The emperor did win, but could not force the princes for good and was worn out.
+            source: /bauern-fuersten/religionsfriede/#erklaerung
+          - text:
+              de: Beide Seiten wollten weitere Kriege vermeiden, deshalb durfte nun jeder Landesherr wählen.
+              en: Both sides wanted to avoid more wars, so now every ruler could choose.
+            source: /bauern-fuersten/religionsfriede/#erklaerung
+        solution:
+          de: |
+            Durch die Reformation gab es im Reich Katholiken und Lutheraner. Kaiser Karl V. war katholisch und wollte, dass die Kirche eine bleibt. Deshalb kämpfte er gegen die lutherischen Fürsten. Diese wollten ihren Glauben behalten und in ihrem Land selbst bestimmen. Der Kaiser siegte 1547, doch die Fürsten wehrten sich 1552 erneut. Weil er erschöpft war und sie nicht auf Dauer zwingen konnte, gab er nach. Um weitere Kriege zu vermeiden, einigte man sich 1555: Jeder Landesherr durfte zwischen katholisch und lutherisch wählen. Die Untertanen mussten ihm folgen oder wegziehen.
+          en: |
+            Because of the Reformation there were Catholics and Lutherans in the Empire. Emperor Charles V was Catholic and wanted the Church to remain one. So he fought the Lutheran princes. They wanted to keep their faith and decide themselves in their land. The emperor won in 1547, but the princes resisted again in 1552. Because he was worn out and could not force them for good, he gave in. To avoid more wars they agreed in 1555: every ruler could choose between Catholic and Lutheran. Subjects had to follow him or move away.

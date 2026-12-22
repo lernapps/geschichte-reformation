@@ -1,0 +1,342 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Hexenverfolgung
+  en: Witch hunts
+description:
+  de: Warum Menschen in der Frühen Neuzeit als Hexen verfolgt wurden, an einem Beispiel aus Bamberg.
+  en: Why people in the early modern period were persecuted as witches, using an example from Bamberg.
+competencies: [hexenverfolgung]
+scope:
+  de: |
+    Die Seite erklärt am Beispiel Bamberg, wie Angst zur Verfolgung von Menschen als Hexen führte. Johannes Junius, Bürgermeister von Bamberg, wurde 1628 als Hexer beschuldigt, unter Folter zum Geständnis gezwungen und im August 1628 hingerichtet. Er schrieb an seine Tochter, dass er unschuldig sei; der Brief wurde aus dem Gefängnis geschmuggelt. In Bamberg starben damals mehrere hundert Menschen. Die Menschen lebten in Not durch Krieg, Hunger, Seuchen und Missernten in kalten Jahren. Viele glaubten, der Teufel wirke im Alltag, und suchten für ein Unglück einen Schuldigen. Gerüchte und Anzeigen aus der Nachbarschaft genügten. Richter glaubten, das Böse zu bekämpfen. Sie ließen foltern und verlangten Namen von Mittätern, so wuchs eine Kette von Verfahren. Es traf vor allem Frauen, aber auch Männer und Kinder; in Europa starben schätzungsweise Zehntausende. Wo es weniger Not und Streit gab, gab es weniger Verfolgung. Heute warnt das vor Sündenböcken, etwa bei Gerüchten im Netz. Das Grundgesetz schützt in Artikel 4 die Freiheit des Glaubens.
+  en: |
+    The page uses the example of Bamberg to explain how fear led to people being persecuted as witches. Johannes Junius, mayor of Bamberg, was accused of witchcraft in 1628, forced by torture to confess and executed in August 1628. He wrote to his daughter that he was innocent; the letter was smuggled out of prison. Several hundred people died in Bamberg at that time. People lived in hardship through war, hunger, disease and failed harvests in cold years. Many believed that the devil was at work in everyday life and looked for someone to blame for a misfortune. Rumours and accusations from the neighbourhood were enough. Judges believed they were fighting evil. They used torture and demanded names of accomplices, so a chain of trials grew. It hit mainly women, but also men and children; in Europe an estimated tens of thousands died. Where there was less hardship and quarrelling, there was less persecution. Today this is a warning against scapegoats, for example with rumours online. Article 4 of the Basic Law protects freedom of faith.
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Ein Brief aus dem Gefängnis
+      en: A letter from prison
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Wie führt Angst zu Verfolgung?**
+
+            Nach dieser Seite kannst du an einem Beispiel erklären, warum Menschen als Hexen verfolgt wurden. Du kennst schon die Sündenböcke aus der Zeit der Pest, also Menschen, die zu Unrecht die Schuld bekommen.
+
+            1628 sitzt Johannes Junius in Bamberg im Gefängnis. Er war Bürgermeister der Stadt. Nun beschuldigt man ihn, ein Hexer zu sein. Heimlich schreibt er einen Brief an seine Tochter.
+          en: |
+            **Key question: How does fear lead to persecution?**
+
+            After this page you can explain, using an example, why people were persecuted as witches. You already know the scapegoats from the time of the plague, that is, people who are wrongly given the blame.
+
+            In 1628 Johannes Junius is in prison in Bamberg. He was mayor of the town. Now he is accused of being a witch. In secret he writes a letter to his daughter.
+      - type: quote
+        text:
+          de: "Unschuldig bin ich ins Gefängnis gekommen, unschuldig bin ich gefoltert worden, unschuldig muss ich sterben. Wer in die Hexenverfolgung gerät, kommt nicht mehr heraus."
+          en: "I came into prison innocent, I was tortured innocent, I must die innocent. Whoever gets caught in a witch hunt does not get out again."
+        origin:
+          author: Johannes Junius
+          work: { de: "Brief an seine Tochter Veronika", en: "Letter to his daughter Veronica" }
+          year: 1628
+        source:
+          de: "eigene Nacherzählung nach dem überlieferten Brief, nicht wörtlich"
+          en: "own retelling after the preserved letter, not word for word"
+        licence: CC0-1.0
+  - type: section
+    id: quelle
+    title:
+      de: Wer schrieb den Brief?
+      en: Who wrote the letter?
+    blocks:
+      - type: text
+        text:
+          de: |
+            Was verrät der Brief, und warum schrieb Junius ihn? Das Quellenkärtchen prüft das. Die letzte Zeile fragt: **Überrest** (zufällig erhalten) oder **Tradition** (absichtlich für andere geschrieben)?
+          en: |
+            What does the letter tell us, and why did Junius write it? The source card checks this. The last row asks: **unintentional** (left by chance) or **intentional** (written on purpose for others)?
+      - type: table
+        caption:
+          de: Quellenkärtchen zum Brief des Junius
+          en: Source card for the letter of Junius
+        header:
+          - { de: Frage, en: Question }
+          - { de: Antwort, en: Answer }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - { de: "Ein Brief aus dem Gefängnis", en: "A letter from prison" }
+          - - { de: "Wer?", en: "Who?" }
+            - { de: "Johannes Junius, Bürgermeister von Bamberg", en: "Johannes Junius, mayor of Bamberg" }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "Juli 1628", en: "July 1628" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - { de: "Für seine Tochter", en: "For his daughter" }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Seine Tochter sollte wissen: Er ist unschuldig und hat nur wegen der Folter gestanden.",
+                en: "His daughter was to know: he is innocent and confessed only because of torture.",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Unintentional or intentional?" }
+            - {
+                de: "Tradition: Er schrieb ihn absichtlich, damit sie ihn liest. Der Brief wurde aus dem Gefängnis geschmuggelt.",
+                en: "Intentional: He wrote it on purpose so that she would read it. The letter was smuggled out of prison.",
+              }
+      - type: text
+        text:
+          de: |
+            Junius wurde im August 1628 hingerichtet. Er war nicht allein: In Bamberg starben in dieser Zeit mehrere hundert Menschen.
+
+            Warum wurden es so viele? Die Folter zwang die Gefangenen, zu gestehen und weitere Namen zu nennen. Wer genannt wurde, kam selbst vor Gericht.
+          en: |
+            Junius was executed in August 1628. He was not alone: in Bamberg several hundred people died during this period.
+
+            Why were there so many? Torture forced prisoners to confess and to name others. Whoever was named was put on trial too.
+  - type: section
+    id: erklaerung
+    title:
+      de: Wie Angst zu Verfolgung wurde
+      en: How fear became persecution
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Not und Angst.** Die Menschen litten unter Krieg, Hunger und Seuchen. In kalten Jahren verdarb außerdem die Ernte. Viele glaubten, dass der Teufel im Alltag wirkt und Menschen ihm dabei helfen.
+
+            **Die Suche nach Schuldigen.** Deshalb fragten viele bei einem Unglück: Wer ist schuld? Wer Angst hatte oder mit jemandem im Streit lag, verdächtigte leicht den Nachbarn. Gerüchte und Anzeigen genügten oft.
+
+            **Die Gerichte.** Die Richter glaubten, sie müssten das Böse bekämpfen, das Not über das Land bringt. Darum ließen sie foltern und verlangten die Namen von Mittätern. So wuchs eine Kette von Verfahren.
+
+            **Die Opfer.** Es traf vor allem Frauen, aber auch Männer und Kinder. In Europa starben schätzungsweise Zehntausende. Wo es weniger Not und Streit gab, wurden auch weniger Menschen verfolgt.
+          en: |
+            **Hardship and fear.** People suffered from war, hunger and disease. In cold years the harvest also spoiled. Many believed that the devil was at work in everyday life and that people helped him.
+
+            **The search for someone to blame.** So when something bad happened, many asked: Who is to blame? People who were afraid or had a quarrel with someone easily suspected their neighbour. Rumours and accusations were often enough.
+
+            **The courts.** The judges believed they had to fight the evil that brought hardship to the land. So they used torture and demanded the names of accomplices. In this way a chain of trials grew.
+
+            **The victims.** It hit mainly women, but also men and children. In Europe an estimated tens of thousands died. Where there was less hardship and quarrelling, fewer people were persecuted.
+      - type: definition
+        term: { de: Hexenverfolgung, en: Witch hunt }
+        explanation:
+          de: Die Verfolgung von Menschen, denen man vorwarf, mit dem Teufel im Bund zu sein und anderen zu schaden.
+          en: The persecution of people accused of being in league with the devil and of harming others.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: multiple-choice
+        id: hexen-ursachen
+        text:
+          {
+            de: "Was trug dazu bei, dass Menschen als Hexen verfolgt wurden? Wähle alle.",
+            en: "What contributed to people being persecuted as witches? Choose all.",
+          }
+        options:
+          - text:
+              {
+                de: "Es gab sichere Beweise, dass die Angeklagten zaubern konnten",
+                en: "There was sure proof that the accused could do magic",
+              }
+            correct: false
+            info:
+              {
+                de: "Beweise gab es nicht, nur erzwungene Geständnisse.",
+                en: "There was no proof, only forced confessions.",
+              }
+          - text:
+              {
+                de: "Not durch Krieg, Hunger und Missernten, die man erklären wollte",
+                en: "Hardship through war, hunger and failed harvests to be explained",
+              }
+            correct: true
+            info:
+              { de: "Für die Not suchte man Schuldige.", en: "People looked for someone to blame for the hardship." }
+          - text:
+              {
+                de: "Folter, die Geständnisse und Namen herauspresste",
+                en: "Torture that forced out confessions and names",
+              }
+            correct: true
+            info: { de: "Jeder Name führte zu neuen Verfahren.", en: "Every name led to new trials." }
+          - text:
+              {
+                de: "Anzeigen aus der Nachbarschaft, die als Verdacht oft genügten",
+                en: "Accusations from neighbours, often enough to raise suspicion",
+              }
+            correct: true
+            info: { de: "Gerüchte konnten tödlich sein.", en: "Rumours could be deadly." }
+        explanation:
+          {
+            de: "Angst, Gerüchte und Folter verstärkten sich gegenseitig.",
+            en: "Fear, rumours and torture made each other stronger.",
+          }
+      - type: single-choice
+        id: junius-brief
+        text:
+          {
+            de: "Was zeigt der Brief von Junius über die Verfahren?",
+            en: "What does the letter of Junius show about the trials?",
+          }
+        options:
+          - text:
+              {
+                de: "Nur arme Menschen gerieten in Verdacht, Bürgermeister nie.",
+                en: "Only poor people were suspected, never a mayor.",
+              }
+            correct: false
+            info: { de: "Junius war Bürgermeister.", en: "Junius was a mayor." }
+          - text:
+              {
+                de: "Junius gestand freiwillig, um damit anderen Menschen zu helfen.",
+                en: "Junius confessed of his own free will to help other people.",
+              }
+            correct: false
+            info: { de: "Der Brief sagt, die Folter erzwang es.", en: "The letter says torture forced it." }
+          - text:
+              {
+                de: "Das Gericht prüfte sorgfältig, ob Zauberei wirklich bewiesen war.",
+                en: "The court carefully checked whether magic was really proved.",
+              }
+            correct: false
+            info: { de: "Geständnisse unter Folter genügten.", en: "Confessions under torture were enough." }
+          - text:
+              {
+                de: "Auch ein Bürgermeister war nicht sicher, Folter erzwang alles.",
+                en: "Even a mayor was not safe, torture forced a confession.",
+              }
+            correct: true
+            info: { de: "Er schreibt, dass er unschuldig ist.", en: "He writes that he is innocent." }
+        explanation:
+          {
+            de: "Von den Opfern selbst gibt es nur wenige Quellen. Deshalb ist der Brief so wichtig.",
+            en: "There are only a few sources from the victims themselves. That is why the letter is so important.",
+          }
+      - type: matching
+        id: hexen-sicht
+        text:
+          { de: "Wer denkt wie über die Verfolgung? Ordne zu.", en: "Who thinks what about the persecution? Match." }
+        pairs:
+          - left: { de: "Ein Richter in Bamberg", en: "A judge in Bamberg" }
+            right:
+              { de: "Wir bekämpfen das Böse, das uns Not bringt.", en: "We fight the evil that brings us hardship." }
+          - left: { de: "Johannes Junius", en: "Johannes Junius" }
+            right:
+              {
+                de: "Ich bin unschuldig, Folter hat mich zum Geständnis gebracht.",
+                en: "I am innocent, torture made me confess.",
+              }
+          - left: { de: "Ein Nachbar nach einer Missernte", en: "A neighbour after a failed harvest" }
+            right: { de: "Irgendjemand muss schuld sein.", en: "Someone must be to blame." }
+        distractors:
+          - { de: "An einem Unglück ist niemand schuld.", en: "Nobody is to blame for a misfortune." }
+        explanation:
+          {
+            de: "Richter, Opfer und Nachbarn sahen dieselbe Verfolgung ganz verschieden.",
+            en: "Judges, victims and neighbours saw the same persecution very differently.",
+          }
+      - type: ordering
+        id: kette
+        text: { de: "Ordne die Kette einer Verfolgung.", en: "Put the chain of a persecution in order." }
+        items:
+          - {
+              de: "Ein Unglück geschieht, zum Beispiel eine Missernte.",
+              en: "A misfortune happens, for example a failed harvest.",
+            }
+          - { de: "Jemand wird verdächtigt und angezeigt.", en: "Someone is suspected and reported." }
+          - { de: "Folter erzwingt ein Geständnis und Namen.", en: "Torture forces a confession and names." }
+          - { de: "Weitere Menschen werden angeklagt.", en: "More people are accused." }
+        explanation:
+          { de: "So wuchs aus einer Anzeige eine Kette.", en: "That is how one accusation grew into a chain." }
+      - type: open-task
+        id: lage-in-bamberg
+        task:
+          de: |
+            Beschreibe in eigenen Worten, wie die Lage in Bamberg um 1628 war und was die Menschen dazu brachte, andere als Hexen zu verdächtigen, anzuzeigen und zu verurteilen.
+          en: |
+            Describe in your own words what the situation in Bamberg was like around 1628 and what led people to suspect, report and condemn others as witches.
+        points:
+          - text:
+              {
+                de: "Die Angeklagten waren Opfer: Die Folter zwang sie zu gestehen und Namen zu nennen, so wie Junius.",
+                en: "The accused were victims: torture forced them to confess and to name others, as with Junius.",
+              }
+            source: /krieg-angst/hexen/#quelle
+          - text:
+              {
+                de: "Die Menschen litten Not durch Krieg, Hunger, Seuchen und Missernten.",
+                en: "People suffered hardship through war, hunger, disease and failed harvests.",
+              }
+            source: /krieg-angst/hexen/#erklaerung
+          - text:
+              {
+                de: "Aus Angst, Teufelsglauben und Streit suchten Nachbarn Schuldige und zeigten sie an.",
+                en: "Out of fear, belief in the devil and quarrels, neighbours looked for culprits and reported them.",
+              }
+            source: /krieg-angst/hexen/#erklaerung
+          - text:
+              {
+                de: "Die Richter glaubten, das Böse bekämpfen zu müssen.",
+                en: "The judges believed they had to fight evil.",
+              }
+            source: /krieg-angst/hexen/#erklaerung
+        solution:
+          de: |
+            In Bamberg lebten die Menschen in Not, weil Krieg, Hunger, Seuchen und Missernten sie trafen. Viele glaubten, der Teufel wirke im Alltag. Deshalb suchten sie bei einem Unglück nach Schuldigen. Aus Angst oder im Streit verdächtigten Nachbarn einander und zeigten sich an. Die Richter meinten, das Böse bekämpfen zu müssen. Sie ließen die Angeklagten foltern, bis diese gestanden und weitere Namen nannten. So traf es immer mehr Unschuldige, auch den Bürgermeister Johannes Junius.
+          en: |
+            In Bamberg people lived in hardship because war, hunger, disease and failed harvests hit them. Many believed that the devil was at work in everyday life. So when something bad happened, they looked for someone to blame. Out of fear or in a quarrel neighbours suspected and reported each other. The judges thought they had to fight evil. They had the accused tortured until they confessed and named others. So more and more innocent people were hit, including the mayor Johannes Junius.
+  - type: section
+    id: heute
+    title:
+      de: Und heute?
+      en: And today?
+    blocks:
+      - type: text
+        text:
+          de: |
+            Sündenböcke gibt es auch heute. Zum Beispiel glauben Menschen Gerüchten im Netz und geben anderen die Schuld, ohne Beweise zu haben. Dann werden diese ausgegrenzt. Deshalb ist die Hexenverfolgung eine Warnung: Aus Angst kann Verfolgung werden.
+
+            Früher wurden Menschen auch wegen ihres Glaubens verfolgt. Heute schützt das Grundgesetz, die Verfassung Deutschlands, den Glauben jedes Menschen.
+          en: |
+            There are scapegoats today too. For example, people believe rumours online and blame others without having proof. Then those others are excluded. That is why the witch hunts are a warning: fear can turn into persecution.
+
+            In the past people were also persecuted because of their faith. Today the Basic Law, Germany's constitution, protects every person's faith.
+      - type: quote
+        text:
+          de: "Die Freiheit des Glaubens, des Gewissens und die Freiheit des religiösen und weltanschaulichen Bekenntnisses sind unverletzlich."
+          en: "Freedom of faith and conscience and freedom of religious and ideological creed are inviolable."
+        origin:
+          author: { de: "Parlamentarischer Rat", en: "Parliamentary Council" }
+          work: { de: "Grundgesetz, Artikel 4 Absatz 1", en: "Basic Law, article 4 paragraph 1" }
+          year: 1949
+        source:
+          de: "Grundgesetz für die Bundesrepublik Deutschland, amtliches Werk, gemeinfrei"
+          en: "Basic Law for the Federal Republic of Germany, official work, public domain"
+        licence: gemeinfrei
+      - type: single-choice
+        id: gegenwart
+        text:
+          de: "Was haben die Hexenverfolgung und Gerüchte im Netz gemeinsam?"
+          en: "What do witch hunts and rumours online have in common?"
+        options:
+          - text:
+              {
+                de: "Beides beginnt mit einem Beweis, den man prüfen kann.",
+                en: "Both begin with proof that can be checked.",
+              }
+            correct: false
+            info:
+              { de: "Gerade Beweise fehlen in beiden Fällen.", en: "In both cases proof is exactly what is missing." }
+          - text:
+              {
+                de: "Man gibt Menschen die Schuld an etwas, obwohl Beweise fehlen.",
+                en: "People are blamed for something although proof is missing.",
+              }
+            correct: true
+            info: { de: "Das ist die Suche nach Sündenböcken.", en: "That is the search for scapegoats." }
+        explanation:
+          de: "Beides beginnt mit Angst und einem Schuldigen."
+          en: "Both begin with fear and someone to blame."

@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Krieg und Angst
+  en: War and fear
+summary:
+  de: Wie aus dem Streit um den Glauben ein langer Krieg wurde und wie er endete. Und warum Angst dazu führte, dass Menschen verfolgt wurden.
+  en: How the dispute about faith became a long war and how it ended. And why fear led to people being persecuted.
+pages: [start, ursachen, folgen, friede, hexen]

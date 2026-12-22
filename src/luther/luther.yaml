@@ -1,0 +1,447 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Luther und die Reformation
+  en: Luther and the Reformation
+description:
+  de: Was Luther 1517 mit seinen Thesen wollte und wie sich seine Lehre von der katholischen unterschied.
+  en: What Luther wanted with his theses in 1517 and how his teaching differed from the Catholic one.
+competencies: [luther-und-reformation]
+scope:
+  de: |
+    Martin Luther war Mönch und Professor der Theologie in Wittenberg. Im Herbst 1517 schrieb er 95 Thesen gegen den Ablassverkauf auf Latein und schickte sie an Erzbischof Albrecht von Mainz; er wollte eine Aussprache unter Gelehrten, keine neue Kirche. Ob er sie an die Tür der Schlosskirche schlug, ist unsicher. Die Thesen wurden gedruckt, so wurde der Streit öffentlich. Seine Lehre: Gnade ist ein Geschenk und nicht käuflich; gerettet wird, wer Gott vertraut, nicht wer fromme Werke zählt; die Bibel zählt mehr als Papst und Kirchenregeln. Die Kirche des Papstes dagegen lehrte, dass durch Werke und Ablass Strafen erlassen werden und der Papst in Glaubensfragen das letzte Wort hat. Der Papst verbot Luthers Lehre und schloss ihn 1521 aus der Kirche aus. Auf dem Reichstag in Worms, der Versammlung des Kaisers mit den Fürsten und Reichsstädten, widerrief Luther nicht. Der Kaiser, der einen einheitlichen Glauben wollte, verhängte die Reichsacht. Kurfürst Friedrich von Sachsen ließ ihn zum Schein entführen und auf der Wartburg verstecken; dort übersetzte Luther das Neue Testament ins Deutsche. Der erfundene Bauer Hans hofft, weniger an die Kirche zahlen zu müssen; Luther kritisierte aber den gekauften Ablass und sprach nicht von den jährlichen Abgaben. Eine Quelle stammt aus der Zeit selbst, eine Darstellung entstand später; Überrest blieb zufällig erhalten, Tradition wurde absichtlich aufgeschrieben.
+  en: |
+    Martin Luther was a monk and professor of theology in Wittenberg. In autumn 1517 he wrote 95 theses in Latin against the sale of indulgences and sent them to Archbishop Albrecht of Mainz; he wanted a debate among scholars, not a new church. It is uncertain whether he nailed them to the door of the castle church. The theses were printed, so the dispute became public. His teaching: grace is a gift and cannot be bought; whoever trusts God is saved, not whoever counts pious deeds; the Bible counts more than pope and Church rules. The pope's Church taught that deeds and indulgences remit punishments and that the pope has the last word on questions of faith. The pope banned Luther's teaching and expelled him from the Church in 1521. At the Diet of Worms, the assembly of the emperor with the princes and imperial cities, Luther did not recant. The emperor, who wanted one faith, put him under the imperial ban. Elector Frederick of Saxony had him seized in a staged kidnapping and hidden in the Wartburg; there Luther translated the New Testament into German. The invented farmer Hans hopes to pay less to the Church; but Luther criticised bought indulgences and did not speak of the yearly dues. A source comes from the time itself, an account was made later; unintentional sources were left by chance, intentional ones were written down on purpose.
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Ein Mönch schreibt einen Brief
+      en: A monk writes a letter
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Wollte Luther die Kirche spalten?**
+
+            Du erfährst, was Luther 1517 wollte und worin er anders lehrte als der Papst.
+
+            Beim Ablass zahlten Menschen, damit Gott ihnen Strafen erlässt. Wer dafür warb, versprach: Das Geld hilft den Seelen im **Fegefeuer**, wo sie nach dem Tod gereinigt werden. Der Mönch Martin Luther hielt das für eine Erfindung von Menschen:
+          en: |
+            **Key question: Did Luther want to split the Church?**
+
+            You find out what Luther wanted in 1517 and how his teaching differed from the pope's.
+
+            With indulgences, people paid so that God would remit their punishments. Those who advertised them promised: the money helps the souls in **purgatory**, where they are cleansed after death. The monk Martin Luther thought this was a human invention:
+      - type: quote
+        text:
+          de: "Menschenlehre predigen die, die sagen: Sobald die Münze im Kasten klingt, springt die Seele aus dem Fegefeuer."
+          en: "They preach human teaching who say: as soon as the coin rings in the chest, the soul jumps out of purgatory."
+        origin:
+          author: Martin Luther
+          work: { de: "95 Thesen, These 27 (Latein)", en: "95 Theses, thesis 27 (Latin)" }
+          year: 1517
+        source:
+          de: "eigene Übersetzung aus dem Lateinischen, gekürzt"
+          en: "own translation from the Latin, shortened"
+        licence: CC0-1.0
+  - type: section
+    id: person
+    title:
+      de: Martin Luther auf einem Bild seiner Zeit
+      en: Martin Luther in a picture of his time
+    blocks:
+      - type: figure
+        image: images/luther-cranach-1528.jpg
+        alt:
+          {
+            de: "Gemaltes Porträt eines Mannes mit dunklem Barett und schwarzem Gewand vor blaugrünem Hintergrund.",
+            en: "Painted portrait of a man with a dark cap and black gown against a blue-green background.",
+          }
+        caption:
+          {
+            de: "Martin Luther, gemalt 1528 von Lucas Cranach d. Ä., der in Wittenberg lebte und Luther kannte.",
+            en: "Martin Luther, painted in 1528 by Lucas Cranach the Elder, who lived in Wittenberg and knew Luther.",
+          }
+        author: "Lucas Cranach d. Ä. (Veste Coburg)"
+        source: "https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d.%C3%84._-_Martin_Luther,_1528_(Veste_Coburg).jpg"
+        licence: gemeinfrei
+  - type: section
+    id: quelle
+    title:
+      de: Die Thesen als Quelle lesen
+      en: Reading the theses as a source
+    blocks:
+      - type: text
+        text:
+          de: |
+            Seine Thesen sind eine **Quelle**, denn sie stammen aus der Zeit selbst. Eine **Darstellung** wurde später darüber geschrieben.
+
+            Wer schrieb die Thesen, wann und warum? Das Kärtchen fragt auch: **Überrest** (zufällig erhalten) oder **Tradition** (absichtlich aufgeschrieben, damit andere es lesen)?
+          en: |
+            His theses are a **source** because they come from the time itself. An **account** was written about it later.
+
+            Who wrote the theses, when and why? The card also asks: **unintentional** (left by chance) or **intentional** (written down on purpose so that others would read it)?
+      - type: table
+        caption:
+          de: Quellenkärtchen zu Luthers 95 Thesen
+          en: Source card for Luther's 95 Theses
+        header:
+          - { de: Frage, en: Question }
+          - { de: Antwort, en: Answer }
+        rowHeaders: true
+        rows:
+          - - { de: "Was?", en: "What?" }
+            - {
+                de: "95 kurze Sätze auf Latein, die den Ablass kritisieren",
+                en: "95 short sentences in Latin that criticise indulgences",
+              }
+          - - { de: "Wer?", en: "Who?" }
+            - {
+                de: "Martin Luther, Mönch und Professor der Theologie in Wittenberg",
+                en: "Martin Luther, monk and professor of theology in Wittenberg",
+              }
+          - - { de: "Wann?", en: "When?" }
+            - { de: "Herbst 1517", en: "Autumn 1517" }
+          - - { de: "Für wen?", en: "For whom?" }
+            - {
+                de: "Für Gelehrte und für den Erzbischof Albrecht von Mainz, dem Luther dazu schrieb",
+                en: "For scholars and for Archbishop Albrecht of Mainz, to whom Luther wrote about it",
+              }
+          - - { de: "Warum?", en: "Why?" }
+            - {
+                de: "Luther wollte eine Aussprache unter Gelehrten über den Ablass. Er hielt den Verkauf für falsch.",
+                en: "Luther wanted a debate among scholars about indulgences. He thought selling them was wrong.",
+              }
+          - - { de: "Überrest oder Tradition?", en: "Unintentional or intentional?" }
+            - {
+                de: "Tradition: Luther schrieb sie absichtlich, damit sie gelesen werden",
+                en: "Intentional: Luther wrote them on purpose so that they would be read",
+              }
+      - type: text
+        text:
+          de: |
+            **Darstellung** (unser Schulbuchtext): Luther schlug die Thesen am 31. Oktober 1517 an die Schlosskirche in Wittenberg. Forscher wissen nicht sicher, ob das stimmt. Sicher verschickte er aber Briefe mit den Thesen.
+          en: |
+            **Account** (our textbook text): Luther nailed the theses to the castle church in Wittenberg on 31 October 1517. Researchers are not sure whether this is true. But he certainly sent letters with the theses.
+      - type: single-choice
+        id: quelle-oder-darstellung
+        text:
+          de: "Was ist die Quelle, was die Darstellung?"
+          en: "Which one is the source and which the account?"
+        options:
+          - text:
+              de: "Beide sind Quellen, weil sie von Luther handeln."
+              en: "Both are sources because they are about Luther."
+            correct: false
+            info:
+              de: "Eine Quelle muss aus der Zeit selbst stammen, nicht nur von ihr handeln."
+              en: "A source must come from the time itself, not only be about it."
+          - text:
+              de: "Beide sind Darstellungen, weil Luther sie später selbst bearbeitet hat."
+              en: "Both are accounts because Luther edited them himself later."
+            correct: false
+            info:
+              de: "Die Thesen sind eine Quelle der Zeit um 1517."
+              en: "The theses are a source of the time around 1517."
+          - text:
+              de: "Die Thesen sind eine Quelle, der Schulbuchtext ist eine Darstellung."
+              en: "The theses are a source, the textbook text is an account."
+            correct: true
+            info:
+              de: "Die Thesen sind 1517 entstanden. Der Text wurde viel später geschrieben und erzählt darüber."
+              en: "The theses were made in 1517. The text was written much later and tells about it."
+        explanation:
+          de: "Entscheidend ist, wann ein Text entstand: in der Zeit selbst (Quelle) oder später (Darstellung)."
+          en: "What counts is when a text was made: in the time itself (source) or later (account)."
+  - type: section
+    id: erklaerung
+    title:
+      de: Was Luther wollte und was neu war
+      en: What Luther wanted and what was new
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Was Luther wollte:** keine neue Kirche, sondern eine Aussprache der Gelehrten über den Ablass. Er fürchtete, dass die Menschen gekauften Briefen vertrauen, statt ihre Sünden zu bereuen.
+
+            **Was er lehrte:**
+
+            - **Gnade ist ein Geschenk.** Gott vergibt aus Liebe, deshalb kann man Vergebung nicht kaufen.
+            - **Glauben statt Leistung.** Gerettet wird, wer Gott vertraut, nicht wer fromme Werke zählt.
+            - **Die Bibel zählt** mehr als der Papst und die Regeln der Kirche.
+
+            **Die Kirche des Papstes** lehrte dagegen: Durch fromme Werke und Ablass werden Strafen erlassen, und in Glaubensfragen hat der Papst das letzte Wort.
+          en: |
+            **What Luther wanted:** not a new church, but a debate among scholars about indulgences. He feared that people would trust bought letters instead of repenting of their sins.
+
+            **What he taught:**
+
+            - **Grace is a gift.** God forgives out of love, so forgiveness cannot be bought.
+            - **Faith instead of achievement.** Whoever trusts God is saved, not whoever counts pious deeds.
+            - **The Bible counts** more than the pope and the rules of the Church.
+
+            **The pope's Church**, by contrast, taught: pious deeds and indulgences remit punishments, and in questions of faith the pope has the last word.
+      - type: quote
+        text:
+          de: "Der wahre Schatz der Kirche ist das heilige Evangelium von der Herrlichkeit und Gnade Gottes."
+          en: "The true treasure of the Church is the holy gospel of the glory and grace of God."
+        origin:
+          author: Martin Luther
+          work: { de: "95 Thesen, These 62 (Latein)", en: "95 Theses, thesis 62 (Latin)" }
+          year: 1517
+        source:
+          de: "eigene Übersetzung aus dem Lateinischen"
+          en: "own translation from the Latin"
+        licence: CC0-1.0
+      - type: text
+        text:
+          de: |
+            **Der Streit:** Die Thesen wurden gedruckt, deshalb stritten bald viele. Luther stellte die Bibel über den Papst und griff so dessen Macht an. Außerdem brachte der Ablass Geld. Darum schloss der Papst Luther 1521 aus der Kirche aus.
+
+            **Worms:** Der Kaiser wollte einen einzigen Glauben in seinem Reich. Deshalb sollte Luther vor dem **Reichstag** seine Schriften widerrufen, also zurücknehmen. Er weigerte sich, weil die Bibel sie nicht widerlegte. Nun verhängte der Kaiser die **Reichsacht**: Jeder durfte Luther ergreifen.
+
+            **Die Wartburg:** Kurfürst Friedrich von Sachsen, Luthers Landesherr, wollte den Professor seiner Universität schützen. Er ließ ihn zum Schein entführen und auf der Wartburg verstecken. Dort übersetzte Luther das Neue Testament ins Deutsche, damit mehr Menschen es verstehen.
+          en: |
+            **The dispute:** The theses were printed, so many were soon arguing. Luther placed the Bible above the pope and so attacked the pope's power. Besides, indulgences brought in money. So the pope expelled Luther from the Church in 1521.
+
+            **Worms:** The emperor wanted a single faith in his empire. So Luther was to recant his writings before the **Diet**, that is, take them back. He refused because the Bible did not disprove them. Now the emperor imposed the **imperial ban**: anyone was allowed to seize Luther.
+
+            **The Wartburg:** Elector Frederick of Saxony, Luther's ruler, wanted to protect the professor of his university. He had him seized in a staged kidnapping and hidden in the Wartburg. There Luther translated the New Testament into German so that more people could understand it.
+  - type: section
+    id: perspektiven
+    title:
+      de: Zwei Sichten auf Luthers Lehre
+      en: Two views of Luther's teaching
+    blocks:
+      - type: text
+        text:
+          de: |
+            Was bedeutet „Gnade ist ein Geschenk“? Gott vergibt umsonst, man muss ihm nur vertrauen. Deshalb ist laut These 62 für **Martin Luther** (echt) Gottes Gnade der wahre Schatz der Kirche, nicht Geld. Von den jährlichen Abgaben sprach er nicht.
+
+            **Hans** (Bauer aus Thüringen, erfunden) hat wenig Geld: „Dann muss ich dem Pfarrer keine Münze mehr geben und vielleicht weniger an die Kirche zahlen.“
+          en: |
+            What does "grace is a gift" mean? God forgives for free; one only has to trust him. That is why, in thesis 62, **Martin Luther** (real) calls God's grace the true treasure of the Church, not money. He did not speak of the yearly dues.
+
+            **Hans** (farmer from Thuringia, invented) has little money: "Then I need not give the priest another coin and may pay less to the Church."
+      - type: matching
+        id: perspektiven-zuordnen
+        text:
+          de: "Was gehört zu Luther, was zu Hans' Hoffnung? Ordne zu."
+          en: "What belongs to Luther and what to Hans's hope? Match."
+        pairs:
+          - left:
+              de: "Er wollte eine gelehrte Aussprache über den Ablass."
+              en: "He wanted a scholarly debate about indulgences."
+            right: { de: Martin Luther, en: Martin Luther }
+          - left:
+              de: "Er hofft, dass er weniger Abgaben an die Kirche zahlen muss."
+              en: "He hopes that he will have to pay less to the Church."
+            right: { de: Hans, en: Hans }
+        explanation:
+          de: "Luther ging es zuerst um den Glauben. Menschen wie Hans hofften trotzdem, dass seine Lehre auch ihren Alltag leichter macht. Beide Sichten gab es."
+          en: "For Luther it was first about faith. Still, people like Hans hoped that his teaching would also make their everyday life easier. Both views existed."
+      - type: definition
+        term: { de: Reformation, en: Reformation }
+        explanation:
+          de: Die Bewegung im 16. Jahrhundert, die die Kirche erneuern wollte. Sie führte dazu, dass sich die Christen in Konfessionen spalteten, also in Glaubensrichtungen.
+          en: The movement in the 16th century that wanted to renew the Church. It led to Christians splitting into denominations, that is, branches of the faith.
+      - type: definition
+        term: { de: Reichstag, en: Diet (Reichstag) }
+        explanation:
+          de: Die Versammlung des Kaisers mit den Fürsten und Reichsstädten im Heiligen Römischen Reich.
+          en: The assembly of the emperor with the princes and imperial cities of the Holy Roman Empire.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: single-choice
+        id: these-36
+        text:
+          {
+            de: "Was folgt aus diesem Satz Luthers für den Ablassbrief?",
+            en: "What follows from this sentence of Luther's for the indulgence letter?",
+          }
+        material:
+          - type: quote
+            text:
+              {
+                de: "Jeder Christ, der wahre Reue hat, erhält volle Vergebung von Strafe und Schuld, auch ohne Ablassbrief.",
+                en: "Every Christian who is truly sorry receives full forgiveness of punishment and guilt, even without an indulgence letter.",
+              }
+            origin:
+              author: "Martin Luther"
+              work: { de: "95 Thesen, These 36 (Latein)", en: "95 Theses, thesis 36 (Latin)" }
+              year: 1517
+            source: { de: "eigene Übersetzung aus dem Lateinischen", en: "own translation from the Latin" }
+            licence: CC0-1.0
+        options:
+          - text:
+              {
+                de: "Er ist nötig, aber nur für Menschen ohne Reue.",
+                en: "It is needed, but only for people without repentance.",
+              }
+            correct: false
+            info: { de: "Das dreht Luthers Satz um.", en: "That turns Luther's sentence around." }
+          - text:
+              {
+                de: "Er gilt nur, wenn ihn der Papst selbst unterschreibt.",
+                en: "It counts only if the pope signs it himself.",
+              }
+            correct: false
+            info: { de: "Davon spricht Luther hier nicht.", en: "Luther does not speak of that here." }
+          - text:
+              {
+                de: "Er ersetzt die Reue, wenn man genug dafür zahlt.",
+                en: "It replaces repentance if one pays enough for it.",
+              }
+            correct: false
+            info: { de: "Genau das lehnte Luther ab.", en: "Luther rejected exactly that." }
+          - text:
+              {
+                de: "Für die Vergebung ist er nicht nötig, wenn jemand echte Reue hat.",
+                en: "It is not needed for forgiveness if someone truly repents.",
+              }
+            correct: true
+            info:
+              {
+                de: "Luther sah die Reue als den Weg, nicht den Brief.",
+                en: "Luther saw repentance as the way, not the letter.",
+              }
+        explanation:
+          {
+            de: "Luther setzt Reue und Gnade gegen den Kauf von Vergebung.",
+            en: "Luther sets repentance and grace against buying forgiveness.",
+          }
+      - type: multiple-choice
+        id: luther-gegen-papstkirche
+        text:
+          {
+            de: "Welche Aussagen vertrat Luther, nicht die Kirche des Papstes seiner Zeit? Wähle alle.",
+            en: "Which statements did Luther hold, and not the pope's Church of his time? Choose all.",
+          }
+        options:
+          - text:
+              {
+                de: "Der Papst hat bei Streitfragen des Glaubens das letzte Wort.",
+                en: "In questions of faith the pope has the last word.",
+              }
+            correct: false
+            info: { de: "Das war die Sicht der Papstkirche.", en: "That was the view of the papal Church." }
+          - text:
+              {
+                de: "Die Bibel ist die höchste Richtschnur für den Glauben.",
+                en: "The Bible is the highest guide for faith.",
+              }
+            correct: true
+            info:
+              {
+                de: "Luther: Was in der Bibel steht, zählt mehr als Kirchenregeln.",
+                en: "Luther: what the Bible says counts more than Church rules.",
+              }
+          - text:
+              {
+                de: "Durch fromme Werke und Ablässe werden Strafen nach dem Tod erlassen.",
+                en: "Pious works and indulgences remit punishments after death.",
+              }
+            correct: false
+            info: { de: "Das lehrte die Kirche, Luther widersprach.", en: "The Church taught that, Luther disagreed." }
+          - text:
+              {
+                de: "Wer Gott vertraut, wird gerettet, nicht durch Leistungen.",
+                en: "Whoever trusts God is saved, not by achievements.",
+              }
+            correct: true
+            info:
+              {
+                de: "Das ist sein Kern: Glauben statt Leistung.",
+                en: "That is his core: faith instead of achievement.",
+              }
+        explanation:
+          {
+            de: "Luther setzte auf Bibel und Glauben, die Papstkirche auf alte Kirchenregeln, Papst und Werke.",
+            en: "Luther relied on the Bible and faith, the papal Church on old Church rules, pope and works.",
+          }
+      - type: matching
+        id: folgen-zuordnen
+        text: { de: "Was folgte aus welchem Ereignis? Ordne zu.", en: "What followed from which event? Match." }
+        pairs:
+          - left: { de: "Die Thesen werden gedruckt und verbreitet", en: "The theses are printed and spread" }
+            right:
+              { de: "Der Streit um den Ablass wird öffentlich", en: "The dispute about indulgences becomes public" }
+          - left: { de: "Luther weigert sich in Worms zu widerrufen", en: "Luther refuses to recant at Worms" }
+            right:
+              {
+                de: "Der Kaiser spricht die Reichsacht über ihn aus",
+                en: "The emperor puts him under the imperial ban",
+              }
+          - left: { de: "Der Kurfürst versteckt Luther", en: "The elector hides Luther" }
+            right: { de: "Das Neue Testament entsteht auf Deutsch", en: "The New Testament appears in German" }
+        distractors:
+          - { de: "Der Papst wird Anhänger Luthers", en: "The pope becomes a follower of Luther" }
+          - { de: "Die Bauern bekommen ihre Freiheit", en: "The farmers get their freedom" }
+        explanation:
+          {
+            de: "Jedes Ereignis hatte eine Folge. Dabei kam es auch darauf an, wie Kaiser und Kurfürst entschieden.",
+            en: "Each event had an effect. It also mattered how the emperor and the elector decided.",
+          }
+      - type: ordering
+        id: luthers-weg
+        text: { de: "Bringe Luthers Weg in die richtige Reihenfolge.", en: "Put Luther's path in the right order." }
+        items:
+          - { de: "Er schreibt die Thesen gegen den Ablass.", en: "He writes the theses against indulgences." }
+          - { de: "Der Papst schließt ihn aus der Kirche aus.", en: "The pope expels him from the Church." }
+          - { de: "Er steht vor dem Reichstag in Worms.", en: "He stands before the Diet at Worms." }
+          - { de: "Er lebt versteckt auf der Wartburg.", en: "He lives in hiding at the Wartburg." }
+          - { de: "Er übersetzt das Neue Testament ins Deutsche.", en: "He translates the New Testament into German." }
+        explanation:
+          {
+            de: "Erst die Thesen, dann der Ausschluss aus der Kirche und Worms, danach die Wartburg mit der Übersetzung.",
+            en: "First the theses, then the expulsion from the Church and Worms, then the Wartburg with the translation.",
+          }
+      - type: single-choice
+        id: hans-hoffnung
+        text:
+          {
+            de: "Hans meint: Wenn Gnade ein Geschenk ist, muss er weniger an die Kirche zahlen, auch bei den jährlichen Abgaben. Passt das zu Luthers Lehre?",
+            en: "Hans thinks: if grace is a gift, he has to pay the Church less, also in yearly dues. Does that fit Luther's teaching?",
+          }
+        options:
+          - text:
+              {
+                de: "Nein, Luther kritisierte den Ablass, nicht die jährlichen Abgaben.",
+                en: "No, Luther criticised indulgences, not the yearly dues.",
+              }
+            correct: true
+            info:
+              {
+                de: "Hans verbindet zwei Dinge, die bei Luther getrennt sind.",
+                en: "Hans links two things that are separate for Luther.",
+              }
+          - text:
+              {
+                de: "Ja, Luther wollte alle Abgaben an die Kirche abschaffen.",
+                en: "Yes, Luther wanted to abolish all dues to the Church.",
+              }
+            correct: false
+            info: { de: "Davon schrieb Luther nicht.", en: "Luther did not write about that." }
+          - text:
+              {
+                de: "Ja, aber nur die Abgaben an den Papst fielen weg.",
+                en: "Yes, but only the dues to the pope would end.",
+              }
+            correct: false
+            info: { de: "Auch das sagt Luthers Lehre nicht aus.", en: "Luther's teaching does not say that either." }
+          - text:
+              {
+                de: "Nein, denn Luther hielt Gottes Gnade für käuflich.",
+                en: "No, because Luther thought grace could be bought.",
+              }
+            correct: false
+            info: { de: "Das Gegenteil ist der Fall.", en: "The opposite is true." }
+        explanation:
+          {
+            de: "Hans liest seine Hoffnung in Luthers Worte hinein. Das ist eine Sicht, nicht Luthers Lehre.",
+            en: "Hans reads his hope into Luther's words. That is a view, not Luther's teaching.",
+          }

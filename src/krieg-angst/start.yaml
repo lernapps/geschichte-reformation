@@ -1,0 +1,88 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das brauchst du hier
+  en: What you need here
+description:
+  de: Der Zeitstrahl und eine Sache, die du für das Kapitel „Krieg und Angst“ schon können solltest.
+  en: The timeline and one thing you should already know for the chapter 'War and fear'.
+recap: geschichte/pest
+scope:
+  de: |
+    Diese Seite wiederholt, was für das Kapitel „Krieg und Angst“ nötig ist. Der Zeitstrahl zeigt den Dreißigjährigen Krieg von 1618 bis 1648 in der Neuzeit. Die Leitfrage des Kapitels heißt: Wie wurde aus einem Streit um den Glauben ein Krieg, und wie führt Angst zu Verfolgung? Aus der Zeit der Pest im 14. Jahrhundert kennt man Sündenböcke: Menschen, denen andere die Schuld an einem Unglück gaben, obwohl sie nichts dafür konnten. Oft traf es Minderheiten.
+  en: |
+    This page revises what you need for the chapter 'War and fear'. The timeline shows the Thirty Years' War from 1618 to 1648 in modern times. The key question of the chapter is: How did a dispute about faith become a war, and how does fear lead to persecution? From the time of the plague in the 14th century we know scapegoats: people whom others blamed for a misfortune although they could not help it. It often hit minorities.
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Wo wir in der Zeit sind
+      en: Where we are in time
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Aufgabe:** Lies am Zeitstrahl ab, in welcher Epoche der Dreißigjährige Krieg liegt.
+          en: |
+            **Task:** Read from the timeline in which period the Thirty Years' War lies.
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt: { von: 1618, bis: 1648, name: { de: "Dreißigjähriger Krieg", en: "Thirty Years' War" } }
+          texte:
+            massstab: { de: "Der ganze Zeitstrahl", en: "The whole timeline" }
+            kaestchen: { de: "", en: "" }
+            ausschnitt: { de: "Ausschnitt", en: "Close-up" }
+            satz:
+              {
+                de: "Zeitstrahl: Der Dreißigjährige Krieg von 1618 bis 1648, in der Neuzeit.",
+                en: "Timeline: the Thirty Years' War from 1618 to 1648, in modern times.",
+              }
+            ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
+            antike: { de: "Antike", en: "Ancient times" }
+            mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
+            neuzeit: { de: "Neuzeit", en: "Modern times" }
+            schrift: { de: "ca. 3000 v. Chr.", en: "about 3000 BC" }
+            christi: { de: "Christi Geburt", en: "Birth of Christ" }
+            heute: { de: "heute", en: "today" }
+            vChr: { de: "v. Chr.", en: "BC" }
+            ereignisse: { de: "Eingetragen:", en: "Marked:" }
+            davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
+        nojs:
+          de: "Zeitstrahl: Der Dreißigjährige Krieg von 1618 bis 1648, in der Neuzeit."
+          en: "Timeline: the Thirty Years' War from 1618 to 1648, in modern times."
+      - type: text
+        text:
+          de: |
+            **Leitfrage dieses Kapitels: Wie wurde aus einem Streit um den Glauben ein Krieg, und wie führt Angst zu Verfolgung?**
+
+            Kannst du das schon? Du brauchst es, wenn es im Kapitel um Verfolgung geht.
+
+            - **Pest im 14. Jahrhundert:** Ich kann erklären, wie die Pest die Menschen in Europa traf und warum sie Sündenböcke suchten, also Menschen, die zu Unrecht die Schuld bekommen.
+          en: |
+            **Key question of this chapter: How did a dispute about faith become a war, and how does fear lead to persecution?**
+
+            Can you do this already? You will need it when the chapter deals with persecution.
+
+            - **The Black Death in the 14th century:** I can explain how the plague hit people in Europe and why they looked for scapegoats, that is, people who are wrongly given the blame.
+      - type: self-test
+        question:
+          de: "Was ist ein Sündenbock?"
+          en: "What is a scapegoat?"
+        options:
+          - text: { de: "Ein Tier, das man Gott als Opfer bringt", en: "An animal that is sacrificed to God" }
+            correct: false
+            info:
+              {
+                de: "Daher kommt das Wort. Heute meint man damit aber Menschen.",
+                en: "That is where the word comes from. Today, though, it means people.",
+              }
+          - text: { de: "Jemand, der zu Unrecht die Schuld bekommt", en: "Someone who is wrongly given the blame" }
+            correct: true
+            info:
+              {
+                de: "Bei der Pest beschuldigte man so oft Minderheiten.",
+                en: "During the plague minorities were often accused in this way.",
+              }
+        right: { de: "Genau.", en: "Right." }
+        wrong: { de: "Nicht ganz. Lies die Antwort genau.", en: "Not quite. Read the answer again." }

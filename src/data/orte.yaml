@@ -1,0 +1,53 @@
+# Orte der Karten Reformation (Länge/Breite nach Grundkarte Europa)
+- id: "wittenberg"
+  name: { "de": "Wittenberg", "en": "Wittenberg" }
+  x: 463.5
+  y: 235.8
+- id: "worms"
+  name: { "de": "Worms", "en": "Worms" }
+  x: 379.5
+  y: 300.7
+- id: "wartburg"
+  name: { "de": "Wartburg", "en": "Wartburg" }
+  x: 417.7
+  y: 261.9
+- id: "frankenhausen"
+  name: { "de": "Frankenhausen", "en": "Frankenhausen" }
+  x: 433.2
+  y: 250.3
+- id: "augsburg"
+  name: { "de": "Augsburg", "en": "Augsburg" }
+  x: 429.2
+  y: 337.3
+- id: "magdeburg"
+  name: { "de": "Magdeburg", "en": "Magdeburg" }
+  x: 443.5
+  y: 228.5
+- id: "prag"
+  name: { "de": "Prag", "en": "Prague" }
+  x: 498.2
+  y: 287.7
+- id: "muenster"
+  name: { "de": "Münster", "en": "Münster" }
+  x: 365.1
+  y: 233.2
+- id: "osnabrueck"
+  name: { "de": "Osnabrück", "en": "Osnabrück" }
+  x: 373.4
+  y: 223.9
+- id: "bamberg"
+  name: { "de": "Bamberg", "en": "Bamberg" }
+  x: 429.0
+  y: 293.2
+- id: "leipzig"
+  name: { "de": "Leipzig (Breitenfeld)", "en": "Leipzig (Breitenfeld)" }
+  x: 458.1
+  y: 251.1
+- id: "luetzen"
+  name: { "de": "Lützen", "en": "Lützen" }
+  x: 453.7
+  y: 253.8
+- id: "rom"
+  name: { "de": "Rom", "en": "Rome" }
+  x: 460.6
+  y: 524.9

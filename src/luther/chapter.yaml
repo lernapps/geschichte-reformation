@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Luther und die Reformation
+  en: Luther and the Reformation
+summary:
+  de: Warum Menschen die Kirche kritisierten, was Luther wollte und wie sich die Reformation ausbreitete.
+  en: Why people criticised the Church, what Luther wanted and how the Reformation spread.
+pages: [start, kritik, luther, ausbreitung]
