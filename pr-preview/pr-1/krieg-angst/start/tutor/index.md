@@ -45,15 +45,15 @@ Der Zeitstrahl und eine Sache, die du für das Kapitel „Krieg und Angst“ sch
 
 ### Wo wir in der Zeit sind
 
-Wann spielt dieses Kapitel? Der Zeitstrahl zeigt, wo der Dreißigjährige Krieg in der Geschichte liegt.
+**Aufgabe:** Lies am Zeitstrahl ab, in welcher Epoche der Dreißigjährige Krieg liegt.
 
-Interaktiv: Zeitstrahl: Der Dreißigjährige Krieg von 1618 bis 1648, in der Neuzeit, nach Rom, Frankenreich und Neuen Welten.
+Interaktiv: Zeitstrahl: Der Dreißigjährige Krieg von 1618 bis 1648, in der Neuzeit.
 
 **Leitfrage dieses Kapitels: Wie wurde aus einem Streit um den Glauben ein Krieg, und wie führt Angst zu Verfolgung?**
 
 Kannst du das schon? Du brauchst es, wenn es im Kapitel um Verfolgung geht.
 
-- **Pest im 14. Jahrhundert:** Ich kann erklären, wie die Pest die Menschen in Europa traf und warum sie Sündenböcke suchten.
+- **Pest im 14. Jahrhundert:** Ich kann erklären, wie die Pest die Menschen in Europa traf und warum sie Sündenböcke suchten, also Menschen, die zu Unrecht die Schuld bekommen.
 
 Kurztest: Was ist ein Sündenbock?
 - Ein Tier, das man Gott als Opfer bringt: Daher kommt das Wort. Heute meint man damit aber Menschen.

@@ -47,7 +47,7 @@ Why people in the early modern period were persecuted as witches, using an examp
 
 **Key question: How does fear lead to persecution?**
 
-After this page you can explain, using an example, why people were persecuted as witches. You already know the scapegoats from the time of the plague.
+After this page you can explain, using an example, why people were persecuted as witches. You already know the scapegoats from the time of the plague, that is, people who are wrongly given the blame.
 
 In 1628 Johannes Junius is in prison in Bamberg. He was mayor of the town. Now he is accused of being a witch. In secret he writes a letter to his daughter.
 
@@ -57,7 +57,7 @@ In 1628 Johannes Junius is in prison in Bamberg. He was mayor of the town. Now h
 
 ### Who wrote the letter?
 
-What does the letter tell us, and why did Junius write it? The source card checks this.
+What does the letter tell us, and why did Junius write it? The source card checks this. The last row asks: **unintentional** (left by chance) or **intentional** (written on purpose for others)?
 
 Source card for the letter of Junius:
 - Question | Answer

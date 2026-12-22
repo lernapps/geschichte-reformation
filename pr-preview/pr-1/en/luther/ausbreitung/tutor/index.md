@@ -82,7 +82,7 @@ Source card for the Passional:
 
 **Printing.** A painter drew the picture, and the printer printed many sheets of it. Because printing made writings cheap, traders could carry them to many towns. In the market or in the inn someone read them aloud. So people who could not read heard of them too. Luther's opponents printed sheets as well, for they wanted to defend the old faith.
 
-**The princes.** A prince who ruled an area was its ruler. Some rulers supported Luther, also because they could then decide about the Church in their own land. The Elector of Saxony protected Luther, and a landgrave of Hesse introduced the teaching early. The emperor, by contrast, wanted a single faith in the Empire.
+**The princes.** A prince who ruled an area was its ruler. Some rulers supported Luther, also because they could then decide about the Church in their own land. The Elector of Saxony protected Luther, and a landgrave of Hesse introduced the teaching early. The emperor, by contrast, wanted a single faith in the Empire. Which denomination was valid in an area depended on its ruler. People did not choose freely.
 
 **The protest.** In 1529 the Diet in Speyer, the assembly of the emperor with the princes and imperial cities, wanted to push back the new teaching. The Lutheran princes protested against this decision. Since then the followers of the teaching are called **Protestants**.
 
@@ -92,9 +92,11 @@ Source card for the Passional:
 
 - **Denomination**: A Christian faith with its own teaching and its own service, for example Catholic or Lutheran.
 
-**The map** answers the question: which denomination was valid in which areas of the Empire in 1517 and in 1530?
+**The map** shows a part of Europe. The patterned shapes are areas in the Empire and in Switzerland, much simplified. Dots are places. The colour, pattern and name of an area show its denomination. "Mixed" means: there is more than one branch of the faith there. Below the map the areas are listed.
 
-Choose the stage above. The pattern and name of an area show its denomination. A thick border means: new since the stage before.
+With the buttons above the map you choose the **stage**, that is, the year the map shows. A thick border and the word "new" mean: new or changed since the stage before.
+
+**Task:** Which denomination was valid in which areas in 1517 and in 1530?
 
 Interactive: Map of the Empire: in 1517 all areas are Catholic, only Bohemia is mixed. By 1530 Saxony with Thuringia, Hesse and Northern Germany are Lutheran and in Switzerland the Reformed arise, a second Protestant denomination.
 

@@ -45,13 +45,15 @@ The timeline and two things that help you in this chapter.
 
 ### Where we are in time
 
-Interactive: Timeline: the Peasants' War and the religious peace from 1524 to 1555, in modern times, after Rome, the Frankish Empire and the new worlds.
+**Task:** Read from the timeline in which period the Peasants' War and the religious peace lie.
+
+Interactive: Timeline: the Peasants' War and the religious peace from 1524 to 1555, in modern times.
 
 **Key question of this chapter: Was the Reformation a gain for the farmers?**
 
 This chapter is about farmers and princes. To understand why they quarrelled, you need two things. Can you do this already?
 
-- **Manorialism:** I can explain how farmers lived and worked under a lord. They had to give him dues, for example a part of the harvest. They had to do labour services, that is, work for him. They farmed their fields in the three-field system.
+- **Manorialism:** I can explain how farmers lived and worked under a lord. They had to give him dues, for example a part of the harvest. They had to do labour services, that is, work for him.
 - **Rise of the territorial princes:** I can explain why the princes in the Holy Roman Empire became ever more powerful and the power of the king declined.
 
 Short test: What often did a farmer have to give or do for his landlord?

@@ -69,7 +69,7 @@ Die erste nennt als Verfasser einen Bauernhaufen. So hieß ein Heer von Bauern.
 
 Luthers Satz klingt wie ein Widerspruch. Er meint: Im Glauben ist ein Christ frei. Im Alltag aber dient er anderen Menschen.
 
-Die beiden Kärtchen zeigen: Wer hat die Quelle geschrieben, wann, für wen und warum?
+Die beiden Kärtchen zeigen: Wer hat die Quelle geschrieben, wann, für wen und warum? Die letzte Zeile fragt: **Überrest** (zufällig erhalten) oder **Tradition** (absichtlich für andere geschrieben)?
 
 Quellenkärtchen zu den Zwölf Artikeln:
 - Frage | Antwort

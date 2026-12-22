@@ -88,6 +88,8 @@ Source card for Luther's 95 Theses:
 - **Faith instead of achievement.** Whoever trusts God is saved, not whoever counts pious deeds.
 - **The Bible counts** more than the pope and the rules of the Church.
 
+**The pope's Church**, by contrast, taught: pious deeds and indulgences remit punishments, and in questions of faith the pope has the last word.
+
 > The true treasure of the Church is the holy gospel of the glory and grace of God.
 >
 > – Martin Luther, 95 Theses, thesis 62 (Latin), 1517

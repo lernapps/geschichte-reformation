@@ -57,19 +57,19 @@ In 1648 Peter's daughter Anna hears the bells ring: the war is over.
 
 Every side wanted to achieve something. What did each get in the **Peace of Westphalia**?
 
-- **Faith:** Catholics, Lutherans and Reformed now have equal rights in the Empire. So the Reformed were protected too. The year 1624 is the yardstick: whoever belonged to a denomination then could stay with it.
+- **Faith:** Catholics, Lutherans and Reformed now have equal rights in the Empire. So the Reformed were protected too. The year 1624 is the yardstick: whoever belonged to a denomination then could stay with it. But not every person could choose a faith freely.
 - **Power:** The princes wanted to stay independent and keep their rights. The emperor's power gets smaller. He accepted this in order to end the war.
 - **Territory:** Sweden and France wanted a reward for their fighting. Sweden gets Western Pomerania, France parts of Alsace. The Netherlands and Switzerland count as states of their own.
 
 The peace counts as a **peace order**, a set of rules meant to secure peace. That is because states afterwards settled their disputes more often at conferences. Nevertheless there were still wars in Europe.
 
-The map answers the question: What was different in 1648 from the start of the war in 1618?
+The map answers the question: What was different in 1648 from the start of the war in 1618? Compare the two stages.
 
 Interactive: Map of the Empire: in 1648 Bohemia is Catholic again, France has parts of Alsace and Sweden Western Pomerania. The negotiations took place in Münster and Osnabrück.
 
 ### A rule in the peace treaty
 
-What did the treaty say about faith? Read the rule and then use the source card to check where it comes from.
+What did the treaty say about faith? Read the rule and then use the source card to check where it comes from. The last row asks: **unintentional** (left by chance) or **intentional** (made on purpose for others)?
 
 > Catholics, Lutherans and Reformed shall have equal rights in the Empire. This equality applies above all between the princes and cities of the Empire.
 >

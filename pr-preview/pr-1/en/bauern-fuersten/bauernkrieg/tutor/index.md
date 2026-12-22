@@ -69,7 +69,7 @@ The first names a peasant band as its author. A band was an army of farmers.
 
 Luther's sentences sound like a contradiction. He means: in faith a Christian is free. But in daily life he serves other people.
 
-The two cards show: who wrote the source, when, for whom and why?
+The two cards show: who wrote the source, when, for whom and why? The last row asks: **unintentional** (left by chance) or **intentional** (written on purpose for others)?
 
 Source card for the Twelve Articles:
 - Question | Answer

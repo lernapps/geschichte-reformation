@@ -47,7 +47,7 @@ Warum Menschen in der Frühen Neuzeit als Hexen verfolgt wurden, an einem Beispi
 
 **Leitfrage: Wie führt Angst zu Verfolgung?**
 
-Nach dieser Seite kannst du an einem Beispiel erklären, warum Menschen als Hexen verfolgt wurden. Du kennst schon die Sündenböcke aus der Zeit der Pest.
+Nach dieser Seite kannst du an einem Beispiel erklären, warum Menschen als Hexen verfolgt wurden. Du kennst schon die Sündenböcke aus der Zeit der Pest, also Menschen, die zu Unrecht die Schuld bekommen.
 
 1628 sitzt Johannes Junius in Bamberg im Gefängnis. Er war Bürgermeister der Stadt. Nun beschuldigt man ihn, ein Hexer zu sein. Heimlich schreibt er einen Brief an seine Tochter.
 
@@ -57,7 +57,7 @@ Nach dieser Seite kannst du an einem Beispiel erklären, warum Menschen als Hexe
 
 ### Wer schrieb den Brief?
 
-Was verrät der Brief, und warum schrieb Junius ihn? Das Quellenkärtchen prüft das.
+Was verrät der Brief, und warum schrieb Junius ihn? Das Quellenkärtchen prüft das. Die letzte Zeile fragt: **Überrest** (zufällig erhalten) oder **Tradition** (absichtlich für andere geschrieben)?
 
 Quellenkärtchen zum Brief des Junius:
 - Frage | Antwort

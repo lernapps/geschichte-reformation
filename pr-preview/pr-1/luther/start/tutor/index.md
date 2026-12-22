@@ -45,9 +45,13 @@ Der Zeitstrahl und zwei Dinge, die du für die Reformation schon können solltes
 
 ### Wo wir in der Zeit sind
 
-Wann war die **Reformation**, also die Zeit, in der Menschen die Kirche erneuern wollten? Der Zeitstrahl zeigt es dir.
+Wann war die **Reformation**, also die Zeit, in der Menschen die Kirche erneuern wollten? Das zeigt dir der **Zeitstrahl**.
 
-Interaktiv: Zeitstrahl: Die Reformation von 1517 bis 1555, in der Neuzeit, nach Rom, Frankenreich und Neuen Welten.
+Er ist ein Balken: links ist früher, rechts ist heute. Er hat vier **Epochen**, also große Zeitabschnitte: Urgeschichte, Antike, Mittelalter und Neuzeit. Das Zeichen ≈ heißt: Die Urgeschichte dauerte viel länger, als der Balken zeigt. Die dunkle Marke unter dem Balken zeigt die Zeit, um die es geht. Anklicken musst du nichts, du liest nur ab.
+
+**Aufgabe:** In welcher Epoche liegt die Reformation?
+
+Interaktiv: Zeitstrahl: Die Reformation von 1517 bis 1555, in der Neuzeit.
 
 **Leitfrage dieses Kapitels: Wollte Luther die Kirche spalten?**
 
@@ -55,7 +59,7 @@ Martin Luther war ein Mönch. Er kritisierte die Kirche, und am Ende gab es mehr
 
 Damit du Luther verstehst, brauchst du zwei Dinge. Kannst du sie schon?
 
-- **Glaube und Kirche im Mittelalter:** Ich kann erklären, welche Rolle der christliche Glaube und die Kirche im Leben der Menschen im Mittelalter spielten.
+- **Glaube und Kirche im Mittelalter:** Ich kann erklären, welche Rolle der christliche Glaube und die Kirche im Leben der Menschen im Mittelalter spielten. Zur Erinnerung: Nur wenige konnten lesen, und die Bibel war teuer und auf Latein geschrieben.
 - **Gutenbergs Buchdruck:** Ich kann erklären, wie Gutenbergs Buchdruck dafür sorgte, dass sich Wissen und Meinungen anders verbreiteten.
 
 Kurztest: Wer hielt im Mittelalter die Bibel in der Hand und las sie vor?

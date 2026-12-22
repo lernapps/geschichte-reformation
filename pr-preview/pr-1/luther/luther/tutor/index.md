@@ -88,6 +88,8 @@ Quellenkärtchen zu Luthers 95 Thesen:
 - **Glauben statt Leistung.** Gerettet wird, wer Gott vertraut, nicht wer fromme Werke zählt.
 - **Die Bibel zählt** mehr als der Papst und die Regeln der Kirche.
 
+**Die Kirche des Papstes** lehrte dagegen: Durch fromme Werke und Ablass werden Strafen erlassen, und in Glaubensfragen hat der Papst das letzte Wort.
+
 > Der wahre Schatz der Kirche ist das heilige Evangelium von der Herrlichkeit und Gnade Gottes.
 >
 > – Martin Luther, 95 Thesen, These 62 (Latein), 1517

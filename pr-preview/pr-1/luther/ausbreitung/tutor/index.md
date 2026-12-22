@@ -82,7 +82,7 @@ Quellenkärtchen zum Passional:
 
 **Der Druck.** Ein Maler zeichnete das Bild, und der Drucker druckte davon viele Blätter. Weil der Buchdruck Schriften billig machte, konnten Händler sie in viele Städte tragen. Auf dem Markt oder im Wirtshaus las jemand sie vor. So erfuhren auch Menschen davon, die nicht lesen konnten. Auch Luthers Gegner druckten Blätter, denn sie wollten den alten Glauben verteidigen.
 
-**Die Fürsten.** Ein Fürst, der ein Gebiet regierte, hieß Landesherr. Manche Landesherren unterstützten Luther, auch weil sie dann selbst über die Kirche in ihrem Land bestimmen konnten. Der Kurfürst von Sachsen schützte Luther, und ein Landgraf von Hessen führte die Lehre früh ein. Der Kaiser dagegen wollte einen einzigen Glauben im Reich.
+**Die Fürsten.** Ein Fürst, der ein Gebiet regierte, hieß Landesherr. Manche Landesherren unterstützten Luther, auch weil sie dann selbst über die Kirche in ihrem Land bestimmen konnten. Der Kurfürst von Sachsen schützte Luther, und ein Landgraf von Hessen führte die Lehre früh ein. Der Kaiser dagegen wollte einen einzigen Glauben im Reich. Welche Konfession in einem Gebiet galt, hing vom Landesherrn ab. Die Menschen wählten nicht frei.
 
 **Der Protest.** 1529 wollte der Reichstag in Speyer, also die Versammlung des Kaisers mit den Fürsten und Reichsstädten, die neue Lehre zurückdrängen. Die lutherischen Fürsten protestierten gegen diesen Beschluss. Seitdem heißen die Anhänger der Lehre **Protestanten**.
 
@@ -92,9 +92,11 @@ Quellenkärtchen zum Passional:
 
 - **Konfession**: Eine christliche Glaubensrichtung mit eigener Lehre und eigenem Gottesdienst, zum Beispiel katholisch oder lutherisch.
 
-**Die Karte** beantwortet die Frage: In welchen Gebieten des Reiches galt 1517 und 1530 welche Konfession?
+**Die Karte** zeigt einen Ausschnitt von Europa. Die gemusterten Flächen sind Gebiete im Reich und in der Schweiz, stark vereinfacht. Punkte sind Orte. Farbe, Muster und Name eines Gebiets zeigen seine Konfession. „Gemischt“ heißt: Dort gibt es mehr als eine Glaubensrichtung. Unter der Karte stehen die Gebiete als Liste.
 
-Wähle oben den Stand. Muster und Name eines Gebiets zeigen seine Konfession. Ein dicker Rand heißt: neu seit dem Stand davor.
+Mit den Knöpfen über der Karte wählst du den **Stand**, also das Jahr, das die Karte zeigt. Ein dicker Rand und das Wort „neu“ heißen: seit dem Stand davor neu oder verändert.
+
+**Aufgabe:** In welchen Gebieten galt 1517 und 1530 welche Konfession?
 
 Interaktiv: Karte des Reiches (stark vereinfacht): 1517 sind alle Gebiete katholisch, nur Böhmen ist gemischt. 1530 sind das Kurfürstentum Sachsen mit Thüringen, Hessen und Norddeutschland lutherisch, in der Schweiz entstehen die Reformierten, eine zweite protestantische Konfession.
 

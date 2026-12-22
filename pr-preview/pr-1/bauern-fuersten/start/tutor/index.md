@@ -45,13 +45,15 @@ Der Zeitstrahl und zwei Dinge, die dir in diesem Kapitel helfen.
 
 ### Wo wir in der Zeit sind
 
-Interaktiv: Zeitstrahl: Bauernkrieg und Religionsfriede von 1524 bis 1555, in der Neuzeit, nach Rom, Frankenreich und Neuen Welten.
+**Aufgabe:** Lies am Zeitstrahl ab, in welcher Epoche der Bauernkrieg und der Religionsfriede liegen.
+
+Interaktiv: Zeitstrahl: Bauernkrieg und Religionsfriede von 1524 bis 1555, in der Neuzeit.
 
 **Leitfrage dieses Kapitels: War die Reformation für die Bauern ein Gewinn?**
 
 In diesem Kapitel geht es um Bauern und Fürsten. Damit du verstehst, warum sie stritten, brauchst du zwei Dinge. Kannst du das schon?
 
-- **Grundherrschaft:** Ich kann erklären, wie Bauern unter einem Grundherrn lebten und arbeiteten. Sie mussten ihm Abgaben geben, zum Beispiel einen Teil der Ernte. Sie mussten Frondienste leisten, also für ihn arbeiten. Sie bebauten ihre Felder in der Dreifelderwirtschaft.
+- **Grundherrschaft:** Ich kann erklären, wie Bauern unter einem Grundherrn lebten und arbeiteten. Sie mussten ihm Abgaben geben, zum Beispiel einen Teil der Ernte. Sie mussten Frondienste leisten, also für ihn arbeiten.
 - **Aufstieg der Landesfürsten:** Ich kann erklären, warum im Heiligen Römischen Reich die Fürsten immer mächtiger wurden und die Macht des Königs abnahm.
 
 Kurztest: Was musste ein Bauer seinem Grundherrn oft geben oder leisten?

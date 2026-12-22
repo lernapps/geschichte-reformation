@@ -57,7 +57,7 @@ Peter, ein erfundener Bauer aus Thüringen und ein Nachfahre von Hans, hört die
 
 **Lücken im Frieden.** Der Religionsfriede von 1555 erlaubte jedem Landesherrn, also dem Fürsten eines Gebiets, zwischen katholisch und lutherisch zu wählen. Er hielt lange, aber er hatte Lücken. Die Reformierten, eine zweite protestantische Konfession aus der Schweiz, erkannte er nicht an. Trotzdem wurden die Pfalz und andere Gebiete reformiert.
 
-**Zwei Lager.** Katholische Fürsten wollten verlorene Gebiete zurückgewinnen. Die protestantischen Fürsten wollten ihren Glauben schützen. Weil beide Seiten einander misstrauten, schlossen sie bis 1618 zwei Bündnisse: die protestantische **Union** und die katholische **Liga**.
+**Zwei Lager.** Katholische Fürsten wollten verlorene Gebiete zurückgewinnen. Die protestantischen Fürsten wollten ihren Glauben schützen. Weil beide Seiten einander misstrauten, schlossen sie bis 1618 zwei Bündnisse: die protestantische **Union** und die katholische **Liga**, angeführt von Bayern.
 
 **Streit um die Macht.** Dazu kam die Politik. Die Kaiser stammten aus der Familie der Habsburger und wollten im Reich mehr Macht. Die Fürsten aber wollten ihre Rechte behalten. Auch andere Länder mischten sich ein. Frankreich war selbst katholisch. Trotzdem stellte es sich gegen den Kaiser, weil es die Macht der Habsburger fürchtete. Schweden wollte den Protestanten helfen und seine eigene Macht vergrößern.
 
@@ -65,7 +65,7 @@ Peter, ein erfundener Bauer aus Thüringen und ein Nachfahre von Hans, hört die
 
 **Vom Streit zum Krieg.** In Böhmen herrschten die Habsburger. Die böhmischen Adligen wählten 1619 trotzdem einen eigenen König: den reformierten Fürsten der Pfalz. Der Kaiser wollte Böhmen zurück. Die Liga half ihm, und 1620 siegten sie bei Prag. Danach griffen sie auch die Pfalz an, und später mischten sich andere Länder ein. So wurde ein Krieg im ganzen Reich daraus.
 
-Die Karte beantwortet die Frage: Welche Konfession galt 1555 in welchem Gebiet, und was hatte sich bis 1618 geändert?
+Die Karte beantwortet die Frage: Welche Konfession galt 1555 in welchem Gebiet, und was hatte sich bis 1618 geändert? Vergleiche die beiden Stände.
 
 Interaktiv: Karte des Reiches (stark vereinfacht): 1555 gelten katholisch und lutherisch, 1618 ist die Pfalz reformiert, Hessen gemischt und Böhmen gemischt.
 
@@ -75,6 +75,8 @@ Interaktiv: Karte des Reiches (stark vereinfacht): 1555 gelten katholisch und lu
 
 Woher wissen wir, was in Prag geschah? Vor allem aus Berichten von Menschen, die damals lebten.
 
+Eine **Quelle** stammt aus der Zeit selbst, eine **Darstellung** wurde später geschrieben. Auch eine Quelle zeigt nur eine Sicht. Deshalb vergleicht man sie mit anderen.
+
 **Darstellung** (unser Text, später geschrieben): Beim Prager Fenstersturz stellte sich eine Gruppe mit Gewalt gegen den Kaiser. Deshalb gilt er als Beginn des Krieges.
 
 Ein **Flugblatt** ist ein gedrucktes Blatt, das Nachrichten und Meinungen schnell verbreitete. Vergleiche das Flugblatt von 1618 mit einem Kupferstich, der viel später entstand. Ein Kupferstich ist ein Bild, das von einer Kupferplatte gedruckt wird.
@@ -83,7 +85,7 @@ Bild: Holzschnitt: Aus einem Fenster stürzen zwei Männer, unten stehen eine Me
 
 Bild: Kupferstich: Männer in Mänteln packen in einem Saal Gegner und drängen sie zum offenen Fenster. Bildunterschrift: Kupferstich von Merian, 1662: Er ist 44 Jahre nach dem Ereignis entstanden und damit eine Darstellung.
 
-Das Quellenkärtchen prüft das Flugblatt: Wer hat es gemacht, für wen und warum?
+Das Quellenkärtchen prüft das Flugblatt: Wer hat es gemacht, für wen und warum? Die letzte Zeile fragt: **Überrest** (zufällig erhalten) oder **Tradition** (absichtlich für andere gemacht)?
 
 Quellenkärtchen zum Flugblatt von 1618:
 - Frage | Antwort

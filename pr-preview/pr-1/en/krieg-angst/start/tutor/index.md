@@ -45,15 +45,15 @@ The timeline and one thing you should already know for the chapter 'War and fear
 
 ### Where we are in time
 
-When does this chapter take place? The timeline shows where the Thirty Years' War lies in history.
+**Task:** Read from the timeline in which period the Thirty Years' War lies.
 
-Interactive: Timeline: the Thirty Years' War from 1618 to 1648, in modern times, after Rome, the Frankish Empire and the new worlds.
+Interactive: Timeline: the Thirty Years' War from 1618 to 1648, in modern times.
 
 **Key question of this chapter: How did a dispute about faith become a war, and how does fear lead to persecution?**
 
 Can you do this already? You will need it when the chapter deals with persecution.
 
-- **The Black Death in the 14th century:** I can explain how the plague hit people in Europe and why they looked for scapegoats.
+- **The Black Death in the 14th century:** I can explain how the plague hit people in Europe and why they looked for scapegoats, that is, people who are wrongly given the blame.
 
 Short test: What is a scapegoat?
 - An animal that is sacrificed to God: That is where the word comes from. Today, though, it means people.

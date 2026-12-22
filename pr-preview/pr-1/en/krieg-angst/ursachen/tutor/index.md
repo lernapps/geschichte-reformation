@@ -57,7 +57,7 @@ Peter, an invented farmer from Thuringia and a descendant of Hans, hears the new
 
 **Gaps in the peace.** The religious peace of 1555 allowed every ruler, the prince of a territory, to choose between Catholic and Lutheran. It held for a long time, but it had gaps. It did not recognise the Reformed, a second Protestant denomination from Switzerland. Nevertheless the Palatinate and other areas became Reformed.
 
-**Two camps.** Catholic princes wanted to win back lost areas. The Protestant princes wanted to protect their faith. Because the two sides distrusted each other, by 1618 they had formed two alliances: the Protestant **Union** and the Catholic **League**.
+**Two camps.** Catholic princes wanted to win back lost areas. The Protestant princes wanted to protect their faith. Because the two sides distrusted each other, by 1618 they had formed two alliances: the Protestant **Union** and the Catholic **League**, led by Bavaria.
 
 **A struggle for power.** Politics came on top. The emperors came from the Habsburg family and wanted more power in the Empire. But the princes wanted to keep their rights. Other countries got involved too. France was Catholic itself. Still it opposed the emperor because it feared Habsburg power. Sweden wanted to help the Protestants and to increase its own power.
 
@@ -65,7 +65,7 @@ Peter, an invented farmer from Thuringia and a descendant of Hans, hears the new
 
 **From dispute to war.** The Habsburgs ruled Bohemia. Nevertheless in 1619 the Bohemian nobles chose a king of their own: the Reformed prince of the Palatinate. The emperor wanted Bohemia back. The League helped him, and in 1620 they won near Prague. Then they attacked the Palatinate too, and later other countries got involved. So it became a war in the whole Empire.
 
-The map answers the question: Which denomination applied in which area in 1555, and what had changed by 1618?
+The map answers the question: Which denomination applied in which area in 1555, and what had changed by 1618? Compare the two stages.
 
 Interactive: Map of the Empire: in 1555 Catholic and Lutheran apply, by 1618 the Palatinate is Reformed, Hesse mixed and Bohemia mixed.
 
@@ -75,6 +75,8 @@ Interactive: Map of the Empire: in 1555 Catholic and Lutheran apply, by 1618 the
 
 How do we know what happened in Prague? Above all from reports by people who lived at that time.
 
+A **source** comes from the time itself, an **account** was written later. A source, too, shows only one point of view. So we compare it with others.
+
 **Account** (our text, written later): At the defenestration of Prague a group used violence against the emperor. That is why it is seen as the beginning of the war.
 
 A **flysheet** is a printed sheet that spread news and opinions quickly. Compare the flysheet of 1618 with an engraving made much later. An engraving is a picture printed from a copper plate.
@@ -83,7 +85,7 @@ Picture: Woodcut: two men fall from a window, a crowd and monks stand below. Cap
 
 Picture: Engraving: men in cloaks seize opponents in a hall and push them to the open window. Caption: Engraving by Merian, 1662: made 44 years after the event and so an account.
 
-The source card checks the flysheet: Who made it, for whom and why?
+The source card checks the flysheet: Who made it, for whom and why? The last row asks: **unintentional** (left by chance) or **intentional** (made on purpose for others)?
 
 Source card for the flysheet of 1618:
 - Question | Answer

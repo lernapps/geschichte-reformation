@@ -51,9 +51,11 @@ After this page you can describe what the war meant for people. You already know
 
 Peter, who heard of the defenestration in 1618, has a daughter. This Anna is invented too. She lives in a village in Thuringia. In 1634 she hides in the cellar because soldiers are in the village. They are mercenaries, fighters who go to war for money. What they need to live on, they take from the villagers.
 
-The map answers two questions: Where did the Swedish army march? And which areas lost especially many people?
+Two maps answer two questions: Where did the Swedish army march? And which areas lost especially many people?
 
-Interactive: Map: in 1630 to 1632 the Swedish army moves from the Baltic via Magdeburg and Leipzig to Bavaria. By 1648 Mecklenburg, the Palatinate, Württemberg, Saxony and Brandenburg lose especially many people.
+Interactive: Map: in 1630 to 1632 the Swedish army moves from the Baltic via Magdeburg to Bavaria.
+
+Interactive: Map: by 1648 Mecklenburg, the Palatinate, Württemberg, Saxony and Brandenburg lose especially many people.
 
 ### A voice from the time
 
@@ -65,7 +67,7 @@ How did people experience this violence? A novel and a picture from that time te
 
 Picture: Etching: in a room soldiers rummage through chests and barrels, in the background a person is tormented over a fire. Caption: Jacques Callot, 'The Pillage', 1633: Callot wanted to denounce the violence of the war. In the background you can see a person being tortured.
 
-How reliable is the scene from the novel? The source card helps you to check this.
+How reliable is the scene from the novel? The source card helps you to check this. The last row asks: **unintentional** (left by chance) or **intentional** (made on purpose for others)?
 
 Source card for Simplicissimus:
 - Question | Answer
@@ -84,7 +86,7 @@ Source card for Simplicissimus:
 
 **Destruction.** Towns, too, were conquered and plundered. Magdeburg burned down almost completely in 1631, thousands of people died. Many villages were abandoned.
 
-**The effects.** Altogether about a third of the people in the Empire died. That is an average: in some areas it was far more, in others fewer. It took decades for the land to recover.
+**The effects.** Altogether about a third of the people in the Empire died. That is an average: in some areas it was far more, in others fewer. Where armies passed through often, more people died. Remote areas were often spared. It took decades for the land to recover.
 
 ### Practice
 

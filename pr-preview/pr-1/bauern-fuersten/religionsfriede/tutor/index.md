@@ -75,7 +75,7 @@ Was durfte ein Untertan tun, der nicht den Glauben seines Landesherrn annehmen w
 >
 > – Reichstag zu Augsburg, Augsburger Reichs- und Religionsfrieden, Paragraf 24, 1555
 
-Das Kärtchen zeigt: Wer hat diese Regel beschlossen, wann, für wen und warum?
+Das Kärtchen zeigt: Wer hat diese Regel beschlossen, wann, für wen und warum? Die letzte Zeile fragt: **Überrest** (zufällig erhalten) oder **Tradition** (absichtlich für andere gemacht)?
 
 Quellenkärtchen zum Religionsfrieden:
 - Frage | Antwort
@@ -86,9 +86,9 @@ Quellenkärtchen zum Religionsfrieden:
 - Warum? | Man wollte weitere Kriege vermeiden.
 - Überrest oder Tradition? | Tradition: Er wurde absichtlich als Gesetz festgehalten.
 
-**Die Karte** beantwortet die Frage: Welche Gebiete waren 1530 und 1555 katholisch, welche lutherisch? Wähle den Stand. Ein Gebiet mit dickem Rand ist seit dem Stand davor neu.
+**Die Karte** beantwortet die Frage: Welche Gebiete waren 1530 und 1555 katholisch, welche lutherisch? Vergleiche die beiden Stände.
 
-Interaktiv: Karte Mitteleuropas 1555 (stark vereinfacht): Sachsen mit Thüringen, Brandenburg, Norddeutschland, Hessen und Württemberg sind lutherisch. Bayern, die Pfalz, Österreich und die geistlichen Fürstentümer am Rhein sind katholisch, Böhmen ist gemischt.
+Interaktiv: Karte Mitteleuropas 1555 (stark vereinfacht): Sachsen mit Thüringen, Brandenburg, Norddeutschland, Hessen und Württemberg sind lutherisch. Bayern, die Pfalz, Österreich und die Gebiete der Kirchenfürsten am Rhein sind katholisch, Böhmen ist gemischt.
 
 ### Übung
 

@@ -51,9 +51,11 @@ Nach dieser Seite kannst du beschreiben, was der Krieg für die Menschen bedeute
 
 Peter, der 1618 vom Fenstersturz hörte, hat eine Tochter. Auch diese Anna ist erfunden. Sie lebt in einem Dorf in Thüringen. 1634 versteckt sie sich im Keller, weil Soldaten im Dorf sind. Es sind Söldner, also Kämpfer, die für Geld in den Krieg ziehen. Was sie zum Leben brauchen, nehmen sie den Dorfbewohnern weg.
 
-Die Karte beantwortet zwei Fragen: Wo zog das schwedische Heer entlang? Und welche Gebiete verloren besonders viele Menschen?
+Zwei Karten beantworten zwei Fragen: Wo zog das schwedische Heer entlang? Und welche Gebiete verloren besonders viele Menschen?
 
-Interaktiv: Karte: 1630 bis 1632 zieht das schwedische Heer von der Ostsee über Magdeburg und Leipzig bis nach Bayern. Bis 1648 verlieren Mecklenburg, die Pfalz, Württemberg, Sachsen und Brandenburg besonders viele Menschen.
+Interaktiv: Karte: 1630 bis 1632 zieht das schwedische Heer von der Ostsee über Magdeburg bis nach Bayern.
+
+Interaktiv: Karte: Bis 1648 verlieren Mecklenburg, die Pfalz, Württemberg, Sachsen und Brandenburg besonders viele Menschen.
 
 ### Eine Stimme aus der Zeit
 
@@ -65,7 +67,7 @@ Wie erlebten Menschen diese Gewalt? Davon erzählen ein Roman und ein Bild aus d
 
 Bild: Radierung: In einer Stube durchwühlen Soldaten Truhen und Fässer, im Hintergrund wird ein Mensch über dem Feuer gequält. Bildunterschrift: Jacques Callot, „Die Plünderung“, 1633: Callot wollte die Gewalt des Krieges anklagen. Im Hintergrund siehst du, wie ein Mensch gefoltert wird.
 
-Wie zuverlässig ist die Szene aus dem Roman? Das Quellenkärtchen hilft dir, das zu prüfen.
+Wie zuverlässig ist die Szene aus dem Roman? Das Quellenkärtchen hilft dir, das zu prüfen. Die letzte Zeile fragt: **Überrest** (zufällig erhalten) oder **Tradition** (absichtlich für andere gemacht)?
 
 Quellenkärtchen zum Simplicissimus:
 - Frage | Antwort
@@ -84,7 +86,7 @@ Quellenkärtchen zum Simplicissimus:
 
 **Zerstörung.** Auch Städte wurden erobert und geplündert. Magdeburg brannte 1631 fast ganz nieder, Tausende Menschen starben. Viele Dörfer wurden aufgegeben.
 
-**Die Folgen.** Insgesamt starb im Reich etwa ein Drittel der Menschen. Das ist ein Durchschnitt: In manchen Gebieten waren es viel mehr, in anderen weniger. Es dauerte Jahrzehnte, bis sich das Land erholte.
+**Die Folgen.** Insgesamt starb im Reich etwa ein Drittel der Menschen. Das ist ein Durchschnitt: In manchen Gebieten waren es viel mehr, in anderen weniger. Wo Heere oft durchzogen, starben mehr Menschen. Abgelegene Gegenden blieben oft verschont. Es dauerte Jahrzehnte, bis sich das Land erholte.
 
 ### Übung
 

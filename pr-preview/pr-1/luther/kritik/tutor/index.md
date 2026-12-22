@@ -149,7 +149,7 @@ Quellenkärtchen zu Luthers These 86:
 
 - Aufgabe: Wer könnte das sagen? Ordne jeden Satz einem Menschen zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Ich zahle jedes Jahr Abgaben und verstehe den lateinischen Gottesdienst nicht. – Hans, Bauer; Ich frage die Gelehrten, ob der Ablass zur Botschaft der Bibel passt. – Luther, Professor; Mit dem Ablass bezahle ich den Bau der Peterskirche und meine Schulden. – Erzbischof Albrecht
+- Lösung: Ich zahle jedes Jahr Abgaben und kann die lateinische Bibel nicht lesen. – Hans, Bauer; Ich frage die Gelehrten, ob der Ablass zur Botschaft der Bibel passt. – Luther, Professor; Mit dem Ablass bezahle ich den Bau der Peterskirche und meine Schulden. – Erzbischof Albrecht
 - Erklärung: Jede Sicht hängt an dem, was die Person wollte: Alltag, Glaube oder Geld.
 - Link: [../?via=tutor#kritik-sicht](../?via=tutor#kritik-sicht)
 

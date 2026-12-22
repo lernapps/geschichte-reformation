@@ -45,9 +45,13 @@ The timeline and two things you should already know for the Reformation.
 
 ### Where we are in time
 
-When was the **Reformation**, the time when people wanted to renew the Church? The timeline shows you.
+When was the **Reformation**, the time when people wanted to renew the Church? The **timeline** shows you.
 
-Interactive: Timeline: the Reformation from 1517 to 1555, in modern times, after Rome, the Frankish Empire and the new worlds.
+It is a bar: earlier is on the left, today is on the right. It has four **periods**, that is, long stretches of time: prehistory, ancient times, Middle Ages and modern times. The sign ≈ means: prehistory lasted much longer than the bar shows. The dark mark below the bar shows the time we are talking about. There is nothing to click, you just read it.
+
+**Task:** In which period does the Reformation lie?
+
+Interactive: Timeline: the Reformation from 1517 to 1555, in modern times.
 
 **Key question of this chapter: Did Luther want to split the Church?**
 
@@ -55,7 +59,7 @@ Martin Luther was a monk. He criticised the Church, and in the end there were se
 
 To understand Luther you need two things. Can you do them already?
 
-- **Medieval faith and church:** I can explain what role the Christian faith and the Church played in the lives of people in the Middle Ages.
+- **Medieval faith and church:** I can explain what role the Christian faith and the Church played in the lives of people in the Middle Ages. Remember: only few could read, and the Bible was expensive and written in Latin.
 - **Gutenberg's printing press:** I can explain how Gutenberg's printing press changed the way knowledge and opinions spread.
 
 Short test: Who held the Bible and read it out in the Middle Ages?

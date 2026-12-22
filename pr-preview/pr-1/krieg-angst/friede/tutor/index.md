@@ -57,19 +57,19 @@ Nach so langem Krieg waren die Länder erschöpft. Keine Seite konnte vollständ
 
 Jede Seite wollte etwas erreichen. Was bekam sie im **Westfälischen Frieden**?
 
-- **Glaube:** Katholiken, Lutheraner und Reformierte haben im Reich nun gleiche Rechte. So waren auch die Reformierten geschützt. Als Maßstab dient das Jahr 1624: Wer damals zu einer Konfession gehörte, durfte bei ihr bleiben.
+- **Glaube:** Katholiken, Lutheraner und Reformierte haben im Reich nun gleiche Rechte. So waren auch die Reformierten geschützt. Als Maßstab dient das Jahr 1624: Wer damals zu einer Konfession gehörte, durfte bei ihr bleiben. Frei wählen konnte aber nicht jeder Mensch seinen Glauben.
 - **Macht:** Die Fürsten wollten selbstständig bleiben und behalten ihre Rechte. Die Macht des Kaisers wird kleiner. Er nahm das hin, um den Krieg zu beenden.
 - **Gebiete:** Schweden und Frankreich wollten für ihren Kampf belohnt werden. Schweden bekommt Vorpommern, Frankreich Teile des Elsass. Die Niederlande und die Schweiz gelten als eigene Staaten.
 
 Der Friede gilt als **Friedensordnung**, also als Regelwerk, das den Frieden sichern sollte. Denn Staaten klärten ihren Streit danach öfter auf Konferenzen. Trotzdem gab es in Europa weiter Kriege.
 
-Die Karte beantwortet die Frage: Was war 1648 anders als zu Beginn des Krieges 1618?
+Die Karte beantwortet die Frage: Was war 1648 anders als zu Beginn des Krieges 1618? Vergleiche die beiden Stände.
 
 Interaktiv: Karte des Reiches: 1648 ist Böhmen wieder katholisch, Frankreich hat Teile des Elsass und Schweden Vorpommern. In Münster und Osnabrück wurde verhandelt.
 
 ### Eine Regel im Friedensvertrag
 
-Was stand im Vertrag über den Glauben? Lies die Regel und prüfe dann mit dem Quellenkärtchen, woher sie stammt.
+Was stand im Vertrag über den Glauben? Lies die Regel und prüfe dann mit dem Quellenkärtchen, woher sie stammt. Die letzte Zeile fragt: **Überrest** (zufällig erhalten) oder **Tradition** (absichtlich für andere gemacht)?
 
 > Katholiken, Lutheraner und Reformierte sollen im Reich gleiche Rechte haben. Diese Gleichheit gilt vor allem zwischen den Fürsten und Städten des Reiches.
 >

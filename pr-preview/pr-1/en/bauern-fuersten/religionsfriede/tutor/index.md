@@ -75,7 +75,7 @@ What could a subject do who did not want to take on the faith of the ruler? The 
 >
 > – Diet of Augsburg, Peace of Augsburg, section 24, 1555
 
-The card shows: who decided on this rule, when, for whom and why?
+The card shows: who decided on this rule, when, for whom and why? The last row asks: **unintentional** (left by chance) or **intentional** (made on purpose for others)?
 
 Source card for the religious peace:
 - Question | Answer
@@ -86,9 +86,9 @@ Source card for the religious peace:
 - Why? | People wanted to avoid more wars.
 - Unintentional or intentional? | Intentional: It was written down on purpose as law.
 
-**The map** answers the question: which areas were Catholic and which Lutheran in 1530 and 1555? Choose the stage. An area with a thick border is new since the stage before.
+**The map** answers the question: which areas were Catholic and which Lutheran in 1530 and 1555? Compare the two stages.
 
-Interactive: Map of Central Europe in 1555 (much simplified): Saxony with Thuringia, Brandenburg, Northern Germany, Hesse and Württemberg are Lutheran. Bavaria, the Palatinate, Austria and the church states on the Rhine are Catholic, Bohemia is mixed.
+Interactive: Map of Central Europe in 1555 (much simplified): Saxony with Thuringia, Brandenburg, Northern Germany, Hesse and Württemberg are Lutheran. Bavaria, the Palatinate, Austria and the lands of the church princes on the Rhine are Catholic, Bohemia is mixed.
 
 ### Practice
 
