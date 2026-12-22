@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Reformation un
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -45,9 +47,9 @@ Was Luther 1517 mit seinen Thesen wollte und wie sich seine Lehre von der kathol
 
 **Leitfrage: Wollte Luther die Kirche spalten?**
 
-Nach dieser Seite kannst du erklären, was Luther 1517 wollte und worin seine Lehre anders war als die der Päpste. Du kennst schon den Ablass von der Seite davor: Menschen zahlten Geld und hofften, dass Gott ihnen Strafen erlässt.
+Du erfährst, was Luther 1517 wollte und worin er anders lehrte als der Papst.
 
-Hans ist ein erfundener Bauer aus Thüringen. Er hat vom Ablass gehört und fragt sich, ob Gott wirklich Geld braucht. Im Herbst 1517 schreibt ein Mönch in Wittenberg an seinen Erzbischof. Er heißt Martin Luther. Im Fegefeuer, glaubte man damals, werden Seelen nach dem Tod gereinigt.
+Beim Ablass zahlten Menschen, damit Gott ihnen Strafen erlässt. Wer dafür warb, versprach: Das Geld hilft den Seelen im **Fegefeuer**, wo sie nach dem Tod gereinigt werden. Der Mönch Martin Luther hielt das für eine Erfindung von Menschen:
 
 > Menschenlehre predigen die, die sagen: Sobald die Münze im Kasten klingt, springt die Seele aus dem Fegefeuer.
 >
@@ -59,7 +61,9 @@ Bild: Gemaltes Porträt eines Mannes mit dunklem Barett und schwarzem Gewand vor
 
 ### Die Thesen als Quelle lesen
 
-Eine **Quelle** stammt aus der Zeit selbst. Eine **Darstellung** wurde später geschrieben. Das Kärtchen fragt auch: **Überrest** heißt, etwas blieb zufällig erhalten, zum Beispiel eine Münze. **Tradition** heißt, jemand schrieb es absichtlich auf, damit andere es lesen.
+Seine Thesen sind eine **Quelle**, denn sie stammen aus der Zeit selbst. Eine **Darstellung** wurde später darüber geschrieben.
+
+Wer schrieb die Thesen, wann und warum? Das Kärtchen fragt auch: **Überrest** (zufällig erhalten) oder **Tradition** (absichtlich aufgeschrieben, damit andere es lesen)?
 
 Quellenkärtchen zu Luthers 95 Thesen:
 - Frage | Antwort
@@ -70,37 +74,41 @@ Quellenkärtchen zu Luthers 95 Thesen:
 - Warum? | Luther wollte eine Aussprache unter Gelehrten über den Ablass. Er hielt den Verkauf für falsch.
 - Überrest oder Tradition? | Tradition: Luther schrieb sie absichtlich, damit sie gelesen werden
 
-**Darstellung** (Schulbuchtext, eigener Text): Luther schlug die Thesen am 31. Oktober 1517 an die Tür der Schlosskirche in Wittenberg. Ob das stimmt, wissen Forscher nicht sicher. Sicher ist, dass er in diesem Herbst Briefe mit den Thesen verschickte.
+**Darstellung** (unser Schulbuchtext): Luther schlug die Thesen am 31. Oktober 1517 an die Schlosskirche in Wittenberg. Forscher wissen nicht sicher, ob das stimmt. Sicher verschickte er aber Briefe mit den Thesen.
 
 - Aufgabe `quelle-oder-darstellung` (unten)
 
 ### Was Luther wollte und was neu war
 
-Luther war Mönch und lehrte an der Universität Wittenberg. Er wollte **nicht** eine neue Kirche gründen. Er wollte eine Aussprache über den Ablass und über das, was die Bibel sagt.
+**Was Luther wollte:** keine neue Kirche, sondern eine Aussprache der Gelehrten über den Ablass. Er fürchtete, dass die Menschen gekauften Briefen vertrauen, statt ihre Sünden zu bereuen.
 
-Seine Lehre in drei Sätzen:
+**Was er lehrte:**
 
-- **Gnade ist ein Geschenk.** Gott vergibt Sünden aus Liebe. Man kann sie nicht mit Geld kaufen.
-- **Glauben statt Leistung.** Wer Gott vertraut, wird gerettet, nicht wer viele fromme Werke zählt.
-- **Die Bibel zählt.** Wichtiger als Papst und Kirchenregeln ist, was in der Bibel steht.
+- **Gnade ist ein Geschenk.** Gott vergibt aus Liebe, deshalb kann man Vergebung nicht kaufen.
+- **Glauben statt Leistung.** Gerettet wird, wer Gott vertraut, nicht wer fromme Werke zählt.
+- **Die Bibel zählt** mehr als der Papst und die Regeln der Kirche.
 
 > Der wahre Schatz der Kirche ist das heilige Evangelium von der Herrlichkeit und Gnade Gottes.
 >
 > – Martin Luther, 95 Thesen, These 62 (Latein), 1517
 
-Der Papst sah das anders. Er verbot Luthers Lehre und schloss ihn 1521 aus der Kirche aus. Im selben Jahr musste Luther auf den **Reichstag** nach Worms, eine Versammlung des Kaisers mit den Fürsten. Er sollte seine Schriften widerrufen. Er tat es nicht. Der Kaiser erklärte ihn zum Geächteten, also zum Vogelfreien: Jeder durfte ihn ergreifen. Sein Landesherr, der Kurfürst Friedrich von Sachsen, ließ ihn zum Schein entführen (damit er in Sicherheit war) und versteckte ihn auf der Wartburg bei Eisenach. Dort übersetzte Luther das Neue Testament ins Deutsche.
+**Der Streit:** Die Thesen wurden gedruckt, deshalb stritten bald viele. Luther stellte die Bibel über den Papst und griff so dessen Macht an. Außerdem brachte der Ablass Geld. Darum schloss der Papst Luther 1521 aus der Kirche aus.
 
-- **Reformation**: Die Bewegung im 16. Jahrhundert, die die Kirche erneuern wollte und zur Spaltung in Konfessionen führte.
+**Worms:** Der Kaiser wollte einen einzigen Glauben in seinem Reich. Deshalb sollte Luther vor dem **Reichstag** seine Schriften widerrufen, also zurücknehmen. Er weigerte sich, weil die Bibel sie nicht widerlegte. Nun verhängte der Kaiser die **Reichsacht**: Jeder durfte Luther ergreifen.
 
-- **Reichstag**: Die Versammlung des Kaisers mit den Fürsten und Reichsstädten im Heiligen Römischen Reich.
+**Die Wartburg:** Kurfürst Friedrich von Sachsen, Luthers Landesherr, wollte den Professor seiner Universität schützen. Er ließ ihn zum Schein entführen und auf der Wartburg verstecken. Dort übersetzte Luther das Neue Testament ins Deutsche, damit mehr Menschen es verstehen.
 
-### Zwei Sichten auf dieselbe Freiheit
+### Zwei Sichten auf Luthers Lehre
 
-**Martin Luther** (echt): Er spricht hier nur mit seinen Worten aus der Quelle oben.
+Was bedeutet „Gnade ist ein Geschenk“? Gott vergibt umsonst, man muss ihm nur vertrauen. Deshalb ist laut These 62 für **Martin Luther** (echt) Gottes Gnade der wahre Schatz der Kirche, nicht Geld. Von den jährlichen Abgaben sprach er nicht.
 
-**Hans** (Bauer aus Thüringen, erfunden): „Wenn Gnade ein Geschenk ist, muss ich dem Pfarrer keine Münze mehr geben. Und wenn die Bibel zählt, kann sie mir mein Nachbar vorlesen, der lesen kann.“
+**Hans** (Bauer aus Thüringen, erfunden) hat wenig Geld: „Dann muss ich dem Pfarrer keine Münze mehr geben und vielleicht weniger an die Kirche zahlen.“
 
 - Aufgabe `perspektiven-zuordnen` (unten)
+
+- **Reformation**: Die Bewegung im 16. Jahrhundert, die die Kirche erneuern wollte. Sie führte dazu, dass sich die Christen in Konfessionen spalteten, also in Glaubensrichtungen.
+
+- **Reichstag**: Die Versammlung des Kaisers mit den Fürsten und Reichsstädten im Heiligen Römischen Reich.
 
 ### Übung
 
@@ -119,9 +127,9 @@ Der Papst sah das anders. Er verbot Luthers Lehre und schloss ihn 1521 aus der K
 - Aufgabe: Was ist die Quelle, was die Darstellung?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Thesen sind eine Quelle, der Schulbuchtext ist eine Darstellung. – Die Thesen sind 1517 entstanden. Der Text wurde viel später geschrieben und erzählt darüber.
   - ✗ Beide sind Quellen, weil sie von Luther handeln. – Eine Quelle muss aus der Zeit selbst stammen, nicht nur von ihr handeln.
   - ✗ Beide sind Darstellungen, weil Luther sie später selbst bearbeitet hat. – Die Thesen sind eine Quelle der Zeit um 1517.
+  - ✓ Die Thesen sind eine Quelle, der Schulbuchtext ist eine Darstellung. – Die Thesen sind 1517 entstanden. Der Text wurde viel später geschrieben und erzählt darüber.
 - Lösung: Die Thesen sind eine Quelle, der Schulbuchtext ist eine Darstellung.
 - Erklärung: Entscheidend ist, wann ein Text entstand: in der Zeit selbst (Quelle) oder später (Darstellung).
 - Link: [../?via=tutor#quelle-oder-darstellung](../?via=tutor#quelle-oder-darstellung)
@@ -131,7 +139,7 @@ Der Papst sah das anders. Er verbot Luthers Lehre und schloss ihn 1521 aus der K
 - Aufgabe: Was gehört zu Luther, was zu Hans' Hoffnung? Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Er wollte eine gelehrte Aussprache über den Ablass. – Martin Luther; Er hofft, dass er weniger Abgaben an die Kirche zahlen muss. – Hans
-- Erklärung: Luther ging es zuerst um den Glauben. Menschen wie Hans lasen darin auch eine Hoffnung auf mehr Freiheit im Alltag. Beide Sichten gab es.
+- Erklärung: Luther ging es zuerst um den Glauben. Menschen wie Hans hofften trotzdem, dass seine Lehre auch ihren Alltag leichter macht. Beide Sichten gab es.
 - Link: [../?via=tutor#perspektiven-zuordnen](../?via=tutor#perspektiven-zuordnen)
 
 ### Aufgabe these-36
@@ -139,10 +147,10 @@ Der Papst sah das anders. Er verbot Luthers Lehre und schloss ihn 1521 aus der K
 - Aufgabe: Was folgt aus diesem Satz Luthers für den Ablassbrief?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Für die Vergebung ist er nicht nötig, wenn jemand echte Reue hat. – Luther sah die Reue als den Weg, nicht den Brief.
   - ✗ Er ist nötig, aber nur für Menschen ohne Reue. – Das dreht Luthers Satz um.
   - ✗ Er gilt nur, wenn ihn der Papst selbst unterschreibt. – Davon spricht Luther hier nicht.
   - ✗ Er ersetzt die Reue, wenn man genug dafür zahlt. – Genau das lehnte Luther ab.
+  - ✓ Für die Vergebung ist er nicht nötig, wenn jemand echte Reue hat. – Luther sah die Reue als den Weg, nicht den Brief.
 - Lösung: Für die Vergebung ist er nicht nötig, wenn jemand echte Reue hat.
 - Erklärung: Luther setzt Reue und Gnade gegen den Kauf von Vergebung.
 - Link: [../?via=tutor#these-36](../?via=tutor#these-36)
@@ -152,12 +160,12 @@ Der Papst sah das anders. Er verbot Luthers Lehre und schloss ihn 1521 aus der K
 - Aufgabe: Welche Aussagen vertrat Luther, nicht die Kirche des Papstes seiner Zeit? Wähle alle.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Bibel ist die höchste Richtschnur für den Glauben. – Luther: Was in der Bibel steht, zählt mehr als Kirchenregeln.
-  - ✓ Wer Gott vertraut, wird gerettet, nicht durch Leistungen. – Das ist sein Kern: Glauben statt Leistung.
   - ✗ Der Papst hat bei Streitfragen des Glaubens das letzte Wort. – Das war die Sicht der Papstkirche.
-  - ✗ Fromme Werke und Ablässe verkürzen die Strafen nach dem Tod. – Das lehrte die Kirche, Luther widersprach.
+  - ✓ Die Bibel ist die höchste Richtschnur für den Glauben. – Luther: Was in der Bibel steht, zählt mehr als Kirchenregeln.
+  - ✗ Durch fromme Werke und Ablässe werden Strafen nach dem Tod erlassen. – Das lehrte die Kirche, Luther widersprach.
+  - ✓ Wer Gott vertraut, wird gerettet, nicht durch Leistungen. – Das ist sein Kern: Glauben statt Leistung.
 - Lösung: Die Bibel ist die höchste Richtschnur für den Glauben.; Wer Gott vertraut, wird gerettet, nicht durch Leistungen.
-- Erklärung: Luther setzte auf Bibel und Glauben, die Papstkirche auf Tradition, Papst und Werke.
+- Erklärung: Luther setzte auf Bibel und Glauben, die Papstkirche auf alte Kirchenregeln, Papst und Werke.
 - Link: [../?via=tutor#luther-gegen-papstkirche](../?via=tutor#luther-gegen-papstkirche)
 
 ### Aufgabe folgen-zuordnen
@@ -165,7 +173,7 @@ Der Papst sah das anders. Er verbot Luthers Lehre und schloss ihn 1521 aus der K
 - Aufgabe: Was folgte aus welchem Ereignis? Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Die Thesen werden gedruckt und verbreitet – Der Streit um den Ablass wird öffentlich; Luther weigert sich in Worms zu widerrufen – Der Kaiser spricht die Reichsacht über ihn aus; Der Kurfürst versteckt Luther – Das Neue Testament entsteht auf Deutsch
-- Erklärung: Jede Folge hing am Ereignis davor, auch an den Entscheidungen von Kaiser und Kurfürst.
+- Erklärung: Jedes Ereignis hatte eine Folge. Dabei kam es auch darauf an, wie Kaiser und Kurfürst entschieden.
 - Link: [../?via=tutor#folgen-zuordnen](../?via=tutor#folgen-zuordnen)
 
 ### Aufgabe luthers-weg
@@ -173,18 +181,18 @@ Der Papst sah das anders. Er verbot Luthers Lehre und schloss ihn 1521 aus der K
 - Aufgabe: Bringe Luthers Weg in die richtige Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Er schreibt die Thesen gegen den Ablass., 2. Der Papst schließt ihn aus der Kirche aus., 3. Er steht vor dem Reichstag in Worms., 4. Er lebt versteckt auf der Wartburg., 5. Er übersetzt das Neue Testament ins Deutsche.
-- Erklärung: Von den Thesen über Bann und Worms zur Wartburg und zur Übersetzung.
+- Erklärung: Erst die Thesen, dann der Ausschluss aus der Kirche und Worms, danach die Wartburg mit der Übersetzung.
 - Link: [../?via=tutor#luthers-weg](../?via=tutor#luthers-weg)
 
 ### Aufgabe hans-hoffnung
 
-- Aufgabe: Hans meint: Wenn Gnade ein Geschenk ist, muss er keine Abgaben mehr zahlen. Passt das zu Luthers Lehre?
+- Aufgabe: Hans meint: Wenn Gnade ein Geschenk ist, muss er weniger an die Kirche zahlen, auch bei den jährlichen Abgaben. Passt das zu Luthers Lehre?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Nein, Luther sprach von Gnade im Glauben, nicht von Abgaben an Herren. – Hans verbindet zwei Dinge, die bei Luther getrennt sind.
-  - ✗ Ja, Luther wollte alle Abgaben an Grundherren abschaffen. – Davon schrieb Luther nicht.
+  - ✓ Nein, Luther kritisierte den Ablass, nicht die jährlichen Abgaben. – Hans verbindet zwei Dinge, die bei Luther getrennt sind.
+  - ✗ Ja, Luther wollte alle Abgaben an die Kirche abschaffen. – Davon schrieb Luther nicht.
   - ✗ Ja, aber nur die Abgaben an den Papst fielen weg. – Auch das sagt Luthers Lehre nicht aus.
-  - ✗ Nein, denn Luther hielt Gnade für käuflich. – Das Gegenteil ist der Fall.
-- Lösung: Nein, Luther sprach von Gnade im Glauben, nicht von Abgaben an Herren.
+  - ✗ Nein, denn Luther hielt Gottes Gnade für käuflich. – Das Gegenteil ist der Fall.
+- Lösung: Nein, Luther kritisierte den Ablass, nicht die jährlichen Abgaben.
 - Erklärung: Hans liest seine Hoffnung in Luthers Worte hinein. Das ist eine Sicht, nicht Luthers Lehre.
 - Link: [../?via=tutor#hans-hoffnung](../?via=tutor#hans-hoffnung)

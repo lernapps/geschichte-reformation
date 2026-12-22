@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Reformation un
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -45,9 +47,9 @@ Warum Menschen in der Frühen Neuzeit als Hexen verfolgt wurden, an einem Beispi
 
 **Leitfrage: Wie führt Angst zu Verfolgung?**
 
-Nach dieser Seite kannst du an einem Beispiel erklären, warum Menschen als Hexen verfolgt wurden. Du kennst die Pest und die Sündenböcke aus dem Mittelalter.
+Nach dieser Seite kannst du an einem Beispiel erklären, warum Menschen als Hexen verfolgt wurden. Du kennst schon die Sündenböcke aus der Zeit der Pest.
 
-Im Jahr 1628 sitzt Johannes Junius im Gefängnis in Bamberg. Er war Bürgermeister der Stadt. Man beschuldigt ihn, ein Hexer zu sein. Er schreibt einen Brief an seine Tochter.
+1628 sitzt Johannes Junius in Bamberg im Gefängnis. Er war Bürgermeister der Stadt. Nun beschuldigt man ihn, ein Hexer zu sein. Heimlich schreibt er einen Brief an seine Tochter.
 
 > Unschuldig bin ich ins Gefängnis gekommen, unschuldig bin ich gefoltert worden, unschuldig muss ich sterben. Wer in die Hexenverfolgung gerät, kommt nicht mehr heraus.
 >
@@ -55,22 +57,30 @@ Im Jahr 1628 sitzt Johannes Junius im Gefängnis in Bamberg. Er war Bürgermeist
 
 ### Wer schrieb den Brief?
 
+Was verrät der Brief, und warum schrieb Junius ihn? Das Quellenkärtchen prüft das.
+
 Quellenkärtchen zum Brief des Junius:
 - Frage | Antwort
 - Was? | Ein Brief aus dem Gefängnis
 - Wer? | Johannes Junius, Bürgermeister von Bamberg
 - Wann? | Juli 1628
 - Für wen? | Für seine Tochter
-- Warum? | Er wollte sagen, dass er unschuldig ist und dass Folter ihn zum Geständnis brachte.
-- Überrest oder Tradition? | Tradition: Er schrieb ihn, damit sie ihn liest. Er wurde aus dem Gefängnis geschmuggelt.
+- Warum? | Seine Tochter sollte wissen: Er ist unschuldig und hat nur wegen der Folter gestanden.
+- Überrest oder Tradition? | Tradition: Er schrieb ihn absichtlich, damit sie ihn liest. Der Brief wurde aus dem Gefängnis geschmuggelt.
 
-Junius wurde im August 1628 hingerichtet. In Bamberg starben in dieser Zeit mehrere hundert Menschen. Folter presste Geständnisse und Namen heraus. Wer genannt wurde, kam selbst vor Gericht.
+Junius wurde im August 1628 hingerichtet. Er war nicht allein: In Bamberg starben in dieser Zeit mehrere hundert Menschen.
+
+Warum wurden es so viele? Die Folter zwang die Gefangenen, zu gestehen und weitere Namen zu nennen. Wer genannt wurde, kam selbst vor Gericht.
 
 ### Wie Angst zu Verfolgung wurde
 
-Die Menschen lebten in Not: Krieg, Hunger, Seuchen und Missernten durch kalte Jahre. Viele glaubten, der Teufel wirke im Alltag. Wer ein Unglück erklären wollte, suchte einen Schuldigen. Gerüchte und Anzeigen aus der Nachbarschaft genügten. Gerichte arbeiteten mit Folter und verlangten Namen von Mittätern.
+**Not und Angst.** Die Menschen litten unter Krieg, Hunger und Seuchen. In kalten Jahren verdarb außerdem die Ernte. Viele glaubten, dass der Teufel im Alltag wirkt und Menschen ihm dabei helfen.
 
-So wuchs eine Kette. Es traf vor allem Frauen, aber auch Männer und Kinder. Schätzungen für Europa sprechen von Zehntausenden Toten. Wo es an Not und Streit fehlte, gab es weniger Verfolgung.
+**Die Suche nach Schuldigen.** Deshalb fragten viele bei einem Unglück: Wer ist schuld? Wer Angst hatte oder mit jemandem im Streit lag, verdächtigte leicht den Nachbarn. Gerüchte und Anzeigen genügten oft.
+
+**Die Gerichte.** Die Richter glaubten, sie müssten das Böse bekämpfen, das Not über das Land bringt. Darum ließen sie foltern und verlangten die Namen von Mittätern. So wuchs eine Kette von Verfahren.
+
+**Die Opfer.** Es traf vor allem Frauen, aber auch Männer und Kinder. In Europa starben schätzungsweise Zehntausende. Wo es weniger Not und Streit gab, wurden auch weniger Menschen verfolgt.
 
 - **Hexenverfolgung**: Die Verfolgung von Menschen, denen man vorwarf, mit dem Teufel im Bund zu sein und anderen zu schaden.
 
@@ -84,9 +94,13 @@ So wuchs eine Kette. Es traf vor allem Frauen, aber auch Männer und Kinder. Sch
 
 - Aufgabe `kette` (unten)
 
+- Aufgabe `lage-in-bamberg` (unten)
+
 ### Und heute?
 
-Sündenböcke und Ausgrenzung gibt es auch heute, zum Beispiel wenn man Gerüchte im Netz glaubt und Menschen dafür verantwortlich macht. Der Weg von Angst zu Verfolgung gilt als Warnung. Das Grundgesetz schützt den Glauben jedes Menschen.
+Sündenböcke gibt es auch heute. Zum Beispiel glauben Menschen Gerüchten im Netz und geben anderen die Schuld, ohne Beweise zu haben. Dann werden diese ausgegrenzt. Deshalb ist die Hexenverfolgung eine Warnung: Aus Angst kann Verfolgung werden.
+
+Früher wurden Menschen auch wegen ihres Glaubens verfolgt. Heute schützt das Grundgesetz, die Verfassung Deutschlands, den Glauben jedes Menschen.
 
 > Die Freiheit des Glaubens, des Gewissens und die Freiheit des religiösen und weltanschaulichen Bekenntnisses sind unverletzlich.
 >
@@ -99,12 +113,12 @@ Sündenböcke und Ausgrenzung gibt es auch heute, zum Beispiel wenn man Gerücht
 - Aufgabe: Was trug dazu bei, dass Menschen als Hexen verfolgt wurden? Wähle alle.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Not durch Krieg, Hunger und Missernten, die man erklären wollte – Wer Not erklären will, sucht Schuldige.
-  - ✓ Folter, die Geständnisse und Namen herauspresste – Jeder Name zog neue Verfahren nach sich.
-  - ✓ Anzeigen aus der Nachbarschaft genügten oft als Verdacht – Gerüchte konnten tödlich sein.
   - ✗ Es gab sichere Beweise, dass die Angeklagten zaubern konnten – Beweise gab es nicht, nur erzwungene Geständnisse.
-- Lösung: Not durch Krieg, Hunger und Missernten, die man erklären wollte; Folter, die Geständnisse und Namen herauspresste; Anzeigen aus der Nachbarschaft genügten oft als Verdacht
-- Erklärung: Angst, Gerüchte und Folter verstärkten sich.
+  - ✓ Not durch Krieg, Hunger und Missernten, die man erklären wollte – Für die Not suchte man Schuldige.
+  - ✓ Folter, die Geständnisse und Namen herauspresste – Jeder Name führte zu neuen Verfahren.
+  - ✓ Anzeigen aus der Nachbarschaft, die als Verdacht oft genügten – Gerüchte konnten tödlich sein.
+- Lösung: Not durch Krieg, Hunger und Missernten, die man erklären wollte; Folter, die Geständnisse und Namen herauspresste; Anzeigen aus der Nachbarschaft, die als Verdacht oft genügten
+- Erklärung: Angst, Gerüchte und Folter verstärkten sich gegenseitig.
 - Link: [../?via=tutor#hexen-ursachen](../?via=tutor#hexen-ursachen)
 
 ### Aufgabe junius-brief
@@ -112,20 +126,20 @@ Sündenböcke und Ausgrenzung gibt es auch heute, zum Beispiel wenn man Gerücht
 - Aufgabe: Was zeigt der Brief von Junius über die Verfahren?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ein Bürgermeister geriet hinein, Folter erzwang sein Geständnis. – Er schreibt, dass er unschuldig ist.
-  - ✗ Ein Bürgermeister wurde nie verdächtigt, nur Arme. – Junius war Bürgermeister.
-  - ✗ Junius gestand freiwillig, um anderen zu helfen. – Der Brief sagt, Folter erzwang es.
-  - ✗ Das Gericht prüfte, ob Zauberei bewiesen war. – Geständnisse unter Folter zählten.
-- Lösung: Ein Bürgermeister geriet hinein, Folter erzwang sein Geständnis.
-- Erklärung: Quellen der Opfer sind selten und wichtig.
+  - ✗ Nur arme Menschen gerieten in Verdacht, Bürgermeister nie. – Junius war Bürgermeister.
+  - ✗ Junius gestand freiwillig, um damit anderen Menschen zu helfen. – Der Brief sagt, die Folter erzwang es.
+  - ✗ Das Gericht prüfte sorgfältig, ob Zauberei wirklich bewiesen war. – Geständnisse unter Folter genügten.
+  - ✓ Auch ein Bürgermeister war nicht sicher, Folter erzwang alles. – Er schreibt, dass er unschuldig ist.
+- Lösung: Auch ein Bürgermeister war nicht sicher, Folter erzwang alles.
+- Erklärung: Von den Opfern selbst gibt es nur wenige Quellen. Deshalb ist der Brief so wichtig.
 - Link: [../?via=tutor#junius-brief](../?via=tutor#junius-brief)
 
 ### Aufgabe hexen-sicht
 
-- Aufgabe: Wer sieht die Verfolgung wie? Ordne zu.
+- Aufgabe: Wer denkt wie über die Verfolgung? Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Ein Richter in Bamberg – Wir bekämpfen das Böse, das uns Not bringt.; Johannes Junius – Ich bin unschuldig, Folter hat mich zum Geständnis gebracht.; Ein Nachbar nach einer Missernte – Irgendjemand muss schuld sein.
-- Erklärung: Dieselbe Verfolgung sah für Richter, Opfer und Nachbarn anders aus.
+- Erklärung: Richter, Opfer und Nachbarn sahen dieselbe Verfolgung ganz verschieden.
 - Link: [../?via=tutor#hexen-sicht](../?via=tutor#hexen-sicht)
 
 ### Aufgabe kette
@@ -136,13 +150,26 @@ Sündenböcke und Ausgrenzung gibt es auch heute, zum Beispiel wenn man Gerücht
 - Erklärung: So wuchs aus einer Anzeige eine Kette.
 - Link: [../?via=tutor#kette](../?via=tutor#kette)
 
+### Aufgabe lage-in-bamberg
+
+- Aufgabe: Beschreibe in eigenen Worten, wie die Lage in Bamberg um 1628 war und was die Menschen dazu brachte, andere als Hexen zu verdächtigen, anzuzeigen und zu verurteilen.
+- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Die Angeklagten waren Opfer: Die Folter zwang sie zu gestehen und Namen zu nennen, so wie Junius. Quelle: [/krieg-angst/hexen/#quelle](../../../krieg-angst/hexen/#quelle)
+  - P2 (Inhalt) Die Menschen litten Not durch Krieg, Hunger, Seuchen und Missernten. Quelle: [/krieg-angst/hexen/#erklaerung](../../../krieg-angst/hexen/#erklaerung)
+  - P3 (Inhalt) Aus Angst, Teufelsglauben und Streit suchten Nachbarn Schuldige und zeigten sie an. Quelle: [/krieg-angst/hexen/#erklaerung](../../../krieg-angst/hexen/#erklaerung)
+  - P4 (Inhalt) Die Richter glaubten, das Böse bekämpfen zu müssen. Quelle: [/krieg-angst/hexen/#erklaerung](../../../krieg-angst/hexen/#erklaerung)
+- Musterantwort: In Bamberg lebten die Menschen in Not, weil Krieg, Hunger, Seuchen und Missernten sie trafen. Viele glaubten, der Teufel wirke im Alltag. Deshalb suchten sie bei einem Unglück nach Schuldigen. Aus Angst oder im Streit verdächtigten Nachbarn einander und zeigten sich an. Die Richter meinten, das Böse bekämpfen zu müssen. Sie ließen die Angeklagten foltern, bis diese gestanden und weitere Namen nannten. So traf es immer mehr Unschuldige, auch den Bürgermeister Johannes Junius.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#lage-in-bamberg](../?via=tutor#lage-in-bamberg)
+
 ### Aufgabe gegenwart
 
 - Aufgabe: Was haben die Hexenverfolgung und Gerüchte im Netz gemeinsam?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Man macht Menschen für ein Unglück verantwortlich, obwohl Beweise fehlen. – Das ist die Suche nach Sündenböcken.
   - ✗ Beides beginnt mit einem Beweis, den man prüfen kann. – Gerade Beweise fehlen in beiden Fällen.
-- Lösung: Man macht Menschen für ein Unglück verantwortlich, obwohl Beweise fehlen.
+  - ✓ Man gibt Menschen die Schuld an etwas, obwohl Beweise fehlen. – Das ist die Suche nach Sündenböcken.
+- Lösung: Man gibt Menschen die Schuld an etwas, obwohl Beweise fehlen.
 - Erklärung: Beides beginnt mit Angst und einem Schuldigen.
 - Link: [../?via=tutor#gegenwart](../?via=tutor#gegenwart)

@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “Reformation and wars 
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -45,27 +47,35 @@ What the Peace of Westphalia of 1648 settled and why it counts as a peace order 
 
 **Key question: How can a war about faith be ended?**
 
-After this page you can explain what the Peace of Westphalia settled in 1648 and why it counts as a peace order. You know the effects of the war.
+After this page you can explain what the Peace of Westphalia settled in 1648 and why it counts as a peace order. You already know the effects of the war.
 
-Anna hears the bells ring in 1648. In Münster and Osnabrück envoys of the emperor, princes, France and Sweden negotiated for years. The war is over.
+After such a long war the countries were exhausted. No side could win completely. So envoys, that is representatives, of the emperor, the princes, France and Sweden negotiated. For years they sat in Münster and Osnabrück.
+
+In 1648 Peter's daughter Anna hears the bells ring: the war is over.
 
 ### What the peace settled
 
-The **Peace of Westphalia** settled mainly:
+Every side wanted to achieve something. What did each get in the **Peace of Westphalia**?
 
-- **Faith:** Catholics, Lutherans and Reformed have equal rights in the Empire. The yardstick is the state of 1624. Whoever belonged in 1624 to a church could stay with it.
-- **Power:** The princes in the Empire keep their rights. The emperor's power gets smaller.
-- **Territory:** Sweden gets Western Pomerania, France parts of Alsace. The Netherlands and Switzerland count as states of their own.
+- **Faith:** Catholics, Lutherans and Reformed now have equal rights in the Empire. So the Reformed were protected too. The year 1624 is the yardstick: whoever belonged to a denomination then could stay with it.
+- **Power:** The princes wanted to stay independent and keep their rights. The emperor's power gets smaller. He accepted this in order to end the war.
+- **Territory:** Sweden and France wanted a reward for their fighting. Sweden gets Western Pomerania, France parts of Alsace. The Netherlands and Switzerland count as states of their own.
 
-The peace counts as a **peace order** because states afterwards settled their disputes more often at conferences. But it did not end every dispute in Europe.
+The peace counts as a **peace order**, a set of rules meant to secure peace. That is because states afterwards settled their disputes more often at conferences. Nevertheless there were still wars in Europe.
 
-Interactive: Map of the Empire: in 1648 Bohemia is Catholic again, France has parts of Alsace and Sweden Western Pomerania. Münster and Osnabrück are the places of the negotiations.
+The map answers the question: What was different in 1648 from the start of the war in 1618?
+
+Interactive: Map of the Empire: in 1648 Bohemia is Catholic again, France has parts of Alsace and Sweden Western Pomerania. The negotiations took place in Münster and Osnabrück.
 
 ### A rule in the peace treaty
 
-> Catholics, Lutherans and Reformed shall have equal rights in the Empire. No one may be disadvantaged because of religion.
+What did the treaty say about faith? Read the rule and then use the source card to check where it comes from.
+
+> Catholics, Lutherans and Reformed shall have equal rights in the Empire. This equality applies above all between the princes and cities of the Empire.
 >
 > – Envoys in Münster and Osnabrück, Treaty of Osnabrück, article 5, 1648
+
+For the princes this meant: the Reformed princes were now recognised too and had the same rights. For subjects the year 1624 counted: whoever belonged to a denomination then could stay with it, even if the prince believed differently.
 
 Source card for the peace treaty:
 - Question | Answer
@@ -91,10 +101,10 @@ Source card for the peace treaty:
 - Task: Who had equal rights in the Empire after the Peace of Westphalia?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Catholics, Lutherans and Reformed – The Reformed were new.
-  - ✗ Catholics and Lutherans, as in 1555 – That was the rule before the war.
-  - ✗ All people, even without a denomination – Free choice of faith came much later.
-  - ✗ Only the emperor's denomination – The emperor lost power.
+  - ✗ Catholics and Lutherans, just as in 1555 – That was the rule before the war.
+  - ✓ Catholics, Lutherans and Reformed – The Reformed were added.
+  - ✗ All people, even without denomination – Free choice of faith came much later.
+  - ✗ Only the followers of the emperor – The peace protected several denominations.
 - Solution: Catholics, Lutherans and Reformed
 - Explanation: 1648 also included the Reformed denomination.
 - Link: [../?via=tutor#glaube-friede](../?via=tutor#glaube-friede)
@@ -104,17 +114,17 @@ Source card for the peace treaty:
 - Task: What changed in 1648 for power and territory? Choose all.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The princes kept rights, the emperor's power became smaller. – The Empire stayed an association of many lordships.
+  - ✓ The princes kept their rights, the emperor lost power. – The Empire stayed an association of many lordships.
+  - ✗ The emperor now decided the denomination of every land. – His power became smaller, not larger.
   - ✓ Sweden got Western Pomerania, France parts of Alsace. – Outside powers gained land.
-  - ✓ The Netherlands and Switzerland counted as states of their own. – They broke away from the Empire.
-  - ✗ The emperor now decided the denomination of every land. – The rulers still did that.
-- Solution: The princes kept rights, the emperor's power became smaller.; Sweden got Western Pomerania, France parts of Alsace.; The Netherlands and Switzerland counted as states of their own.
-- Explanation: The emperor's power sank, princes and outside powers gained.
+  - ✓ The Netherlands and Switzerland counted as separate states. – They broke away from the Empire.
+- Solution: The princes kept their rights, the emperor lost power.; Sweden got Western Pomerania, France parts of Alsace.; The Netherlands and Switzerland counted as separate states.
+- Explanation: The emperor lost power. The princes secured their rights, other countries gained land.
 - Link: [../?via=tutor#friede-folgen](../?via=tutor#friede-folgen)
 
 ### Exercise friede-sicht
 
-- Task: How does each judge the peace? Match.
+- Task: What does each think about the peace? Match.
 - Answer format: match each item on the left with one on the right
 - Solution: A Reformed prince – At last we are recognised in the Empire.; The emperor – My power in the Empire has become smaller.; Anna in the village – I hope armies will no longer pass through.
 - Explanation: The peace meant something different for each side.
@@ -125,10 +135,10 @@ Source card for the peace treaty:
 - Task: The peace counts as a peace order. Which statement fits as a judgement?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ It created rules for the dispute about faith but did not solve every conflict. – It protected three denominations, not all people.
-  - ✗ It brought freedom of faith to all people. – That came much later.
-  - ✗ It ended every war in Europe afterwards. – There were still wars.
-  - ✗ It brought no change, everything stayed as in 1555. – The Reformed and territories changed.
-- Solution: It created rules for the dispute about faith but did not solve every conflict.
-- Explanation: A judgement names gain and limit.
+  - ✓ It made rules for faith but did not settle every dispute. – It protected three denominations, not all people.
+  - ✗ It brought full freedom of faith to all people in Europe. – That came much later.
+  - ✗ It ended every war between the states for the future. – There were still wars.
+  - ✗ It changed nothing at all, everything stayed just as in 1555. – Things changed for the Reformed and for some territories.
+- Solution: It made rules for faith but did not settle every dispute.
+- Explanation: A good judgement says what the peace achieved and where its limits were.
 - Link: [../?via=tutor#urteil-friede](../?via=tutor#urteil-friede)

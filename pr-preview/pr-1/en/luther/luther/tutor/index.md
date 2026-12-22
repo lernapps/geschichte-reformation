@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “Reformation and wars 
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -45,9 +47,9 @@ What Luther wanted with his theses in 1517 and how his teaching differed from th
 
 **Key question: Did Luther want to split the Church?**
 
-After this page you can explain what Luther wanted in 1517 and how his teaching differed from that of the popes. You already know indulgences from the page before: people paid money and hoped that God would forgive them punishments.
+You find out what Luther wanted in 1517 and how his teaching differed from the pope's.
 
-Hans is an invented farmer from Thuringia. He has heard about indulgences and wonders whether God really needs money. In autumn 1517 a monk in Wittenberg writes to his archbishop. His name is Martin Luther. In purgatory, people believed then, souls are cleansed after death.
+With indulgences, people paid so that God would remit their punishments. Those who advertised them promised: the money helps the souls in **purgatory**, where they are cleansed after death. The monk Martin Luther thought this was a human invention:
 
 > They preach human teaching who say: as soon as the coin rings in the chest, the soul jumps out of purgatory.
 >
@@ -59,7 +61,9 @@ Picture: Painted portrait of a man with a dark cap and black gown against a blue
 
 ### Reading the theses as a source
 
-A **source** comes from the time itself. An **account** was written later. The card also asks: **unintentional** means something was left by chance, for example a coin. **Intentional** means someone wrote it down on purpose so that others would read it.
+His theses are a **source** because they come from the time itself. An **account** was written about it later.
+
+Who wrote the theses, when and why? The card also asks: **unintentional** (left by chance) or **intentional** (written down on purpose so that others would read it)?
 
 Source card for Luther's 95 Theses:
 - Question | Answer
@@ -70,37 +74,41 @@ Source card for Luther's 95 Theses:
 - Why? | Luther wanted a debate among scholars about indulgences. He thought selling them was wrong.
 - Unintentional or intentional? | Intentional: Luther wrote them on purpose so that they would be read
 
-**Account** (textbook text, own text): Luther nailed the theses to the door of the castle church in Wittenberg on 31 October 1517. Researchers are not sure whether this is true. It is certain that he sent letters with the theses that autumn.
+**Account** (our textbook text): Luther nailed the theses to the castle church in Wittenberg on 31 October 1517. Researchers are not sure whether this is true. But he certainly sent letters with the theses.
 
 - Exercise `quelle-oder-darstellung` (below)
 
 ### What Luther wanted and what was new
 
-Luther was a monk and taught at the University of Wittenberg. He did **not** want to found a new church. He wanted a debate about indulgences and about what the Bible says.
+**What Luther wanted:** not a new church, but a debate among scholars about indulgences. He feared that people would trust bought letters instead of repenting of their sins.
 
-His teaching in three sentences:
+**What he taught:**
 
-- **Grace is a gift.** God forgives sins out of love. They cannot be bought with money.
-- **Faith instead of achievement.** Whoever trusts God is saved, not whoever counts many pious deeds.
-- **The Bible counts.** What stands in the Bible matters more than the pope and Church rules.
+- **Grace is a gift.** God forgives out of love, so forgiveness cannot be bought.
+- **Faith instead of achievement.** Whoever trusts God is saved, not whoever counts pious deeds.
+- **The Bible counts** more than the pope and the rules of the Church.
 
 > The true treasure of the Church is the holy gospel of the glory and grace of God.
 >
 > – Martin Luther, 95 Theses, thesis 62 (Latin), 1517
 
-The pope saw it differently. He banned Luther's teaching and expelled him from the Church in 1521. In the same year Luther had to go to the **Diet** at Worms, an assembly of the emperor and the princes. He was supposed to take back his writings. He did not. The emperor declared him an outlaw, a person without legal protection: anyone was allowed to seize him. His ruler, Elector Frederick of Saxony, had him seized in a staged kidnapping (so that he was safe) and hid him in the Wartburg near Eisenach. There Luther translated the New Testament into German.
+**The dispute:** The theses were printed, so many were soon arguing. Luther placed the Bible above the pope and so attacked the pope's power. Besides, indulgences brought in money. So the pope expelled Luther from the Church in 1521.
 
-- **Reformation**: The movement in the 16th century that wanted to renew the Church and led to a split into denominations.
+**Worms:** The emperor wanted a single faith in his empire. So Luther was to recant his writings before the **Diet**, that is, take them back. He refused because the Bible did not disprove them. Now the emperor imposed the **imperial ban**: anyone was allowed to seize Luther.
 
-- **Diet (Reichstag)**: The assembly of the emperor with the princes and imperial cities of the Holy Roman Empire.
+**The Wartburg:** Elector Frederick of Saxony, Luther's ruler, wanted to protect the professor of his university. He had him seized in a staged kidnapping and hidden in the Wartburg. There Luther translated the New Testament into German so that more people could understand it.
 
-### Two views of the same freedom
+### Two views of Luther's teaching
 
-**Martin Luther** (real): He speaks here only with his words from the source above.
+What does "grace is a gift" mean? God forgives for free; one only has to trust him. That is why, in thesis 62, **Martin Luther** (real) calls God's grace the true treasure of the Church, not money. He did not speak of the yearly dues.
 
-**Hans** (farmer from Thuringia, invented): "If grace is a gift, I need not give the priest another coin. And if the Bible counts, my neighbour who can read can read it to me."
+**Hans** (farmer from Thuringia, invented) has little money: "Then I need not give the priest another coin and may pay less to the Church."
 
 - Exercise `perspektiven-zuordnen` (below)
+
+- **Reformation**: The movement in the 16th century that wanted to renew the Church. It led to Christians splitting into denominations, that is, branches of the faith.
+
+- **Diet (Reichstag)**: The assembly of the emperor with the princes and imperial cities of the Holy Roman Empire.
 
 ### Practice
 
@@ -119,9 +127,9 @@ The pope saw it differently. He banned Luther's teaching and expelled him from t
 - Task: Which one is the source and which the account?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The theses are a source, the textbook text is an account. – The theses were made in 1517. The text was written much later and tells about it.
   - ✗ Both are sources because they are about Luther. – A source must come from the time itself, not only be about it.
   - ✗ Both are accounts because Luther edited them himself later. – The theses are a source of the time around 1517.
+  - ✓ The theses are a source, the textbook text is an account. – The theses were made in 1517. The text was written much later and tells about it.
 - Solution: The theses are a source, the textbook text is an account.
 - Explanation: What counts is when a text was made: in the time itself (source) or later (account).
 - Link: [../?via=tutor#quelle-oder-darstellung](../?via=tutor#quelle-oder-darstellung)
@@ -131,7 +139,7 @@ The pope saw it differently. He banned Luther's teaching and expelled him from t
 - Task: What belongs to Luther and what to Hans's hope? Match.
 - Answer format: match each item on the left with one on the right
 - Solution: He wanted a scholarly debate about indulgences. – Martin Luther; He hopes that he will have to pay less to the Church. – Hans
-- Explanation: For Luther it was first about faith. People like Hans also read a hope for more freedom in everyday life into it. Both views existed.
+- Explanation: For Luther it was first about faith. Still, people like Hans hoped that his teaching would also make their everyday life easier. Both views existed.
 - Link: [../?via=tutor#perspektiven-zuordnen](../?via=tutor#perspektiven-zuordnen)
 
 ### Exercise these-36
@@ -139,10 +147,10 @@ The pope saw it differently. He banned Luther's teaching and expelled him from t
 - Task: What follows from this sentence of Luther's for the indulgence letter?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ It is not needed for forgiveness if someone truly repents. – Luther saw repentance as the way, not the letter.
   - ✗ It is needed, but only for people without repentance. – That turns Luther's sentence around.
   - ✗ It counts only if the pope signs it himself. – Luther does not speak of that here.
   - ✗ It replaces repentance if one pays enough for it. – Luther rejected exactly that.
+  - ✓ It is not needed for forgiveness if someone truly repents. – Luther saw repentance as the way, not the letter.
 - Solution: It is not needed for forgiveness if someone truly repents.
 - Explanation: Luther sets repentance and grace against buying forgiveness.
 - Link: [../?via=tutor#these-36](../?via=tutor#these-36)
@@ -152,12 +160,12 @@ The pope saw it differently. He banned Luther's teaching and expelled him from t
 - Task: Which statements did Luther hold, and not the pope's Church of his time? Choose all.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The Bible is the highest guide for faith. – Luther: what the Bible says counts more than Church rules.
-  - ✓ Whoever trusts God is saved, not by achievements. – That is his core: faith instead of achievement.
   - ✗ In questions of faith the pope has the last word. – That was the view of the papal Church.
-  - ✗ Pious works and indulgences shorten punishments after death. – The Church taught that, Luther disagreed.
+  - ✓ The Bible is the highest guide for faith. – Luther: what the Bible says counts more than Church rules.
+  - ✗ Pious works and indulgences remit punishments after death. – The Church taught that, Luther disagreed.
+  - ✓ Whoever trusts God is saved, not by achievements. – That is his core: faith instead of achievement.
 - Solution: The Bible is the highest guide for faith.; Whoever trusts God is saved, not by achievements.
-- Explanation: Luther relied on the Bible and faith, the papal Church on tradition, pope and works.
+- Explanation: Luther relied on the Bible and faith, the papal Church on old Church rules, pope and works.
 - Link: [../?via=tutor#luther-gegen-papstkirche](../?via=tutor#luther-gegen-papstkirche)
 
 ### Exercise folgen-zuordnen
@@ -165,7 +173,7 @@ The pope saw it differently. He banned Luther's teaching and expelled him from t
 - Task: What followed from which event? Match.
 - Answer format: match each item on the left with one on the right
 - Solution: The theses are printed and spread – The dispute about indulgences becomes public; Luther refuses to recant at Worms – The emperor puts him under the imperial ban; The elector hides Luther – The New Testament appears in German
-- Explanation: Each effect depended on the event before, also on decisions of emperor and elector.
+- Explanation: Each event had an effect. It also mattered how the emperor and the elector decided.
 - Link: [../?via=tutor#folgen-zuordnen](../?via=tutor#folgen-zuordnen)
 
 ### Exercise luthers-weg
@@ -173,18 +181,18 @@ The pope saw it differently. He banned Luther's teaching and expelled him from t
 - Task: Put Luther's path in the right order.
 - Answer format: put the items in the right order (the app shows them shuffled)
 - Solution: 1. He writes the theses against indulgences., 2. The pope expels him from the Church., 3. He stands before the Diet at Worms., 4. He lives in hiding at the Wartburg., 5. He translates the New Testament into German.
-- Explanation: From the theses through ban and Worms to the Wartburg and the translation.
+- Explanation: First the theses, then the expulsion from the Church and Worms, then the Wartburg with the translation.
 - Link: [../?via=tutor#luthers-weg](../?via=tutor#luthers-weg)
 
 ### Exercise hans-hoffnung
 
-- Task: Hans thinks: if grace is a gift, he need not pay dues any more. Does that fit Luther's teaching?
+- Task: Hans thinks: if grace is a gift, he has to pay the Church less, also in yearly dues. Does that fit Luther's teaching?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ No, Luther spoke of grace in faith, not of dues to lords. – Hans links two things that are separate for Luther.
-  - ✗ Yes, Luther wanted to abolish all dues to landlords. – Luther did not write about that.
+  - ✓ No, Luther criticised indulgences, not the yearly dues. – Hans links two things that are separate for Luther.
+  - ✗ Yes, Luther wanted to abolish all dues to the Church. – Luther did not write about that.
   - ✗ Yes, but only the dues to the pope would end. – Luther's teaching does not say that either.
   - ✗ No, because Luther thought grace could be bought. – The opposite is true.
-- Solution: No, Luther spoke of grace in faith, not of dues to lords.
+- Solution: No, Luther criticised indulgences, not the yearly dues.
 - Explanation: Hans reads his hope into Luther's words. That is a view, not Luther's teaching.
 - Link: [../?via=tutor#hans-hoffnung](../?via=tutor#hans-hoffnung)

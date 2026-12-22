@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Reformation un
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -45,36 +47,46 @@ Welche Missstände in der Kirche um 1500 kritisiert wurden, zum Beispiel den Abl
 
 **Leitfrage: Warum kritisierten Menschen um 1500 die Kirche?**
 
-Nach dieser Seite kannst du erklären, welche Missstände Menschen kritisierten und was der Ablass war. Du weißt schon aus dem Mittelalter, wie wichtig die Kirche im Leben war.
+Nach dieser Seite kannst du erklären, was die Menschen an der Kirche störte und was ein Ablass war. Aus dem Mittelalter weißt du schon, wie wichtig die Kirche im Leben war.
 
-Hans, ein erfundener Bauer aus Thüringen, hört einen Prediger auf dem Markt. Der sagt: Wer eine Münze zahlt, dem erlässt Gott Strafen im Jenseits. Hans fragt sich, ob das stimmt.
+Hans, ein erfundener Bauer aus Thüringen, hört auf dem Markt einen Prediger. Der sagt: Wer eine Münze zahlt, tut etwas für seine Seele nach dem Tod. Hans hat Angst vor dem, was dann kommt. Trotzdem fragt er sich, ob das stimmt.
 
 - Aufgabe `einstieg-ablass` (unten)
 
 ### Was die Menschen störte
 
-Ein **Ablass** war ein Brief der Kirche. Er sagte: Strafen für Sünden werden ganz oder zum Teil erlassen. Man bekam ihn für Gebete, gute Taten oder Geld. Um 1517 sammelte die Kirche damit Geld, auch für den Bau der Peterskirche in Rom.
+Ein **Ablass** war ein Brief der Kirche. Er versprach, dass Strafen für Sünden ganz oder zum Teil erlassen werden. Man bekam ihn für Gebete, gute Taten oder Geld. Weil viele Menschen Angst vor den Strafen hatten, zahlten sie dafür.
 
-Viele Menschen kritisierten das und anderes:
+Die Kirche brauchte dieses Geld. Um 1517 bezahlte sie damit auch den Bau der Peterskirche in Rom. Erzbischof Albrecht von Mainz hatte außerdem Schulden. Mit einem Teil des Ablassgeldes wollte er sie abbezahlen.
 
-- **Geld:** Der Ablass wurde verkauft. Bischöfe und Päpste lebten reich.
-- **Ämter:** Manche Geistliche kauften sich Ämter und kümmerten sich nicht um die Gemeinde.
-- **Wissen:** Viele Pfarrer konnten schlecht lesen. Die Bibel war lateinisch und teuer.
-- **Abgaben:** Bauern zahlten an den Grundherrn und an die Kirche.
+Deshalb ärgerten sich viele Menschen über den Ablass. Sie kritisierten aber noch mehr:
+
+- **Geld:** Die Kirche verkaufte den Ablass, und Bischöfe und Päpste lebten reich.
+- **Ämter:** Manche Geistliche kauften sich Ämter. Trotzdem kümmerten sie sich nicht um die Gemeinde.
+- **Wissen:** Viele Pfarrer konnten schlecht lesen. Die Gläubigen konnten selbst nicht nachlesen, weil die Bibel lateinisch und teuer war.
+- **Abgaben:** Bauern mussten an den Grundherrn zahlen und zusätzlich an die Kirche.
+
+Am Glauben selbst zweifelten dabei fast alle nicht. Sie ließen ihre Kinder taufen, denn so wurde man Christ. Und sie feierten das Abendmahl: Im Gottesdienst erinnert es an das letzte Essen von Jesus mit seinen Jüngern.
 
 - **Ablass**: Ein Brief der Kirche, der Strafen für Sünden erlassen sollte. Die Kirche verkaufte ihn auch gegen Geld.
 
 ### Ein Bild zur Kritik
 
+Wie warben Luthers Anhänger gegen den Ablass? Eine **Flugschrift**, also ein kleines gedrucktes Heft, das überzeugen will, stellt 1521 zwei Bilder nebeneinander. Vergleiche, was Christus links tut und was der Papst rechts tut.
+
 Bild: Zwei Holzschnitte: Links vertreibt Christus mit einer Geißel die Händler aus dem Tempel, rechts stellt ein Papst Urkunden aus, davor liegen Münzen auf einem Tisch. Bildunterschrift: Aus dem Passional Christi und Antichristi (1521): Links vertreibt Christus die Händler aus dem Tempel, rechts verkauft der Papst Urkunden.
 
-**Darstellung (1521):** Dieses Blatt will zeigen, dass der Papst mit Urkunden Geld verdient. Es ist ein Flugblatt der Seite Luthers und will überzeugen. Einen echten Ablassbrief siehst du hier nicht.
+Die Bilder stammen aus der Flugschrift, mit der Luthers Seite Menschen überzeugen wollte. Sie zeigen: Christus jagt die Händler fort, der Papst dagegen verdient mit Urkunden Geld. Einen echten Ablassbrief siehst du hier nicht.
 
 ### Eine Quelle der Kritik
+
+Auch Martin Luther, ein Mönch und Professor in Wittenberg, kritisierte den Ablass. 1517 schrieb er dazu 95 kurze Sätze, seine **Thesen**. In These 86 stellt er eine Frage, die viele Gläubige bewegte:
 
 > Warum baut der Papst, der doch reicher ist als der reichste Kaufmann, die Peterskirche nicht lieber von seinem eigenen Geld statt vom Geld der armen Gläubigen?
 >
 > – Martin Luther, 95 Thesen, These 86 (Latein), 1517
+
+Wer stellt diese Frage, wann und warum? Das beantwortet das Quellenkärtchen. Es fragt auch: Ist die Quelle ein **Überrest**, also etwas, das zufällig erhalten blieb? Oder **Tradition**, also absichtlich aufgeschrieben, damit andere es lesen?
 
 Quellenkärtchen zu Luthers These 86:
 - Frage | Antwort
@@ -82,7 +94,7 @@ Quellenkärtchen zu Luthers These 86:
 - Wer? | Martin Luther, Mönch und Professor in Wittenberg
 - Wann? | 1517
 - Für wen? | Für Gelehrte, die darüber streiten sollten
-- Warum? | Luther wollte zeigen, dass der Ablass nicht zur Lehre passt.
+- Warum? | Luther wollte zeigen, dass der Verkauf von Ablass nicht zur Lehre der Kirche passt.
 - Überrest oder Tradition? | Tradition: Er schrieb es, damit andere es lesen.
 
 ### Übung
@@ -97,14 +109,14 @@ Quellenkärtchen zu Luthers These 86:
 
 ### Aufgabe einstieg-ablass
 
-- Aufgabe: Was glaubst du: Wofür zahlte man beim Ablass?
+- Aufgabe: Was glaubst du: Was versprach der Prediger den Menschen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Dass Strafen für Sünden erlassen werden – So lehrte es die Kirche damals.
-  - ✗ Für die Aufnahme in ein Kloster – Dafür zahlte man keinen Ablass.
-  - ✗ Für die Taufe eines Kindes in der Stadt – Die Taufe war kein Ablass.
+  - ✗ Dass sie in ein Kloster eintreten dürfen – Dafür zahlte man keinen Ablass.
+  - ✗ Dass ihr Kind in der Stadt getauft wird – Die Taufe war kein Ablass.
 - Lösung: Dass Strafen für Sünden erlassen werden
-- Erklärung: Ein Ablass sollte Strafen für Sünden verkürzen. Die Kirche verkaufte ihn gegen Geld.
+- Erklärung: Ein Ablass sollte Strafen für Sünden erlassen. Die Kirche verkaufte ihn gegen Geld.
 - Link: [../?via=tutor#einstieg-ablass](../?via=tutor#einstieg-ablass)
 
 ### Aufgabe ablass-wirkung
@@ -112,12 +124,12 @@ Quellenkärtchen zu Luthers These 86:
 - Aufgabe: Ein Händler zahlt 1517 für einen Ablassbrief. Was verspricht er sich davon?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Dass Strafen für Sünden nach dem Tod kürzer werden – So lehrte es die Kirche damals.
   - ✗ Dass er sein Geschäft steuerfrei führen darf – Das hat mit dem Ablass nichts zu tun.
   - ✗ Dass der Pfarrer ihn von Abgaben befreit – Abgaben und Ablass sind zweierlei.
-  - ✗ Dass er die Bibel vorlesen darf – Das erlaubte kein Ablass.
-- Lösung: Dass Strafen für Sünden nach dem Tod kürzer werden
-- Erklärung: Ein Ablass sollte Strafen für Sünden verkürzen.
+  - ✓ Dass ihm Strafen für Sünden nach dem Tod erlassen werden – So lehrte es die Kirche damals.
+  - ✗ Dass er die Bibel laut vorlesen darf – Das erlaubte kein Ablass.
+- Lösung: Dass ihm Strafen für Sünden nach dem Tod erlassen werden
+- Erklärung: Ein Ablass sollte Strafen für Sünden erlassen.
 - Link: [../?via=tutor#ablass-wirkung](../?via=tutor#ablass-wirkung)
 
 ### Aufgabe kritik-gruende
@@ -125,9 +137,9 @@ Quellenkärtchen zu Luthers These 86:
 - Aufgabe: Welche Missstände kritisierten Menschen um 1500? Wähle alle.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Dass die Kirche Taufe und Abendmahl überhaupt feierte – Daran zweifelten fast alle nicht.
   - ✓ Geistliche, die Ämter kauften und sich kaum um ihre Gemeinde kümmerten – Das kritisierten viele.
   - ✓ Der Verkauf von Ablassbriefen, auch für den Bau in Rom – Das löste Luthers Thesen aus.
-  - ✗ Dass die Kirche Taufe und Abendmahl überhaupt feierte – Daran zweifelten fast alle nicht.
   - ✓ Dass die Bibel nur auf Latein zu lesen war – Wer kein Latein konnte, verstand sie nicht.
 - Lösung: Geistliche, die Ämter kauften und sich kaum um ihre Gemeinde kümmerten; Der Verkauf von Ablassbriefen, auch für den Bau in Rom; Dass die Bibel nur auf Latein zu lesen war
 - Erklärung: Kritisiert wurden Geld, Ämter und fehlender Zugang zur Bibel, nicht der Glaube an sich.
@@ -135,9 +147,9 @@ Quellenkärtchen zu Luthers These 86:
 
 ### Aufgabe kritik-sicht
 
-- Aufgabe: Wer kritisiert was? Ordne die Sicht dem Menschen zu.
+- Aufgabe: Wer könnte das sagen? Ordne jeden Satz einem Menschen zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Ich zahle jedes Jahr Abgaben und verstehe die lateinische Messe nicht. – Hans, Bauer; Ich frage die Gelehrten, ob der Ablass zum Evangelium passt. – Luther, Professor; Mit dem Ablass bezahle ich den Bau der Peterskirche und meine Schulden. – Erzbischof Albrecht
+- Lösung: Ich zahle jedes Jahr Abgaben und verstehe den lateinischen Gottesdienst nicht. – Hans, Bauer; Ich frage die Gelehrten, ob der Ablass zur Botschaft der Bibel passt. – Luther, Professor; Mit dem Ablass bezahle ich den Bau der Peterskirche und meine Schulden. – Erzbischof Albrecht
 - Erklärung: Jede Sicht hängt an dem, was die Person wollte: Alltag, Glaube oder Geld.
 - Link: [../?via=tutor#kritik-sicht](../?via=tutor#kritik-sicht)
 

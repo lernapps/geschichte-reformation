@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Reformation un
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -45,11 +47,17 @@ Was die Bauern 1525 forderten und warum der Bauernkrieg scheiterte.
 
 **Leitfrage: Was wollten die Bauern, und stand Luther auf ihrer Seite?**
 
-Nach dieser Seite kannst du erklären, was die Bauern 1525 forderten und warum ihr Aufstand scheiterte. Du kennst Luthers Lehre und die Grundherrschaft.
+Nach dieser Seite kannst du erklären, was die Bauern 1525 forderten und warum ihr Aufstand scheiterte.
 
-Hans, der erfundene Bauer aus Thüringen, hört im Frühjahr 1525: Im Süden stehen Bauern auf. Sie haben ihre Wünsche in zwölf Artikeln aufgeschrieben. Sie berufen sich auf die Bibel.
+Viele Bauern hatten es schwer. Sie mussten ihrem Grundherrn Abgaben geben und Frondienste leisten, also für ihn arbeiten. Viele waren außerdem leibeigen: Sie durften nicht frei wegziehen.
+
+Hans, der erfundene Bauer aus Thüringen, hört im Frühjahr 1525: Im Süden stehen Bauern auf. Sie haben ihre Wünsche in zwölf Artikeln aufgeschrieben, also in zwölf kurzen Punkten. Sie berufen sich auf die Bibel, denn Luther hat gelehrt, dass im Glauben die Bibel entscheidet. Die Bauern suchen dort auch Antworten für ihren Alltag.
 
 ### Zwei Quellen nebeneinander
+
+Die Bauern und Luther sprachen beide von Freiheit. Meinten sie dasselbe? Die erste Quelle stammt von den Bauern, die zweite von Luther.
+
+Die erste nennt als Verfasser einen Bauernhaufen. So hieß ein Heer von Bauern.
 
 > Bisher hielt man uns für Eigentum der Herren. Das ist zu beklagen. Denn Christus hat uns alle erlöst. Wir sind frei und wollen frei sein.
 >
@@ -59,10 +67,14 @@ Hans, der erfundene Bauer aus Thüringen, hört im Frühjahr 1525: Im Süden ste
 >
 > – Martin Luther, Von der Freiheit eines Christenmenschen, 1520
 
+Luthers Satz klingt wie ein Widerspruch. Er meint: Im Glauben ist ein Christ frei. Im Alltag aber dient er anderen Menschen.
+
+Die beiden Kärtchen zeigen: Wer hat die Quelle geschrieben, wann, für wen und warum?
+
 Quellenkärtchen zu den Zwölf Artikeln:
 - Frage | Antwort
 - Was? | Forderungen in zwölf Punkten
-- Wer? | Bauern, geschrieben von Lotzer und Schappeler
+- Wer? | Bauern; aufgeschrieben von Lotzer und Schappeler, zwei Unterstützern der Bauern
 - Wann? | März 1525
 - Für wen? | Für Herren, Städte und andere Bauern
 - Warum? | Die Bauern wollten ihre Lage ändern.
@@ -79,11 +91,15 @@ Quellenkärtchen zu Luthers Schrift:
 
 ### Was die Bauern wollten und was geschah
 
-Die Bauern forderten: ihren Pfarrer selbst wählen, weniger Abgaben und Frondienste, ein Ende der Leibeigenschaft, Wald und Wasser für alle. Sie beriefen sich auf die Bibel. Die Herren lehnten ab. Der Aufstand breitete sich im Süden und in der Mitte aus, auch in Thüringen.
+**Die Forderungen.** Die Bauern wollten ihren Pfarrer selbst wählen, weil er ihnen die Bibel richtig erklären sollte. Sie wollten weniger Abgaben und Frondienste, weil ihnen wenig zum Leben blieb. Sie wollten das Ende der Leibeigenschaft und Wald und Wasser für alle.
 
-Luther schrieb erst, beide Seiten hätten Unrecht. Dann schrieb er, die Fürsten sollten die Aufständischen niederschlagen. Er nannte sie räuberische und mörderische Rotten (eigene Nacherzählung). Für ihn war christliche Freiheit eine Freiheit im Glauben. Er wollte keinen Aufruhr gegen die Obrigkeit.
+**Die Antwort der Herren.** Die Herren lehnten ab. Sie lebten von den Abgaben und Diensten und wollten ihre Macht behalten. Deshalb wuchs der Aufstand, im Süden und in der Mitte des Reiches, auch in Thüringen.
 
-Im Mai 1525 besiegten Fürsten bei Frankenhausen in Thüringen das Bauernheer. Zehntausende Bauern starben. Ihr Anführer Thomas Müntzer wurde hingerichtet. Die Lage der Bauern wurde danach oft schlechter.
+**Luthers Haltung.** Zuerst schrieb Luther, beide Seiten hätten Unrecht. Dann wandten viele Bauern Gewalt an. Deshalb schrieb er nun, die Fürsten sollten den Aufstand niederschlagen. Er nannte die Aufständischen räuberische und mörderische Rotten (eigene Nacherzählung).
+
+**Luthers Gründe.** Für Luther galt die christliche Freiheit im Glauben. Im Alltag sollte jeder der Obrigkeit gehorchen, also denen, die regieren. Er glaubte, dass Gott die Obrigkeit eingesetzt hat. Deshalb lehnte er den Aufruhr ab.
+
+**Die Niederlage.** Im Mai 1525 besiegten die Fürsten das Bauernheer bei Frankenhausen in Thüringen. Die Bauern verloren, weil sie schlechter bewaffnet und im Kampf kaum geübt waren. Ihre Heere hatten keine gemeinsame Führung und fanden wenig Unterstützung. Im ganzen Bauernkrieg starben Zehntausende Bauern. Thomas Müntzer, ein Anführer der Bauern, wurde hingerichtet. Danach ging es den Bauern oft schlechter.
 
 - **Leibeigenschaft**: Ein Bauer gehört zum Land seines Herrn und darf nicht frei wegziehen.
 
@@ -102,12 +118,12 @@ Im Mai 1525 besiegten Fürsten bei Frankenhausen in Thüringen das Bauernheer. Z
 - Aufgabe: Ein Bauer sagt: Wir sind frei, denn Christus hat uns erlöst, also zahlen wir keine Dienste mehr. Wie hätte Luther geantwortet?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Christliche Freiheit gilt im Glauben, im Alltag bleibst du der Obrigkeit untertan. – So verband Luther Freiheit und Gehorsam.
   - ✗ Du hast recht, Frondienste widersprechen der Bibel und müssen enden. – So argumentierten die Bauern, nicht Luther.
-  - ✗ Frei bist du erst, wenn der Papst dir Freiheit gibt. – Luther lehnte den Papst als Quelle ab.
-  - ✗ Wer frei sein will, muss sich dem Kaiser anschließen. – Davon sprach Luther nicht.
+  - ✗ Frei bist du erst, wenn der Papst dir Freiheit gibt. – Luther erkannte nicht an, dass der Papst über den Glauben entscheidet.
+  - ✓ Christliche Freiheit gilt im Glauben, im Alltag bleibst du der Obrigkeit untertan. – So verband Luther beides: frei im Glauben, gehorsam im Alltag.
+  - ✗ Wer frei sein will, muss sich zuerst dem Kaiser anschließen. – Für Luther hing die Freiheit nicht vom Kaiser ab, sondern vom Glauben.
 - Lösung: Christliche Freiheit gilt im Glauben, im Alltag bleibst du der Obrigkeit untertan.
-- Erklärung: Dasselbe Wort Freiheit meinte für die Bauern ein Leben ohne Zwang, für Luther Freiheit im Glauben.
+- Erklärung: Beide sagten Freiheit, meinten aber Verschiedenes: die Bauern ein Leben mit weniger Zwang, Luther die Freiheit im Glauben.
 - Link: [../?via=tutor#zwei-freiheiten](../?via=tutor#zwei-freiheiten)
 
 ### Aufgabe bauern-warum-gescheitert
@@ -115,12 +131,12 @@ Im Mai 1525 besiegten Fürsten bei Frankenhausen in Thüringen das Bauernheer. Z
 - Aufgabe: Warum scheiterte der Aufstand? Wähle alle.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Bauern hatten weniger Waffen und kaum geübte Kämpfer. – Die Fürsten hatten Söldner und Geschütze.
-  - ✓ Die Haufen waren nicht gut verbunden und hatten keine gemeinsame Führung. – Jeder Haufen handelte für sich.
-  - ✓ Luther und viele Fürsten stellten sich gegen sie. – Damit fehlte ihnen Rückhalt.
-  - ✗ Der Kaiser hatte ihre Forderungen sofort erfüllt. – Das geschah nicht.
-- Lösung: Die Bauern hatten weniger Waffen und kaum geübte Kämpfer.; Die Haufen waren nicht gut verbunden und hatten keine gemeinsame Führung.; Luther und viele Fürsten stellten sich gegen sie.
-- Erklärung: Schwäche im Heer und fehlende Unterstützung kamen zusammen.
+  - ✓ Die Bauern hatten weniger Waffen und kaum geübte Kämpfer. – Die Fürsten hatten Söldner, also bezahlte Kämpfer, und Kanonen.
+  - ✗ Der Kaiser hatte alle ihre Forderungen sofort erfüllt. – Die Herren lehnten die Forderungen ab.
+  - ✓ Die Bauernheere waren schlecht verbunden und hatten keine gemeinsame Führung. – Jedes Heer handelte für sich.
+  - ✓ Luther und viele Fürsten stellten sich gegen sie. – Deshalb fehlte den Bauern Unterstützung.
+- Lösung: Die Bauern hatten weniger Waffen und kaum geübte Kämpfer.; Die Bauernheere waren schlecht verbunden und hatten keine gemeinsame Führung.; Luther und viele Fürsten stellten sich gegen sie.
+- Erklärung: Die Bauern waren im Kampf schwächer und bekamen außerdem wenig Unterstützung.
 - Link: [../?via=tutor#bauern-warum-gescheitert](../?via=tutor#bauern-warum-gescheitert)
 
 ### Aufgabe forderung-grund
@@ -128,7 +144,7 @@ Im Mai 1525 besiegten Fürsten bei Frankenhausen in Thüringen das Bauernheer. Z
 - Aufgabe: Welche Forderung gehört zu welchem Anliegen? Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Den Pfarrer selbst wählen – Der Glaube soll nach der Bibel gelebt werden.; Weniger Frondienste – Die Arbeit für den Herrn soll Zeit für den eigenen Acker lassen.; Ende der Leibeigenschaft – Christus hat alle erlöst, also sind alle frei.
-- Erklärung: Die Bauern verbanden Alltag und Glauben.
+- Erklärung: Die Bauern verbanden ihre Sorgen im Alltag mit ihrem Glauben.
 - Link: [../?via=tutor#forderung-grund](../?via=tutor#forderung-grund)
 
 ### Aufgabe bauernkrieg-reihenfolge
@@ -136,5 +152,5 @@ Im Mai 1525 besiegten Fürsten bei Frankenhausen in Thüringen das Bauernheer. Z
 - Aufgabe: Bringe die Ereignisse in die richtige Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Bauern schreiben ihre Forderungen auf., 2. Die Herren lehnen ab und der Aufstand wächst., 3. Fürsten besiegen die Bauern bei Frankenhausen., 4. Anführer wie Thomas Müntzer werden hingerichtet.
-- Erklärung: Zuerst die Forderungen, dann Ablehnung und Aufstand, dann die Niederlage.
+- Erklärung: Weil die Herren die Forderungen ablehnten, wuchs der Aufstand. Er endete mit der Niederlage.
 - Link: [../?via=tutor#bauernkrieg-reihenfolge](../?via=tutor#bauernkrieg-reihenfolge)

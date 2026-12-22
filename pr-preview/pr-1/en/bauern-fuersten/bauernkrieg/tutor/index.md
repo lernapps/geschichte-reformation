@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “Reformation and wars 
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -45,11 +47,17 @@ What the farmers demanded in 1525 and why the Peasants' War failed.
 
 **Key question: What did the farmers want, and was Luther on their side?**
 
-After this page you can explain what the farmers demanded in 1525 and why their uprising failed. You know Luther's teaching and manorialism.
+After this page you can explain what the farmers demanded in 1525 and why their uprising failed.
 
-Hans, the invented farmer from Thuringia, hears in spring 1525: in the south farmers are rising. They have written their wishes down in twelve articles. They refer to the Bible.
+Many farmers had a hard life. They had to give their lord dues and do labour services, that is, work for him. Many were also serfs: they were not allowed to move away freely.
+
+Hans, the invented farmer from Thuringia, hears in spring 1525: in the south farmers are rising. They have written their wishes down in twelve articles, that is, in twelve short points. They refer to the Bible, because Luther has taught that in matters of faith the Bible decides. The farmers also look there for answers for their daily life.
 
 ### Two sources side by side
+
+The farmers and Luther both spoke of freedom. Did they mean the same thing? The first source is from the farmers, the second from Luther.
+
+The first names a peasant band as its author. A band was an army of farmers.
 
 > Until now we were treated as the property of the lords. That is lamentable. For Christ has redeemed us all. We are free and want to be free.
 >
@@ -59,10 +67,14 @@ Hans, the invented farmer from Thuringia, hears in spring 1525: in the south far
 >
 > – Martin Luther, On the Freedom of a Christian, 1520
 
+Luther's sentences sound like a contradiction. He means: in faith a Christian is free. But in daily life he serves other people.
+
+The two cards show: who wrote the source, when, for whom and why?
+
 Source card for the Twelve Articles:
 - Question | Answer
 - What? | Demands in twelve points
-- Who? | Farmers, written by Lotzer and Schappeler
+- Who? | Farmers; written down by Lotzer and Schappeler, two supporters of the farmers
 - When? | March 1525
 - For whom? | For lords, towns and other farmers
 - Why? | The farmers wanted to change their situation.
@@ -79,11 +91,15 @@ Source card for Luther's writing:
 
 ### What the farmers wanted and what happened
 
-The farmers demanded: to choose their own priest, fewer dues and labour services, an end to serfdom, forest and water for all. They referred to the Bible. The lords refused. The uprising spread in the south and in the middle, also in Thuringia.
+**The demands.** The farmers wanted to choose their own priest, because he was to explain the Bible to them rightly. They wanted fewer dues and labour services, because little was left for them to live on. They wanted an end to serfdom, and forest and water for all.
 
-Luther first wrote that both sides were in the wrong. Then he wrote that the princes should strike down the rebels. He called them robbing and murdering gangs (own retelling). For him Christian freedom was freedom in faith. He did not want rebellion against the authorities.
+**The lords' answer.** The lords refused. They lived on the dues and services and wanted to keep their power. So the uprising grew, in the south and in the middle of the Empire, also in Thuringia.
 
-In May 1525 princes defeated the farmers' army at Frankenhausen in Thuringia. Tens of thousands of farmers died. Their leader Thomas Müntzer was executed. The farmers' situation often got worse afterwards.
+**Luther's position.** At first Luther wrote that both sides were in the wrong. Then many farmers used violence. So now he wrote that the princes should strike down the uprising. He called the rebels robbing and murdering gangs (own retelling).
+
+**Luther's reasons.** For Luther, Christian freedom held in faith. In daily life everyone should obey the authorities, that is, those who govern. He believed that God had set up the authorities. So he rejected rebellion.
+
+**The defeat.** In May 1525 the princes defeated the farmers' army at Frankenhausen in Thuringia. The farmers lost because they were worse armed and hardly trained to fight. Their armies had no common leadership and found little support. In the whole Peasants' War tens of thousands of farmers died. Thomas Müntzer, a leader of the farmers, was executed. Afterwards the farmers were often worse off.
 
 - **Serfdom**: A farmer belongs to his lord's land and may not move away freely.
 
@@ -102,12 +118,12 @@ In May 1525 princes defeated the farmers' army at Frankenhausen in Thuringia. Te
 - Task: A farmer says: We are free, for Christ has redeemed us, so we pay no more labour services. How would Luther have answered?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Christian freedom holds in faith, in daily life you stay subject to authority. – That is how Luther combined freedom and obedience.
   - ✗ You are right, labour services contradict the Bible and must end. – That is how the farmers argued, not Luther.
-  - ✗ You are free only when the pope gives you freedom. – Luther rejected the pope as a source.
-  - ✗ Whoever wants to be free must join the emperor. – Luther did not speak of that.
+  - ✗ You are free only when the pope gives you freedom. – Luther did not accept that the pope decides about faith.
+  - ✓ Christian freedom holds in faith, in daily life you stay subject to authority. – That is how Luther combined both: free in faith, obedient in daily life.
+  - ✗ Whoever wants to be free must first join the emperor. – For Luther freedom did not depend on the emperor but on faith.
 - Solution: Christian freedom holds in faith, in daily life you stay subject to authority.
-- Explanation: The same word freedom meant for the farmers a life without coercion, for Luther freedom in faith.
+- Explanation: Both said freedom but meant different things: the farmers a life with less coercion, Luther freedom in faith.
 - Link: [../?via=tutor#zwei-freiheiten](../?via=tutor#zwei-freiheiten)
 
 ### Exercise bauern-warum-gescheitert
@@ -115,12 +131,12 @@ In May 1525 princes defeated the farmers' army at Frankenhausen in Thuringia. Te
 - Task: Why did the uprising fail? Choose all.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The farmers had fewer weapons and hardly any trained fighters. – The princes had mercenaries and cannon.
-  - ✓ The bands were poorly linked and had no common leadership. – Each band acted for itself.
-  - ✓ Luther and many princes turned against them. – So they lacked support.
-  - ✗ The emperor had met their demands at once. – That did not happen.
-- Solution: The farmers had fewer weapons and hardly any trained fighters.; The bands were poorly linked and had no common leadership.; Luther and many princes turned against them.
-- Explanation: Weakness in the army and missing support came together.
+  - ✓ The farmers had fewer weapons and hardly any trained fighters. – The princes had mercenaries, that is, paid fighters, and cannon.
+  - ✗ The emperor had met all of their demands at once. – The lords refused the demands.
+  - ✓ The farmers' armies were poorly linked and had no common leadership. – Each army acted for itself.
+  - ✓ Luther and many princes turned against them. – So the farmers lacked support.
+- Solution: The farmers had fewer weapons and hardly any trained fighters.; The farmers' armies were poorly linked and had no common leadership.; Luther and many princes turned against them.
+- Explanation: The farmers were weaker in battle and also got little support.
 - Link: [../?via=tutor#bauern-warum-gescheitert](../?via=tutor#bauern-warum-gescheitert)
 
 ### Exercise forderung-grund
@@ -128,7 +144,7 @@ In May 1525 princes defeated the farmers' army at Frankenhausen in Thuringia. Te
 - Task: Which demand belongs to which concern? Match.
 - Answer format: match each item on the left with one on the right
 - Solution: Choosing the priest themselves – Faith should be lived according to the Bible.; Fewer labour services – Work for the lord should leave time for their own field.; End of serfdom – Christ redeemed all, so all are free.
-- Explanation: The farmers linked everyday life and faith.
+- Explanation: The farmers linked their everyday worries with their faith.
 - Link: [../?via=tutor#forderung-grund](../?via=tutor#forderung-grund)
 
 ### Exercise bauernkrieg-reihenfolge
@@ -136,5 +152,5 @@ In May 1525 princes defeated the farmers' army at Frankenhausen in Thuringia. Te
 - Task: Put the events in the right order.
 - Answer format: put the items in the right order (the app shows them shuffled)
 - Solution: 1. Farmers write down their demands., 2. The lords refuse and the uprising grows., 3. Princes defeat the farmers at Frankenhausen., 4. Leaders like Thomas Müntzer are executed.
-- Explanation: First the demands, then refusal and uprising, then the defeat.
+- Explanation: Because the lords refused the demands, the uprising grew. It ended in defeat.
 - Link: [../?via=tutor#bauernkrieg-reihenfolge](../?via=tutor#bauernkrieg-reihenfolge)

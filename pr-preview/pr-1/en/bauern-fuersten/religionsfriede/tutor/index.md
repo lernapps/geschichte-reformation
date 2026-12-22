@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “Reformation and wars 
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -45,23 +47,35 @@ How Emperor Charles V reacted to the Reformation and what the Peace of Augsburg 
 
 **Key question: Who should decide about faith in the Empire?**
 
-After this page you can explain how the emperor reacted to the Reformation and what the religious peace of 1555 settled. You know the power of the princes and the denominations from the chapter before.
+After this page you can explain how the emperor responded to the Reformation and what the religious peace of 1555 settled.
 
-Hans, the invented farmer from Thuringia, asks himself in 1555: Do I have to believe what my ruler believes?
+Because of the Reformation the Empire now had two denominations, that is, two Christian branches of faith: Catholic and Lutheran. The emperor and the princes quarrelled about this.
+
+Hans, the invented farmer from Thuringia, asks himself in 1555: Do I have to believe what my ruler believes? The ruler is the prince who governs the territory.
 
 ### War, then peace
 
-Emperor Charles V was Catholic. He wanted the unity of the Church and fought the princes who had introduced Luther's teaching. These princes formed the Schmalkaldic League. The emperor won in 1547, but the princes resisted again in 1552. The emperor was tired and gave in.
+**The emperor.** Emperor Charles V was Catholic. He saw himself as the protector of the Church and wanted it to remain one. So he fought the princes who had introduced Luther's teaching.
 
-In 1555 emperor, princes and towns agreed at the Diet in Augsburg. The **Peace of Augsburg** settled: every ruler may choose between Catholic and Lutheran. His subjects must go along or emigrate. Later this was summed up: **whose land, his religion.** The peace did not include the Reformed branch.
+**The Lutheran princes.** They wanted to keep their faith and to decide themselves about the Church in their land. This also made them more powerful. To defend themselves together, they formed the Schmalkaldic League.
+
+**The war.** The emperor won in 1547. Still, the princes resisted again in 1552. After the long fighting the emperor was worn out and could not force them for good. So he gave in.
+
+**The peace.** In 1555 emperor, princes and towns agreed at the Diet in Augsburg, the assembly of the Empire. They wanted to avoid more wars. The **Peace of Augsburg** settled: every ruler may choose between Catholic and Lutheran. His subjects, that is, the people he governs, must go along or emigrate. Later this was summed up: **whose land, his religion.**
+
+**Who was missing.** The peace did not include the Reformed, a second Protestant denomination from Switzerland.
 
 - **Ruler of a territory**: The prince who governs a territory in the Empire.
 
 ### The rule in the source
 
+What could a subject do who did not want to take on the faith of the ruler? The source answers this.
+
 > Whoever wants to move away because of his religion with wife and children shall not be prevented. He shall be allowed to turn his belongings into money.
 >
 > – Diet of Augsburg, Peace of Augsburg, section 24, 1555
+
+The card shows: who decided on this rule, when, for whom and why?
 
 Source card for the religious peace:
 - Question | Answer
@@ -72,11 +86,13 @@ Source card for the religious peace:
 - Why? | People wanted to avoid more wars.
 - Unintentional or intentional? | Intentional: It was written down on purpose as law.
 
-**The map:** Choose the stage. New areas have a thick border.
+**The map** answers the question: which areas were Catholic and which Lutheran in 1530 and 1555? Choose the stage. An area with a thick border is new since the stage before.
 
 Interactive: Map of Central Europe in 1555 (much simplified): Saxony with Thuringia, Brandenburg, Northern Germany, Hesse and Württemberg are Lutheran. Bavaria, the Palatinate, Austria and the church states on the Rhine are Catholic, Bohemia is mixed.
 
 ### Practice
+
+**Was the Reformation a gain for the farmers?** They gained the Bible in German. So they could judge their priests by the Bible, and they found new hope. But they got hardly any more freedom: Luther turned against their uprising, and the ruler decided about their faith.
 
 - Exercise `friede-fall` (below)
 
@@ -88,38 +104,40 @@ Interactive: Map of Central Europe in 1555 (much simplified): Saxony with Thurin
 
 - Exercise `urteil-bauern` (below)
 
+- Exercise `lage-religionsfriede` (below)
+
 ### Exercise friede-fall
 
 - Task: In 1556 a prince who changes from Catholic to Lutheran wants his subjects to come along. What does the religious peace say?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ He may, and whoever does not want to must be allowed to emigrate. – That is the principle 'whose land, his religion'.
-  - ✗ He may only if the subjects agree one by one. – The subjects were not asked.
-  - ✗ He may only with the pope's permission. – The peace replaced that permission.
-  - ✗ He may not, because areas must stay Catholic. – The prince was allowed to choose.
-- Solution: He may, and whoever does not want to must be allowed to emigrate.
-- Explanation: The prince decided, the subjects could only follow or leave.
+  - ✓ He may, and whoever does not want to may emigrate. – That is the principle 'whose land, his religion'.
+  - ✗ He may only if the subjects agree one by one. – The ruler did not have to ask the subjects.
+  - ✗ He may only with the pope's permission. – The choice lay with the ruler, not with the pope.
+  - ✗ He may not, because his area must stay Catholic. – The ruler could choose between Catholic and Lutheran.
+- Solution: He may, and whoever does not want to may emigrate.
+- Explanation: The ruler decided. The subjects could only follow or move away.
 - Link: [../?via=tutor#friede-fall](../?via=tutor#friede-fall)
 
 ### Exercise friede-grenzen
 
-- Task: Which statements about the religious peace are true? Choose all. Choose all.
+- Task: Which statements about the religious peace are true? Choose all.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The Reformed branch was not recognised, it remained a point of dispute. – It remained a point of dispute.
-  - ✓ A subject who wanted another denomination had no right to it. – Only emigrating was allowed.
-  - ✗ That the emperor went on deciding about faith in every land. – Now the ruler decided that.
+  - ✗ The emperor went on deciding about faith in every land. – Now the ruler decided that.
+  - ✓ The Reformed were not included in the peace. – The peace knew only Catholic and Lutheran.
   - ✗ Catholic and Lutheran were both banned in the Empire. – Both denominations were allowed.
-- Solution: The Reformed branch was not recognised, it remained a point of dispute.; A subject who wanted another denomination had no right to it.
-- Explanation: The peace settled much but left points of dispute open.
+  - ✓ A subject could not choose another denomination in the land. – The only right was to emigrate.
+- Solution: The Reformed were not included in the peace.; A subject could not choose another denomination in the land.
+- Explanation: The peace ended the war but left some quarrels open.
 - Link: [../?via=tutor#friede-grenzen](../?via=tutor#friede-grenzen)
 
 ### Exercise sicht-friede
 
-- Task: How did each see the peace? Match.
+- Task: How did these people see the peace? Match.
 - Answer format: match each item on the left with one on the right
-- Solution: A Lutheran prince – Gain: my denomination is recognised in the Empire.; A Reformed preacher – Loss: my branch is not included.; A farmer in a Lutheran land who wants to stay Catholic – Coercion: I must go along or move away.
-- Explanation: The peace helped the princes, not all people equally.
+- Solution: A Lutheran prince – Gain: my denomination is recognised in the Empire.; A Reformed preacher – Loss: my denomination is not included.; A farmer in a Lutheran land who wants to stay Catholic – Coercion: I must go along or move away.
+- Explanation: The peace helped the princes most, because they could choose. Their subjects could not.
 - Link: [../?via=tutor#sicht-friede](../?via=tutor#sicht-friede)
 
 ### Exercise weg-zum-frieden
@@ -127,18 +145,31 @@ Interactive: Map of Central Europe in 1555 (much simplified): Saxony with Thurin
 - Task: Put the way to the peace in order.
 - Answer format: put the items in the right order (the app shows them shuffled)
 - Solution: 1. Princes form the Schmalkaldic League., 2. The emperor defeats the League., 3. The princes resist again., 4. The Diet in Augsburg settles faith.
-- Explanation: Only a few years lay between war and peace.
+- Explanation: Only after the princes resisted a second time did the emperor give in.
 - Link: [../?via=tutor#weg-zum-frieden](../?via=tutor#weg-zum-frieden)
 
 ### Exercise urteil-bauern
 
-- Task: Was the Reformation a gain for the farmers? Which evidence speaks against it, which for it? Choose all that speak against it.
+- Task: Was the Reformation a gain for the farmers? Choose all the evidence that speaks against it.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Luther called on the princes against the uprising. – The farmers had no advocate.
-  - ✓ The religious peace tied subjects to the faith of the ruler. – Farmers could not choose.
-  - ✗ The Bible was now available in German, also for the farmers. – That speaks for it.
-  - ✗ The farmers could measure their priests by the Bible. – That also speaks for it.
-- Solution: Luther called on the princes against the uprising.; The religious peace tied subjects to the faith of the ruler.
-- Explanation: For the farmers the Reformation brought new hope and the Bible, but hardly more freedom.
+  - ✗ The Bible was now available in German, also for the farmers. – That speaks for a gain.
+  - ✓ Luther called on the princes to strike down the uprising. – So the farmers lost an important helper they had hoped for.
+  - ✗ The farmers could now judge their priests by the Bible. – That also speaks for a gain.
+  - ✓ The religious peace tied subjects to the faith of the ruler. – Farmers could not choose their faith themselves.
+- Solution: Luther called on the princes to strike down the uprising.; The religious peace tied subjects to the faith of the ruler.
+- Explanation: The Reformation brought the farmers the Bible in German and new hope, but hardly more freedom.
 - Link: [../?via=tutor#urteil-bauern](../?via=tutor#urteil-bauern)
+
+### Exercise lage-religionsfriede
+
+- Task: Describe in your own words what the situation in the Empire was before the religious peace of 1555 and what led the emperor and the princes to make peace.
+- Answer format: type it in their own words, or write it on paper and take a photo of the sheet
+- A good answer has (P1, P2 … as the app names them):
+  - P1 (content) The emperor was Catholic and wanted the Church to remain one. Source: [/bauern-fuersten/religionsfriede/#erklaerung](../../../bauern-fuersten/religionsfriede/#erklaerung)
+  - P2 (content) The Lutheran princes wanted to keep their faith and decide themselves in their land. Source: [/bauern-fuersten/religionsfriede/#erklaerung](../../../bauern-fuersten/religionsfriede/#erklaerung)
+  - P3 (content) The emperor did win, but could not force the princes for good and was worn out. Source: [/bauern-fuersten/religionsfriede/#erklaerung](../../../bauern-fuersten/religionsfriede/#erklaerung)
+  - P4 (content) Both sides wanted to avoid more wars, so now every ruler could choose. Source: [/bauern-fuersten/religionsfriede/#erklaerung](../../../bauern-fuersten/religionsfriede/#erklaerung)
+- Model answer: Because of the Reformation there were Catholics and Lutherans in the Empire. Emperor Charles V was Catholic and wanted the Church to remain one. So he fought the Lutheran princes. They wanted to keep their faith and decide themselves in their land. The emperor won in 1547, but the princes resisted again in 1552. Because he was worn out and could not force them for good, he gave in. To avoid more wars they agreed in 1555: every ruler could choose between Catholic and Lutheran. Subjects had to follow him or move away.
+- How to help: the app shows the points only after the answer; the child ticks which ones the answer has, and “missing P2, P4” names the others. If you lack the answer, ask the child to paste it or to attach the photo of the sheet. Check point by point, the ticked ones too, and say first what went well. For a missing point, ask a question that leads to it and name its source. Do not give away the model answer before the child has tried again. For a point of form, show with one of the child's sentences how it gets better.
+- Link: [../?via=tutor#lage-religionsfriede](../?via=tutor#lage-religionsfriede)

@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Reformation un
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -45,36 +47,52 @@ Die religiösen und politischen Ursachen des Dreißigjährigen Krieges.
 
 **Leitfrage: Wie wurde aus einem Streit um den Glauben ein Krieg?**
 
-Nach dieser Seite kannst du erklären, welche religiösen und politischen Ursachen den Dreißigjährigen Krieg auslösten. Du kennst den Religionsfrieden von 1555.
+Nach dieser Seite kannst du erklären, welche religiösen und politischen Ursachen der Dreißigjährige Krieg hatte. Du kennst schon den Religionsfrieden von 1555.
 
-Am 23. Mai 1618 werfen protestantische Adlige in Prag zwei Statthalter des katholischen Kaisers und einen Schreiber aus dem Fenster der Burg. Alle drei überleben. Der Streit ist nun offen. Peter, ein erfundener Bauer aus Thüringen und Sohn von Hans, hört die Nachricht Wochen später. Er ahnt nicht, wie lange es dauern wird.
+Am 23. Mai 1618 werfen protestantische Adlige in Prag, der Hauptstadt von Böhmen, zwei Statthalter des katholischen Kaisers und einen Schreiber aus einem Fenster der Burg. Statthalter regieren ein Land im Auftrag des Herrschers. Die Adligen fürchten um ihren Glauben und ihre Rechte. Alle drei Männer überleben den Sturz. Doch nun ist der Streit offen.
+
+Peter, ein erfundener Bauer aus Thüringen und ein Nachfahre von Hans, hört die Nachricht Wochen später. Er ahnt nicht, wie lange der Krieg dauern wird.
 
 ### Glaube und Macht
 
-Der Friede von 1555 hielt, aber er hatte Lücken. Die reformierte Richtung war nicht anerkannt, doch die Pfalz und andere Gebiete wurden reformiert. Katholische Fürsten wollten Gebiete zurückgewinnen. Bis 1618 gab es deshalb zwei Bündnisse: die protestantische **Union** und die katholische **Liga**.
+**Lücken im Frieden.** Der Religionsfriede von 1555 erlaubte jedem Landesherrn, also dem Fürsten eines Gebiets, zwischen katholisch und lutherisch zu wählen. Er hielt lange, aber er hatte Lücken. Die Reformierten, eine zweite protestantische Konfession aus der Schweiz, erkannte er nicht an. Trotzdem wurden die Pfalz und andere Gebiete reformiert.
 
-Dazu kam Politik. Die Habsburger, die Kaiser, wollten im Reich mehr Macht. Fürsten wollten ihre Rechte behalten. Frankreich, Schweden und andere fürchteten oder nutzten die Macht der Habsburger. So wurde ein Streit in Böhmen zu einem Krieg, der das ganze Reich erfasste.
+**Zwei Lager.** Katholische Fürsten wollten verlorene Gebiete zurückgewinnen. Die protestantischen Fürsten wollten ihren Glauben schützen. Weil beide Seiten einander misstrauten, schlossen sie bis 1618 zwei Bündnisse: die protestantische **Union** und die katholische **Liga**.
+
+**Streit um die Macht.** Dazu kam die Politik. Die Kaiser stammten aus der Familie der Habsburger und wollten im Reich mehr Macht. Die Fürsten aber wollten ihre Rechte behalten. Auch andere Länder mischten sich ein. Frankreich war selbst katholisch. Trotzdem stellte es sich gegen den Kaiser, weil es die Macht der Habsburger fürchtete. Schweden wollte den Protestanten helfen und seine eigene Macht vergrößern.
+
+**Anlass und Ursachen.** Der Fenstersturz war der **Anlass**: das Ereignis, das den Krieg auslöste. Die **Ursachen**, also die tieferen Gründe, wirkten schon lange: der Streit um den Glauben und um die Macht.
+
+**Vom Streit zum Krieg.** In Böhmen herrschten die Habsburger. Die böhmischen Adligen wählten 1619 trotzdem einen eigenen König: den reformierten Fürsten der Pfalz. Der Kaiser wollte Böhmen zurück. Die Liga half ihm, und 1620 siegten sie bei Prag. Danach griffen sie auch die Pfalz an, und später mischten sich andere Länder ein. So wurde ein Krieg im ganzen Reich daraus.
+
+Die Karte beantwortet die Frage: Welche Konfession galt 1555 in welchem Gebiet, und was hatte sich bis 1618 geändert?
 
 Interaktiv: Karte des Reiches (stark vereinfacht): 1555 gelten katholisch und lutherisch, 1618 ist die Pfalz reformiert, Hessen gemischt und Böhmen gemischt.
 
-- **Liga**: Ein Bündnis katholischer Fürsten, 1609 gegründet.
+- **Liga**: Ein Bündnis katholischer Fürsten, gegründet 1609.
 
 ### Quelle und Darstellung zum Fenstersturz
 
-**Darstellung** (Schulbuchtext, eigener Text): Der Prager Fenstersturz war die Tat einer Gruppe, die sich gegen den Kaiser stellte. Er gilt als Beginn des Krieges. Wir kennen den Ablauf aus Berichten, die Zeitgenossen schrieben.
+Woher wissen wir, was in Prag geschah? Vor allem aus Berichten von Menschen, die damals lebten.
 
-Bild: Holzschnitt: Aus einem Fenster stürzen zwei Männer, unten stehen eine Menge und Mönche. Bildunterschrift: Flugblatt von 1618, „Wahrhafftige Zeitung aus Prag“: Es zeigt den Sturz aus dem Fenster und will berichten und deuten.
+**Darstellung** (unser Text, später geschrieben): Beim Prager Fenstersturz stellte sich eine Gruppe mit Gewalt gegen den Kaiser. Deshalb gilt er als Beginn des Krieges.
+
+Ein **Flugblatt** ist ein gedrucktes Blatt, das Nachrichten und Meinungen schnell verbreitete. Vergleiche das Flugblatt von 1618 mit einem Kupferstich, der viel später entstand. Ein Kupferstich ist ein Bild, das von einer Kupferplatte gedruckt wird.
+
+Bild: Holzschnitt: Aus einem Fenster stürzen zwei Männer, unten stehen eine Menge und Mönche. Bildunterschrift: Flugblatt von 1618, „Wahrhafftige Zeitung aus Prag“: Es zeigt den Sturz aus dem Fenster. Es will davon berichten und ihn zugleich erklären. Das Bild zeigt nur zwei der drei Männer.
 
 Bild: Kupferstich: Männer in Mänteln packen in einem Saal Gegner und drängen sie zum offenen Fenster. Bildunterschrift: Kupferstich von Merian, 1662: Er ist 44 Jahre nach dem Ereignis entstanden und damit eine Darstellung.
+
+Das Quellenkärtchen prüft das Flugblatt: Wer hat es gemacht, für wen und warum?
 
 Quellenkärtchen zum Flugblatt von 1618:
 - Frage | Antwort
 - Was? | Ein Flugblatt mit Holzschnitt über den Sturz aus dem Fenster
 - Wer? | Ein Augenzeuge oder ein Anhänger einer Seite
 - Wann? | Kurz nach dem 23. Mai 1618
-- Für wen? | Für Leser, die die eigene Seite stützen sollten
-- Warum? | Jede Seite wollte die Tat anders erklären.
-- Überrest oder Tradition? | Tradition: Berichte wollen etwas erzählen.
+- Für wen? | Für Leser, die man für die eigene Seite gewinnen wollte
+- Warum? | Jede Seite wollte die Tat auf ihre Art erklären.
+- Überrest oder Tradition? | Tradition: Der Bericht wurde absichtlich für andere gemacht.
 
 ### Übung
 
@@ -91,33 +109,33 @@ Quellenkärtchen zum Flugblatt von 1618:
 - Aufgabe: Welche Aussage nennt eine Ursache des Krieges, nicht den Anlass?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Habsburger wollten im Reich mehr Macht, die Fürsten ihre Rechte behalten. – Das ist ein tieferer Grund, kein einzelnes Ereignis.
-  - ✗ Protestantische Adlige warfen Statthalter aus dem Fenster der Prager Burg. – Das war der Anlass, der Funke.
-  - ✗ Ein Bote brachte die Nachricht nach Wien. – Das ist eine Folge des Anlasses.
-  - ✗ Der Kaiser rief die Fürsten zu einer Versammlung. – Das ist eine Reaktion, keine tiefere Ursache.
-- Lösung: Die Habsburger wollten im Reich mehr Macht, die Fürsten ihre Rechte behalten.
+  - ✗ Protestantische Adlige warfen Statthalter aus einem Fenster der Burg. – Das war der Anlass, der Funke.
+  - ✗ Ein Bote brachte die Nachricht vom Fenstersturz nach Wien. – Das folgt erst auf den Anlass.
+  - ✓ Die Habsburger wollten mehr Macht, die Fürsten ihre Rechte behalten. – Das ist ein tieferer Grund, kein einzelnes Ereignis.
+  - ✗ Der Kaiser rief nach dem Sturz die Fürsten zu einer Versammlung. – Das wäre eine Reaktion, keine tiefere Ursache.
+- Lösung: Die Habsburger wollten mehr Macht, die Fürsten ihre Rechte behalten.
 - Erklärung: Ursachen sind Gründe, die lange wirken. Der Anlass löst aus.
 - Link: [../?via=tutor#ursache-oder-anlass](../?via=tutor#ursache-oder-anlass)
 
 ### Aufgabe luecken
 
-- Aufgabe: Welche Lücken oder Spannungen des Religionsfriedens führten zum Krieg? Wähle alle.
+- Aufgabe: Welche Lücken des Religionsfriedens und welche Spannungen führten zum Krieg? Wähle alle.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die reformierte Richtung war nicht anerkannt, wuchs aber. – Die Pfalz wurde reformiert.
-  - ✓ Katholische Fürsten wollten Gebiete zurückgewinnen. – Das schuf Misstrauen und Bündnisse.
   - ✗ Die Fürsten durften die Konfession ihrer Untertanen nicht bestimmen. – Das durften sie seit 1555.
-  - ✓ Union und Liga standen sich als Bündnisse gegenüber. – Zwei Lager rüsteten.
-- Lösung: Die reformierte Richtung war nicht anerkannt, wuchs aber.; Katholische Fürsten wollten Gebiete zurückgewinnen.; Union und Liga standen sich als Bündnisse gegenüber.
-- Erklärung: Der Friede hielt Streit zurück, löste ihn aber nicht.
+  - ✓ Die Reformierten waren nicht anerkannt, wurden aber mehr. – Zum Beispiel wurde die Pfalz reformiert.
+  - ✓ Katholische Fürsten wollten Gebiete zurückgewinnen. – Das schuf Misstrauen.
+  - ✓ Union und Liga standen sich als zwei Bündnisse gegenüber. – Beide Lager machten sich zum Kampf bereit.
+- Lösung: Die Reformierten waren nicht anerkannt, wurden aber mehr.; Katholische Fürsten wollten Gebiete zurückgewinnen.; Union und Liga standen sich als zwei Bündnisse gegenüber.
+- Erklärung: Der Friede hielt den Streit zurück, löste ihn aber nicht.
 - Link: [../?via=tutor#luecken](../?via=tutor#luecken)
 
 ### Aufgabe buendnisse
 
 - Aufgabe: Wer gehört zu welchem Lager? Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Union – protestantische Fürsten, auch die reformierte Pfalz; Liga – katholische Fürsten, angeführt von Bayern; Habsburger – Kaiser, der mehr Macht im Reich wollte
-- Erklärung: Glaube und Macht liefen durch alle Lager.
+- Lösung: Union – protestantische Fürsten, auch die reformierte Pfalz; Liga – katholische Fürsten, angeführt von Bayern; Habsburger – Familie der Kaiser, die mehr Macht im Reich wollte
+- Erklärung: In allen Lagern ging es um Glaube und Macht.
 - Link: [../?via=tutor#buendnisse](../?via=tutor#buendnisse)
 
 ### Aufgabe fenstersturz-quelle
@@ -125,10 +143,10 @@ Quellenkärtchen zum Flugblatt von 1618:
 - Aufgabe: Ein Bericht über den Fenstersturz stammt von einem Anhänger des Kaisers. Wie liest du ihn?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Er zeigt die Sicht einer Seite und gehört verglichen. – Quellen haben eine Sicht.
-  - ✗ Er ist sicher richtig, weil er damals entstand. – Auch Quellen wollen etwas.
-  - ✗ Er ist wertlos, weil er parteiisch ist. – Er zeigt die Sicht dieser Seite.
+  - ✓ Er zeigt die Sicht einer Seite, ich vergleiche ihn. – Jede Quelle hat eine Sicht.
+  - ✗ Er ist sicher richtig, weil er damals entstand. – Auch wer damals schrieb, verfolgte eine Absicht.
+  - ✗ Er ist wertlos, weil er nur eine Seite vertritt. – Er zeigt, wie diese Seite dachte.
   - ✗ Er ist eine Darstellung, weil er vom Kaiser spricht. – Er stammt aus der Zeit, also ist er eine Quelle.
-- Lösung: Er zeigt die Sicht einer Seite und gehört verglichen.
-- Erklärung: Quellenkärtchen fragen nach Verfasser, Leser und Absicht.
+- Lösung: Er zeigt die Sicht einer Seite, ich vergleiche ihn.
+- Erklärung: Das Quellenkärtchen fragt deshalb nach Verfasser, Leser und Absicht.
 - Link: [../?via=tutor#fenstersturz-quelle](../?via=tutor#fenstersturz-quelle)
