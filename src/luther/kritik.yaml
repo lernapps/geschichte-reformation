@@ -6,6 +6,11 @@ description:
   de: Welche Missstände in der Kirche um 1500 kritisiert wurden, zum Beispiel den Ablasshandel.
   en: Which abuses in the Church around 1500 were criticised, for example the sale of indulgences.
 competencies: [kritik-an-der-kirche]
+scope:
+  de: |
+    Um 1500 kritisierten viele Menschen die Kirche. Ein Ablass war ein Brief der Kirche, der Strafen für Sünden nach dem Tod ganz oder zum Teil erlassen sollte. Man bekam ihn für Gebete, gute Taten oder Geld. Weil viele Angst vor diesen Strafen hatten, zahlten sie dafür. Um 1517 sammelte die Kirche so Geld, auch für den Bau der Peterskirche in Rom; Erzbischof Albrecht von Mainz bezahlte mit einem Teil seine Schulden. Kritisiert wurden der Verkauf des Ablasses und das reiche Leben von Bischöfen und Päpsten, gekaufte Ämter von Geistlichen, die sich nicht um die Gemeinde kümmerten, schlecht ausgebildete Pfarrer, die nur lateinische und teure Bibel und die Abgaben der Bauern an Grundherrn und Kirche. Den Glauben an sich, Taufe und Abendmahl stellten fast alle nicht in Frage. Das Passional Christi und Antichristi (1521) wirbt für Luthers Seite: Es stellt Christus, der die Händler aus dem Tempel vertreibt, neben den Papst, der Urkunden für Geld ausstellt. Luther fragte in These 86 (1517), warum der reiche Papst die Peterskirche nicht vom eigenen Geld baut. Hans ist ein erfundener Bauer aus Thüringen.
+  en: |
+    Around 1500 many people criticised the Church. An indulgence was a letter from the Church that was meant to remit punishments for sins after death, in whole or in part. People got it for prayers, good deeds or money. Because many were afraid of these punishments, they paid for it. Around 1517 the Church collected money this way, also to build St Peter's in Rome; Archbishop Albrecht of Mainz paid his debts with part of it. People criticised the sale of indulgences and the rich life of bishops and popes, bought offices held by clergy who did not care for their community, poorly trained priests, the Bible that was only in Latin and expensive, and the dues farmers paid to landlord and Church. Almost nobody questioned the faith itself, baptism or communion. The Passional of Christ and Antichrist (1521) promotes Luther's side: it puts Christ, who drives the traders out of the temple, next to the pope, who issues documents for money. In thesis 86 (1517) Luther asked why the rich pope did not build St Peter's with his own money. Hans is an invented farmer from Thuringia.
 blocks:
   - type: section
     id: einstieg
@@ -18,33 +23,33 @@ blocks:
           de: |
             **Leitfrage: Warum kritisierten Menschen um 1500 die Kirche?**
 
-            Nach dieser Seite kannst du erklären, welche Missstände Menschen kritisierten und was der Ablass war. Du weißt schon aus dem Mittelalter, wie wichtig die Kirche im Leben war.
+            Nach dieser Seite kannst du erklären, was die Menschen an der Kirche störte und was ein Ablass war. Aus dem Mittelalter weißt du schon, wie wichtig die Kirche im Leben war.
 
-            Hans, ein erfundener Bauer aus Thüringen, hört einen Prediger auf dem Markt. Der sagt: Wer eine Münze zahlt, dem erlässt Gott Strafen im Jenseits. Hans fragt sich, ob das stimmt.
+            Hans, ein erfundener Bauer aus Thüringen, hört auf dem Markt einen Prediger. Der sagt: Wer eine Münze zahlt, tut etwas für seine Seele nach dem Tod. Hans hat Angst vor dem, was dann kommt. Trotzdem fragt er sich, ob das stimmt.
           en: |
             **Key question: Why did people criticise the Church around 1500?**
 
-            After this page you can explain which abuses people criticised and what an indulgence was. You already know from the Middle Ages how important the Church was in life.
+            After this page you can explain what bothered people about the Church and what an indulgence was. From the Middle Ages you already know how important the Church was in life.
 
-            Hans, an invented farmer from Thuringia, hears a preacher in the market. He says: whoever pays a coin, God remits punishments in the afterlife. Hans wonders whether that is true.
+            Hans, an invented farmer from Thuringia, hears a preacher in the market. The preacher says: whoever pays a coin does something for their soul after death. Hans is afraid of what comes then. Still, he wonders whether this is true.
       - type: single-choice
         id: einstieg-ablass
         text:
-          de: "Was glaubst du: Wofür zahlte man beim Ablass?"
-          en: "What do you think: what did people pay for with an indulgence?"
+          de: "Was glaubst du: Was versprach der Prediger den Menschen?"
+          en: "What do you think: what did the preacher promise people?"
         options:
           - text: { de: "Dass Strafen für Sünden erlassen werden", en: "That punishments for sins are remitted" }
             correct: true
             info: { de: "So lehrte es die Kirche damals.", en: "That is what the Church taught then." }
-          - text: { de: "Für die Aufnahme in ein Kloster", en: "For admission to a monastery" }
+          - text: { de: "Dass sie in ein Kloster eintreten dürfen", en: "That they may enter a monastery" }
             correct: false
             info: { de: "Dafür zahlte man keinen Ablass.", en: "That was not what people paid an indulgence for." }
-          - text: { de: "Für die Taufe eines Kindes in der Stadt", en: "For the baptism of a child in town" }
+          - text: { de: "Dass ihr Kind in der Stadt getauft wird", en: "That their child is baptised in town" }
             correct: false
             info: { de: "Die Taufe war kein Ablass.", en: "Baptism was not an indulgence." }
         explanation:
-          de: "Ein Ablass sollte Strafen für Sünden verkürzen. Die Kirche verkaufte ihn gegen Geld."
-          en: "An indulgence was meant to shorten punishments for sins. The Church sold it for money."
+          de: "Ein Ablass sollte Strafen für Sünden erlassen. Die Kirche verkaufte ihn gegen Geld."
+          en: "An indulgence was meant to remit punishments for sins. The Church sold it for money."
   - type: section
     id: erklaerung
     title:
@@ -54,23 +59,31 @@ blocks:
       - type: text
         text:
           de: |
-            Ein **Ablass** war ein Brief der Kirche. Er sagte: Strafen für Sünden werden ganz oder zum Teil erlassen. Man bekam ihn für Gebete, gute Taten oder Geld. Um 1517 sammelte die Kirche damit Geld, auch für den Bau der Peterskirche in Rom.
+            Ein **Ablass** war ein Brief der Kirche. Er versprach, dass Strafen für Sünden ganz oder zum Teil erlassen werden. Man bekam ihn für Gebete, gute Taten oder Geld. Weil viele Menschen Angst vor den Strafen hatten, zahlten sie dafür.
 
-            Viele Menschen kritisierten das und anderes:
+            Die Kirche brauchte dieses Geld. Um 1517 bezahlte sie damit auch den Bau der Peterskirche in Rom. Erzbischof Albrecht von Mainz hatte außerdem Schulden. Mit einem Teil des Ablassgeldes wollte er sie abbezahlen.
 
-            - **Geld:** Der Ablass wurde verkauft. Bischöfe und Päpste lebten reich.
-            - **Ämter:** Manche Geistliche kauften sich Ämter und kümmerten sich nicht um die Gemeinde.
-            - **Wissen:** Viele Pfarrer konnten schlecht lesen. Die Bibel war lateinisch und teuer.
-            - **Abgaben:** Bauern zahlten an den Grundherrn und an die Kirche.
+            Deshalb ärgerten sich viele Menschen über den Ablass. Sie kritisierten aber noch mehr:
+
+            - **Geld:** Die Kirche verkaufte den Ablass, und Bischöfe und Päpste lebten reich.
+            - **Ämter:** Manche Geistliche kauften sich Ämter. Trotzdem kümmerten sie sich nicht um die Gemeinde.
+            - **Wissen:** Viele Pfarrer konnten schlecht lesen. Die Gläubigen konnten selbst nicht nachlesen, weil die Bibel lateinisch und teuer war.
+            - **Abgaben:** Bauern mussten an den Grundherrn zahlen und zusätzlich an die Kirche.
+
+            Am Glauben selbst zweifelten dabei fast alle nicht. Sie ließen ihre Kinder taufen, denn so wurde man Christ. Und sie feierten das Abendmahl: Im Gottesdienst erinnert es an das letzte Essen von Jesus mit seinen Jüngern.
           en: |
-            An **indulgence** was a letter from the Church. It said: punishments for sins are remitted in whole or in part. People got it for prayers, good deeds or money. Around 1517 the Church collected money with it, also for the building of St Peter's in Rome.
+            An **indulgence** was a letter from the Church. It promised that punishments for sins would be remitted in whole or in part. People got it for prayers, good deeds or money. Because many people were afraid of the punishments, they paid for it.
 
-            Many people criticised this and other things:
+            The Church needed this money. Around 1517 it also paid for the building of St Peter's in Rome with it. Archbishop Albrecht of Mainz also had debts. He wanted to pay them off with part of the indulgence money.
 
-            - **Money:** Indulgences were sold. Bishops and popes lived richly.
-            - **Offices:** Some clergy bought their offices and did not care about the community.
-            - **Knowledge:** Many priests could hardly read. The Bible was in Latin and expensive.
-            - **Payments:** Farmers paid the landlord and the Church.
+            So many people were angry about indulgences. But they criticised more than that:
+
+            - **Money:** The Church sold indulgences, and bishops and popes lived richly.
+            - **Offices:** Some clergy bought their offices. Still, they did not care for their community.
+            - **Knowledge:** Many priests could hardly read. The faithful could not look things up themselves because the Bible was in Latin and expensive.
+            - **Payments:** Farmers had to pay the landlord and, on top of that, the Church.
+
+            Almost nobody doubted the faith itself. People had their children baptised, because that is how one became a Christian. And they celebrated communion: in the service it recalls the last meal of Jesus with his disciples.
       - type: definition
         term: { de: Ablass, en: Indulgence }
         explanation:
@@ -82,6 +95,12 @@ blocks:
       de: Ein Bild zur Kritik
       en: A picture of the criticism
     blocks:
+      - type: text
+        text:
+          de: |
+            Wie warben Luthers Anhänger gegen den Ablass? Eine **Flugschrift**, also ein kleines gedrucktes Heft, das überzeugen will, stellt 1521 zwei Bilder nebeneinander. Vergleiche, was Christus links tut und was der Papst rechts tut.
+          en: |
+            How did Luther's followers campaign against indulgences? A **pamphlet**, a small printed booklet that wants to convince, puts two pictures side by side in 1521. Compare what Christ does on the left and what the pope does on the right.
       - type: figure
         image: images/passional-christi-antichristi-ablass.jpg
         alt:
@@ -100,15 +119,21 @@ blocks:
       - type: text
         text:
           de: |
-            **Darstellung (1521):** Dieses Blatt will zeigen, dass der Papst mit Urkunden Geld verdient. Es ist ein Flugblatt der Seite Luthers und will überzeugen. Einen echten Ablassbrief siehst du hier nicht.
+            Die Bilder stammen aus der Flugschrift, mit der Luthers Seite Menschen überzeugen wollte. Sie zeigen: Christus jagt die Händler fort, der Papst dagegen verdient mit Urkunden Geld. Einen echten Ablassbrief siehst du hier nicht.
           en: |
-            **Account (1521):** This sheet wants to show that the pope earns money with documents. It is a flysheet of Luther's side and wants to convince. You do not see a real indulgence letter here.
+            The pictures come from the pamphlet with which Luther's side wanted to convince people. They show: Christ chases the traders away, but the pope earns money with documents. You do not see a real indulgence letter here.
   - type: section
     id: quelle
     title:
       de: Eine Quelle der Kritik
       en: A source of the criticism
     blocks:
+      - type: text
+        text:
+          de: |
+            Auch Martin Luther, ein Mönch und Professor in Wittenberg, kritisierte den Ablass. 1517 schrieb er dazu 95 kurze Sätze, seine **Thesen**. In These 86 stellt er eine Frage, die viele Gläubige bewegte:
+          en: |
+            Martin Luther, a monk and professor in Wittenberg, also criticised indulgences. In 1517 he wrote 95 short sentences about them, his **theses**. In thesis 86 he asks a question that occupied many believers:
       - type: quote
         text:
           de: "Warum baut der Papst, der doch reicher ist als der reichste Kaufmann, die Peterskirche nicht lieber von seinem eigenen Geld statt vom Geld der armen Gläubigen?"
@@ -121,6 +146,12 @@ blocks:
           de: "eigene Übersetzung aus dem Lateinischen, gekürzt"
           en: "own translation from the Latin, shortened"
         licence: CC0-1.0
+      - type: text
+        text:
+          de: |
+            Wer stellt diese Frage, wann und warum? Das beantwortet das Quellenkärtchen. Es fragt auch: Ist die Quelle ein **Überrest**, also etwas, das zufällig erhalten blieb? Oder **Tradition**, also absichtlich aufgeschrieben, damit andere es lesen?
+          en: |
+            Who asks this question, when and why? The source card answers this. It also asks: is the source **unintentional**, something left by chance? Or **intentional**, written down on purpose so that others would read it?
       - type: table
         caption:
           de: Quellenkärtchen zu Luthers These 86
@@ -143,8 +174,8 @@ blocks:
             - { de: "Für Gelehrte, die darüber streiten sollten", en: "For scholars who were to argue about it" }
           - - { de: "Warum?", en: "Why?" }
             - {
-                de: "Luther wollte zeigen, dass der Ablass nicht zur Lehre passt.",
-                en: "Luther wanted to show that indulgences do not fit the teaching.",
+                de: "Luther wollte zeigen, dass der Verkauf von Ablass nicht zur Lehre der Kirche passt.",
+                en: "Luther wanted to show that selling indulgences does not fit the teaching of the Church.",
               }
           - - { de: "Überrest oder Tradition?", en: "Unintentional or intentional?" }
             - {
@@ -165,26 +196,26 @@ blocks:
             en: "In 1517 a merchant pays for an indulgence letter. What does he hope for?",
           }
         options:
-          - text:
-              {
-                de: "Dass Strafen für Sünden nach dem Tod kürzer werden",
-                en: "That punishments for sins after death are shorter",
-              }
-            correct: true
-            info: { de: "So lehrte es die Kirche damals.", en: "That is what the Church taught then." }
           - text: { de: "Dass er sein Geschäft steuerfrei führen darf", en: "That he may run his business free of tax" }
             correct: false
             info: { de: "Das hat mit dem Ablass nichts zu tun.", en: "That has nothing to do with indulgences." }
           - text: { de: "Dass der Pfarrer ihn von Abgaben befreit", en: "That the priest exempts him from dues" }
             correct: false
             info: { de: "Abgaben und Ablass sind zweierlei.", en: "Dues and indulgences are two things." }
-          - text: { de: "Dass er die Bibel vorlesen darf", en: "That he may read the Bible aloud" }
+          - text:
+              {
+                de: "Dass ihm Strafen für Sünden nach dem Tod erlassen werden",
+                en: "That punishments for sins after death are remitted",
+              }
+            correct: true
+            info: { de: "So lehrte es die Kirche damals.", en: "That is what the Church taught then." }
+          - text: { de: "Dass er die Bibel laut vorlesen darf", en: "That he may read the Bible aloud" }
             correct: false
             info: { de: "Das erlaubte kein Ablass.", en: "No indulgence allowed that." }
         explanation:
           {
-            de: "Ein Ablass sollte Strafen für Sünden verkürzen.",
-            en: "An indulgence was meant to shorten punishments for sins.",
+            de: "Ein Ablass sollte Strafen für Sünden erlassen.",
+            en: "An indulgence was meant to remit punishments for sins.",
           }
       - type: multiple-choice
         id: kritik-gruende
@@ -194,6 +225,13 @@ blocks:
             en: "Which abuses did people criticise around 1500? Choose all.",
           }
         options:
+          - text:
+              {
+                de: "Dass die Kirche Taufe und Abendmahl überhaupt feierte",
+                en: "That the Church celebrated baptism and communion at all",
+              }
+            correct: false
+            info: { de: "Daran zweifelten fast alle nicht.", en: "Almost nobody doubted that." }
           - text:
               {
                 de: "Geistliche, die Ämter kauften und sich kaum um ihre Gemeinde kümmerten",
@@ -208,13 +246,6 @@ blocks:
               }
             correct: true
             info: { de: "Das löste Luthers Thesen aus.", en: "This triggered Luther's theses." }
-          - text:
-              {
-                de: "Dass die Kirche Taufe und Abendmahl überhaupt feierte",
-                en: "That the Church celebrated baptism and communion at all",
-              }
-            correct: false
-            info: { de: "Daran zweifelten fast alle nicht.", en: "Almost nobody doubted that." }
           - text: { de: "Dass die Bibel nur auf Latein zu lesen war", en: "That the Bible could only be read in Latin" }
             correct: true
             info:
@@ -228,20 +259,20 @@ blocks:
         id: kritik-sicht
         text:
           {
-            de: "Wer kritisiert was? Ordne die Sicht dem Menschen zu.",
-            en: "Who criticises what? Match the view with the person.",
+            de: "Wer könnte das sagen? Ordne jeden Satz einem Menschen zu.",
+            en: "Who could say this? Match each sentence with a person.",
           }
         pairs:
           - left:
               {
-                de: "Ich zahle jedes Jahr Abgaben und verstehe die lateinische Messe nicht.",
-                en: "I pay dues every year and do not understand the Latin Mass.",
+                de: "Ich zahle jedes Jahr Abgaben und verstehe den lateinischen Gottesdienst nicht.",
+                en: "I pay dues every year and do not understand the Latin church service.",
               }
             right: { de: "Hans, Bauer", en: "Hans, farmer" }
           - left:
               {
-                de: "Ich frage die Gelehrten, ob der Ablass zum Evangelium passt.",
-                en: "I ask the scholars whether indulgences fit the gospel.",
+                de: "Ich frage die Gelehrten, ob der Ablass zur Botschaft der Bibel passt.",
+                en: "I ask the scholars whether indulgences fit the message of the Bible.",
               }
             right: { de: "Luther, Professor", en: "Luther, professor" }
           - left:

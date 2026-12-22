@@ -6,6 +6,11 @@ description:
   de: Was der Dreißigjährige Krieg für die Menschen bedeutete, zum Beispiel Hunger, Seuchen und Zerstörung.
   en: What the Thirty Years' War meant for people, for example hunger, disease and destruction.
 competencies: [folgen-des-dreissigjaehrigen-krieges]
+scope:
+  de: |
+    Die Seite beschreibt, was der Dreißigjährige Krieg für die Menschen bedeutete. Die Heere bestanden aus Söldnern, also bezahlten Kämpfern. Sie waren groß und hatten keine feste Versorgung, deshalb nahmen sie Essen, Vieh und Geld aus den Dörfern. Wer nichts gab, wurde oft misshandelt. Äcker blieben unbestellt, die Ernte fiel aus, Hunger folgte. Soldaten und Flüchtende trugen Seuchen wie die Pest weiter. Städte wurden erobert und geplündert, Magdeburg brannte 1631 fast ganz nieder. Viele Dörfer wurden aufgegeben. Insgesamt starb etwa ein Drittel der Menschen im Reich, das ist ein Durchschnitt: Wo Heere oft durchzogen, starben mehr, abgelegene Gegenden blieben oft verschont. Besonders hohe Verluste hatten Mecklenburg, die Pfalz, Württemberg, Sachsen und Brandenburg. 1630 bis 1632 zog das schwedische Heer von der Ostsee bis nach Bayern. Grimmelshausens Roman Simplicissimus von 1668 erzählt nach eigener Erfahrung als junger Soldat, die Handlung ist aber erfunden. Jacques Callot zeigte 1633 die Gewalt des Krieges als Anklage.
+  en: |
+    The page describes what the Thirty Years' War meant for people. The armies consisted of mercenaries, paid fighters. They were large and had no fixed supplies, so they took food, cattle and money from the villages. Whoever gave nothing was often mistreated. Fields lay unploughed, the harvest failed, hunger followed. Soldiers and refugees spread diseases like the plague. Towns were conquered and plundered, Magdeburg burned down almost completely in 1631. Many villages were abandoned. Altogether about a third of the people in the Empire died, which is an average: where armies passed through often, more died, while remote areas were often spared. Mecklenburg, the Palatinate, Württemberg, Saxony and Brandenburg had especially heavy losses. In 1630 to 1632 the Swedish army moved from the Baltic to Bavaria. Grimmelshausen's novel Simplicissimus of 1668 draws on his own experience as a young soldier, but the plot is invented. In 1633 Jacques Callot showed the violence of the war as an indictment.
 blocks:
   - type: section
     id: einstieg
@@ -18,15 +23,19 @@ blocks:
           de: |
             **Leitfrage: Was bedeutete der Krieg für die Menschen?**
 
-            Nach dieser Seite kannst du beschreiben, was der Krieg für die Menschen bedeutete. Du kennst die Ursachen des Krieges von der Seite davor.
+            Nach dieser Seite kannst du beschreiben, was der Krieg für die Menschen bedeutete. Die Ursachen des Krieges kennst du schon von der Seite davor.
 
-            Hans ist längst gestorben. Seine erfundene Enkelin Anna lebt in einem Dorf in Thüringen. Sie sitzt 1634 im Keller, während Soldaten im Dorf sind. Die Soldaten sind Söldner, bezahlte Kämpfer. Sie nehmen, was sie brauchen. Die Karte zeigt, welche Gebiete der Krieg besonders traf.
+            Peter, der 1618 vom Fenstersturz hörte, hat eine Tochter. Auch diese Anna ist erfunden. Sie lebt in einem Dorf in Thüringen. 1634 versteckt sie sich im Keller, weil Soldaten im Dorf sind. Es sind Söldner, also Kämpfer, die für Geld in den Krieg ziehen. Was sie zum Leben brauchen, nehmen sie den Dorfbewohnern weg.
+
+            Die Karte beantwortet zwei Fragen: Wo zog das schwedische Heer entlang? Und welche Gebiete verloren besonders viele Menschen?
           en: |
             **Key question: What did the war mean for people?**
 
-            After this page you can describe what the war meant for people. You know the causes of the war from the page before.
+            After this page you can describe what the war meant for people. You already know the causes of the war from the page before.
 
-            Hans died long ago. His invented granddaughter Anna lives in a village in Thuringia. In 1634 she sits in the cellar while soldiers are in the village. The soldiers are mercenaries, paid fighters. They take what they need. The map shows which areas the war hit especially hard.
+            Peter, who heard of the defenestration in 1618, has a daughter. This Anna is invented too. She lives in a village in Thuringia. In 1634 she hides in the cellar because soldiers are in the village. They are mercenaries, fighters who go to war for money. What they need to live on, they take from the villagers.
+
+            The map answers two questions: Where did the Swedish army march? And which areas lost especially many people?
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -84,6 +93,12 @@ blocks:
       de: Eine Stimme aus der Zeit
       en: A voice from the time
     blocks:
+      - type: text
+        text:
+          de: |
+            Wie erlebten Menschen diese Gewalt? Davon erzählen ein Roman und ein Bild aus der Zeit.
+          en: |
+            How did people experience this violence? A novel and a picture from that time tell of it.
       - type: quote
         text:
           de: "Die Soldaten banden dem Knecht die Hände, steckten ihm ein Holz in den Mund und gossen ihm Jauche (flüssigen Mist) hinein, damit er sagt, wo sein Geld versteckt sei."
@@ -105,12 +120,18 @@ blocks:
           }
         caption:
           {
-            de: "Jacques Callot, „Die Plünderung“, 1633: Callot zeigte die Gewalt des Krieges als Anklage. Im Hintergrund siehst du eine kleine Folterszene.",
-            en: "Jacques Callot, 'The Pillage', 1633: Callot showed the violence of the war as an indictment. In the background you can see a small scene of torture.",
+            de: "Jacques Callot, „Die Plünderung“, 1633: Callot wollte die Gewalt des Krieges anklagen. Im Hintergrund siehst du, wie ein Mensch gefoltert wird.",
+            en: "Jacques Callot, 'The Pillage', 1633: Callot wanted to denounce the violence of the war. In the background you can see a person being tortured.",
           }
         author: "Jacques Callot (Exemplar des Rijksmuseum)"
         source: "https://commons.wikimedia.org/wiki/File:Pillaging_from_The_Miseries_and_Misfortunes_of_War_by_Jacques_Callot.jpg"
         licence: gemeinfrei
+      - type: text
+        text:
+          de: |
+            Wie zuverlässig ist die Szene aus dem Roman? Das Quellenkärtchen hilft dir, das zu prüfen.
+          en: |
+            How reliable is the scene from the novel? The source card helps you to check this.
       - type: table
         caption:
           de: Quellenkärtchen zum Simplicissimus
@@ -147,13 +168,21 @@ blocks:
       - type: text
         text:
           de: |
-            Die Heere waren groß und ohne feste Versorgung. Sie nahmen sich Essen, Vieh und Geld von den Dörfern. Wer nichts gab, wurde oft misshandelt. Äcker blieben unbestellt, die Ernte fiel aus. So kam der Hunger. Seuchen wie die Pest breiteten sich aus, weil Soldaten und Flüchtende sie weitertrugen.
+            **Warum die Dörfer litten.** Die Heere waren groß, aber niemand versorgte sie zuverlässig. Die Söldner wollten überleben und Beute machen. Deshalb nahmen sie den Dörfern Essen, Vieh und Geld weg. Viele Bauern versteckten, was sie hatten, denn sie brauchten es zum Leben. Wer nichts hergab, wurde oft misshandelt.
 
-            Städte wurden erobert und geplündert. Magdeburg brannte 1631 fast ganz nieder, Tausende Menschen starben. Viele Dörfer wurden aufgegeben. Insgesamt starb im Reich etwa ein Drittel der Menschen, in manchen Gebieten viel mehr, in anderen weniger. Es dauerte Jahrzehnte, bis das Land sich erholte.
+            **Hunger und Seuchen.** Weil Vieh und Vorräte fehlten und viele Menschen fliehen mussten, blieben Äcker unbestellt. Die Ernte fiel aus, und so kam der Hunger. Außerdem trugen Soldaten und Flüchtende Seuchen wie die Pest weiter.
+
+            **Zerstörung.** Auch Städte wurden erobert und geplündert. Magdeburg brannte 1631 fast ganz nieder, Tausende Menschen starben. Viele Dörfer wurden aufgegeben.
+
+            **Die Folgen.** Insgesamt starb im Reich etwa ein Drittel der Menschen. Das ist ein Durchschnitt: In manchen Gebieten waren es viel mehr, in anderen weniger. Es dauerte Jahrzehnte, bis sich das Land erholte.
           en: |
-            The armies were large and had no fixed supplies. They took food, cattle and money from the villages. Whoever gave nothing was often mistreated. Fields lay unploughed, the harvest failed. So hunger came. Diseases like the plague spread because soldiers and refugees carried them on.
+            **Why the villages suffered.** The armies were large, but nobody supplied them reliably. The mercenaries wanted to survive and to get booty. So they took food, cattle and money from the villages. Many farmers hid what they had because they needed it to live. Whoever handed over nothing was often mistreated.
 
-            Towns were conquered and plundered. Magdeburg burned down almost completely in 1631, thousands of people died. Many villages were abandoned. Altogether about a third of the people in the Empire died, in some areas far more, in others fewer. It took decades for the land to recover.
+            **Hunger and disease.** Because cattle and supplies were missing and many people had to flee, fields lay unploughed. The harvest failed, and so hunger came. Soldiers and refugees also spread diseases like the plague.
+
+            **Destruction.** Towns, too, were conquered and plundered. Magdeburg burned down almost completely in 1631, thousands of people died. Many villages were abandoned.
+
+            **The effects.** Altogether about a third of the people in the Empire died. That is an average: in some areas it was far more, in others fewer. It took decades for the land to recover.
   - type: section
     id: uebung
     title:
@@ -162,41 +191,36 @@ blocks:
     blocks:
       - type: single-choice
         id: folgen-kette
-        text:
-          {
-            de: "Warum traf der Krieg die Dörfer so hart, obwohl Schlachten meist weit weg waren?",
-            en: "Why did the war hit the villages so hard although battles were mostly far away?",
-          }
+        text: { de: "Warum traf der Krieg die Dörfer so hart?", en: "Why did the war hit the villages so hard?" }
         options:
           - text:
               {
-                de: "Die Heere versorgten sich bei den Bauern und nahmen Vieh und Vorräte.",
-                en: "The armies supplied themselves from the farmers and took cattle and supplies.",
-              }
-            correct: true
-            info: { de: "Daraus folgten Hunger und Not.", en: "Hunger and hardship followed." }
-          - text:
-              {
-                de: "Die Dörfer mussten selbst Soldaten für den Kaiser stellen.",
-                en: "The villages had to supply soldiers for the emperor themselves.",
+                de: "Die Dörfer mussten selbst alle Soldaten für den Kaiser stellen.",
+                en: "The villages had to supply all the soldiers for the emperor.",
               }
             correct: false
-            info:
-              { de: "Das war nicht der Hauptgrund für die Not.", en: "That was not the main reason for the hardship." }
+            info: { de: "Das war nicht der Grund für die Not.", en: "That was not the reason for the hardship." }
           - text:
               {
-                de: "Der Kaiser zerstörte Dörfer, die ihm nicht gehorchten.",
-                en: "The emperor destroyed villages that did not obey him.",
+                de: "Der Kaiser ließ jedes Dorf zerstören, das ihm nicht gehorchte.",
+                en: "The emperor had every village destroyed that did not obey him.",
               }
             correct: false
             info: { de: "Das war nicht die Regel.", en: "That was not the rule." }
           - text:
               {
-                de: "Die Bauern verließen freiwillig ihre Äcker für den Krieg.",
-                en: "The farmers left their fields voluntarily for the war.",
+                de: "Die Bauern verließen gern ihre Äcker, um in den Krieg zu ziehen.",
+                en: "The farmers were glad to leave their fields and go to war.",
               }
             correct: false
-            info: { de: "Die Not zwang sie dazu, nicht der Wunsch.", en: "Hardship forced them, not wishes." }
+            info: { de: "Wenn sie gingen, dann aus Not.", en: "When they left, it was out of hardship." }
+          - text:
+              {
+                de: "Die Heere versorgten sich bei den Bauern und nahmen ihnen alles.",
+                en: "The armies supplied themselves from the farmers and took everything.",
+              }
+            correct: true
+            info: { de: "Daraus folgten Hunger und Not.", en: "Hunger and hardship followed." }
         explanation:
           {
             de: "Das Heer lebte vom Land, also traf es die Dörfer.",
@@ -212,34 +236,37 @@ blocks:
         options:
           - text:
               {
-                de: "Er schrieb nach eigener Erfahrung, aber als Roman mit erfundener Handlung.",
-                en: "He wrote from experience, but as a novel with an invented plot.",
-              }
-            correct: true
-            info:
-              {
-                de: "Das Kärtchen nennt es Tradition: absichtlich geschrieben.",
-                en: "The card calls it intentional: written on purpose.",
-              }
-          - text:
-              {
-                de: "Er war als Kind im Krieg und erinnert sich an nichts mehr.",
-                en: "He was a child in the war and remembers nothing.",
+                de: "Er war im Krieg ein kleines Kind und erinnerte sich an nichts davon.",
+                en: "He was a small child in the war and remembered nothing of it.",
               }
             correct: false
             info: { de: "Er war als junger Mann Soldat.", en: "He was a soldier as a young man." }
           - text:
-              { de: "Er schrieb während des Krieges für den Kaiser.", en: "He wrote during the war for the emperor." }
+              {
+                de: "Er schrieb die Szene während des Krieges im Auftrag des Kaisers auf.",
+                en: "He wrote the scene down during the war for the emperor.",
+              }
             correct: false
             info:
               {
-                de: "Sein Roman erschien 20 Jahre nach dem Krieg.",
+                de: "Sein Roman erschien zwanzig Jahre nach dem Krieg.",
                 en: "His novel appeared twenty years after the war.",
               }
           - text:
               {
-                de: "Er schrieb die Szene aus Büchern anderer ab.",
-                en: "He copied the scene from other people's books.",
+                de: "Er kannte den Krieg selbst, schrieb aber einen erfundenen Roman.",
+                en: "He knew the war himself, but he wrote an invented novel.",
+              }
+            correct: true
+            info:
+              {
+                de: "Das Kärtchen nennt es Tradition: absichtlich für Leser geschrieben.",
+                en: "The card calls it intentional: written on purpose for readers.",
+              }
+          - text:
+              {
+                de: "Er schrieb die ganze Szene aus den Büchern anderer Leute ab.",
+                en: "He copied the whole scene from other people's books.",
               }
             correct: false
             info: { de: "Das sagt das Kärtchen nicht.", en: "The card does not say that." }
@@ -262,20 +289,28 @@ blocks:
                 en: "Armies passed through there often and stayed long.",
               }
             correct: true
-            info: { de: "Auf der Karte siehst du die Zugwege.", en: "On the map you see the routes." }
-          - text: { de: "Hunger und Seuchen folgten den Plünderungen.", en: "Hunger and disease followed the plunder." }
-            correct: true
-            info: { de: "Beides kam zusammen.", en: "Both came together." }
-          - text: { de: "Abgelegene Gegenden blieben oft verschont.", en: "Remote areas were often spared." }
-            correct: true
-            info: { de: "Auch das erklärt die Unterschiede.", en: "That also explains the differences." }
+            info:
+              {
+                de: "Auf der Karte siehst du zum Beispiel den Weg der Schweden.",
+                en: "On the map you can see the Swedes' route, for example.",
+              }
           - text: { de: "In allen Gebieten starb genau ein Drittel.", en: "In all areas exactly a third died." }
             correct: false
             info: { de: "Ein Drittel ist nur ein Durchschnitt.", en: "A third is only an average." }
+          - text:
+              {
+                de: "Wo geplündert wurde, folgten Hunger und Seuchen.",
+                en: "Where there was plunder, hunger and disease followed.",
+              }
+            correct: true
+            info: { de: "Sie kosteten viele Menschen das Leben.", en: "They cost many people their lives." }
+          - text: { de: "Abgelegene Gegenden blieben oft verschont.", en: "Remote areas were often spared." }
+            correct: true
+            info: { de: "Auch das erklärt die Unterschiede.", en: "That also explains the differences." }
         explanation:
           {
-            de: "Die Zahl ist ein Durchschnitt: Wege der Heere, Hunger und Seuchen machten den Unterschied.",
-            en: "The figure is an average: routes of armies, hunger and disease made the difference.",
+            de: "„Ein Drittel“ ist ein Durchschnitt. Die Unterschiede entstanden durch die Wege der Heere, durch Hunger und Seuchen.",
+            en: "'A third' is an average. The differences came from the routes of the armies, from hunger and disease.",
           }
       - type: ordering
         id: weg-zum-hunger
@@ -293,6 +328,6 @@ blocks:
             }
         explanation:
           {
-            de: "Aus der Gewalt wurde Hunger, aus dem Hunger Krankheit.",
-            en: "Violence became hunger, hunger became illness.",
+            de: "Auf die Gewalt folgte Hunger, auf den Hunger Krankheit.",
+            en: "Violence was followed by hunger, hunger by illness.",
           }

@@ -3,9 +3,14 @@ title:
   de: Das brauchst du hier
   en: What you need here
 description:
-  de: Der Zeitstrahl und eine Sache, die du für Krieg und Angst schon können solltest.
-  en: The timeline and one thing you should already know for war and fear.
+  de: Der Zeitstrahl und eine Sache, die du für das Kapitel „Krieg und Angst“ schon können solltest.
+  en: The timeline and one thing you should already know for the chapter 'War and fear'.
 recap: geschichte/pest
+scope:
+  de: |
+    Diese Seite wiederholt, was für das Kapitel „Krieg und Angst“ nötig ist. Der Zeitstrahl zeigt den Dreißigjährigen Krieg von 1618 bis 1648 in der Neuzeit, nach Rom, Frankenreich und Neuen Welten. Die Leitfrage des Kapitels heißt: Wie wurde aus einem Streit um den Glauben ein Krieg, und wie führt Angst zu Verfolgung? Aus der Zeit der Pest im 14. Jahrhundert kennt man Sündenböcke: Menschen, denen andere die Schuld an einem Unglück gaben, obwohl sie nichts dafür konnten. Oft traf es Minderheiten.
+  en: |
+    This page revises what you need for the chapter 'War and fear'. The timeline shows the Thirty Years' War from 1618 to 1648 in modern times, after Rome, the Frankish Empire and the new worlds. The key question of the chapter is: How did a dispute about faith become a war, and how does fear lead to persecution? From the time of the plague in the 14th century we know scapegoats: people whom others blamed for a misfortune although they could not help it. It often hit minorities.
 blocks:
   - type: section
     id: einstieg
@@ -13,6 +18,12 @@ blocks:
       de: Wo wir in der Zeit sind
       en: Where we are in time
     blocks:
+      - type: text
+        text:
+          de: |
+            Wann spielt dieses Kapitel? Der Zeitstrahl zeigt, wo der Dreißigjährige Krieg in der Geschichte liegt.
+          en: |
+            When does this chapter take place? The timeline shows where the Thirty Years' War lies in history.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -25,6 +36,7 @@ blocks:
           texte:
             massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: big timeline" }
             kaestchen: { de: "", en: "" }
+            ausschnitt: { de: "Ausschnitt", en: "Close-up" }
             satz:
               {
                 de: "Zeitstrahl: Der Dreißigjährige Krieg von 1618 bis 1648, in der Neuzeit, nach Rom, Frankenreich und Neuen Welten.",
@@ -48,37 +60,33 @@ blocks:
           de: |
             **Leitfrage dieses Kapitels: Wie wurde aus einem Streit um den Glauben ein Krieg, und wie führt Angst zu Verfolgung?**
 
-            Kannst du das schon?
+            Kannst du das schon? Du brauchst es, wenn es im Kapitel um Verfolgung geht.
 
-            - **Pest im 14. Jahrhundert:** Ich kann erklären, wie die Pest im 14. Jahrhundert die Menschen in Europa traf und warum sie Sündenböcke suchten.
+            - **Pest im 14. Jahrhundert:** Ich kann erklären, wie die Pest die Menschen in Europa traf und warum sie Sündenböcke suchten.
           en: |
             **Key question of this chapter: How did a dispute about faith become a war, and how does fear lead to persecution?**
 
-            Can you do this already?
+            Can you do this already? You will need it when the chapter deals with persecution.
 
-            - **The Black Death:** I can explain how the Black Death in the 14th century hit people in Europe and why they looked for scapegoats.
+            - **The Black Death in the 14th century:** I can explain how the plague hit people in Europe and why they looked for scapegoats.
       - type: self-test
         question:
           de: "Was ist ein Sündenbock?"
           en: "What is a scapegoat?"
         options:
-          - text:
-              {
-                de: "Jemand, dem man die Schuld für ein Unglück gibt, obwohl er nichts dafür kann",
-                en: "Someone who is blamed for a misfortune although he is not to blame",
-              }
-            correct: true
-            info:
-              {
-                de: "So wurden bei der Pest oft Minderheiten beschuldigt.",
-                en: "That is how minorities were often accused during the plague.",
-              }
-          - text: { de: "Ein Tier, das man opfert", en: "An animal that is sacrificed" }
+          - text: { de: "Ein Tier, das man Gott als Opfer bringt", en: "An animal that is sacrificed to God" }
             correct: false
             info:
               {
-                de: "Das Wort kommt daher, bedeutet heute aber etwas anderes.",
-                en: "The word comes from that, but means something else today.",
+                de: "Daher kommt das Wort. Heute meint man damit aber Menschen.",
+                en: "That is where the word comes from. Today, though, it means people.",
+              }
+          - text: { de: "Jemand, der zu Unrecht die Schuld bekommt", en: "Someone who is wrongly given the blame" }
+            correct: true
+            info:
+              {
+                de: "Bei der Pest beschuldigte man so oft Minderheiten.",
+                en: "During the plague minorities were often accused in this way.",
               }
         right: { de: "Genau.", en: "Right." }
         wrong: { de: "Nicht ganz. Lies die Antwort genau.", en: "Not quite. Read the answer again." }

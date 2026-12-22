@@ -6,6 +6,11 @@ description:
   de: Der Zeitstrahl und zwei Dinge, die du für die Reformation schon können solltest.
   en: The timeline and two things you should already know for the Reformation.
 recap: [geschichte/glaube-im-mittelalter, geschichte/buchdruck]
+scope:
+  de: |
+    Diese Seite wiederholt, was du für das Kapitel brauchst. Die Reformation liegt zwischen 1517 und 1555, in der Neuzeit. Im Mittelalter bestimmten christlicher Glaube und Kirche das Leben der Menschen. Nur wenige konnten lesen. Die Bibel war teuer und auf Latein geschrieben, deshalb lasen meist nur Geistliche daraus vor. Gutenbergs Buchdruck machte es möglich, Wissen und Meinungen schnell zu verbreiten. Die Leitfrage des Kapitels lautet: Wollte Luther die Kirche spalten?
+  en: |
+    This page revises what you need for the chapter. The Reformation lies between 1517 and 1555, in modern times. In the Middle Ages the Christian faith and the Church shaped people's lives. Only few could read. The Bible was expensive and written in Latin, so mostly only clergy read from it. Gutenberg's printing press made it possible to spread knowledge and opinions quickly. The key question of the chapter is: Did Luther want to split the Church?
 blocks:
   - type: section
     id: einstieg
@@ -13,6 +18,12 @@ blocks:
       de: Wo wir in der Zeit sind
       en: Where we are in time
     blocks:
+      - type: text
+        text:
+          de: |
+            Wann war die **Reformation**, also die Zeit, in der Menschen die Kirche erneuern wollten? Der Zeitstrahl zeigt es dir.
+          en: |
+            When was the **Reformation**, the time when people wanted to renew the Church? The timeline shows you.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -39,6 +50,9 @@ blocks:
             heute: { de: "heute", en: "today" }
             vChr: { de: "v. Chr.", en: "BC" }
             ereignisse: { de: "Eingetragen:", en: "Marked:" }
+            ausschnitt:
+              de: "Ausschnitt"
+              en: "Close-up"
             davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
         nojs:
           de: "Zeitstrahl: Die Reformation von 1517 bis 1555, in der Neuzeit, nach Rom, Frankenreich und Neuen Welten."
@@ -48,17 +62,21 @@ blocks:
           de: |
             **Leitfrage dieses Kapitels: Wollte Luther die Kirche spalten?**
 
-            Kannst du das schon?
+            Martin Luther war ein Mönch. Er kritisierte die Kirche, und am Ende gab es mehrere Kirchen nebeneinander. Ob er das wollte, prüfst du in diesem Kapitel.
+
+            Damit du Luther verstehst, brauchst du zwei Dinge. Kannst du sie schon?
 
             - **Glaube und Kirche im Mittelalter:** Ich kann erklären, welche Rolle der christliche Glaube und die Kirche im Leben der Menschen im Mittelalter spielten.
-            - **Gutenbergs Buchdruck:** Ich kann erklären, wie Gutenbergs Buchdruck die Verbreitung von Wissen und Meinungen veränderte.
+            - **Gutenbergs Buchdruck:** Ich kann erklären, wie Gutenbergs Buchdruck dafür sorgte, dass sich Wissen und Meinungen anders verbreiteten.
           en: |
             **Key question of this chapter: Did Luther want to split the Church?**
 
-            Can you do this already?
+            Martin Luther was a monk. He criticised the Church, and in the end there were several churches side by side. In this chapter you examine whether he wanted that.
+
+            To understand Luther you need two things. Can you do them already?
 
             - **Medieval faith and church:** I can explain what role the Christian faith and the Church played in the lives of people in the Middle Ages.
-            - **Gutenberg's printing press:** I can explain how Gutenberg's printing press changed the spread of knowledge and opinions.
+            - **Gutenberg's printing press:** I can explain how Gutenberg's printing press changed the way knowledge and opinions spread.
       - type: self-test
         question:
           de: "Wer hielt im Mittelalter die Bibel in der Hand und las sie vor?"
@@ -66,17 +84,17 @@ blocks:
         options:
           - text:
               {
-                de: "Meist nur Geistliche, denn nur wenige Menschen konnten lesen.",
-                en: "Mostly only clergy, because few people could read.",
-              }
-            correct: true
-            info: { de: "Die Bibel war teuer und lateinisch.", en: "The Bible was expensive and in Latin." }
-          - text:
-              {
                 de: "Jede Familie hatte eine eigene Bibel auf Deutsch.",
                 en: "Every family had its own Bible in German.",
               }
             correct: false
             info: { de: "Das änderte sich erst mit dem Buchdruck.", en: "That changed only with printing." }
+          - text:
+              {
+                de: "Meist nur Geistliche, denn nur wenige Menschen konnten lesen.",
+                en: "Mostly only clergy, because few people could read.",
+              }
+            correct: true
+            info: { de: "Die Bibel war teuer und lateinisch.", en: "The Bible was expensive and in Latin." }
         right: { de: "Genau. Das ändert sich in diesem Kapitel.", en: "Right. That changes in this chapter." }
         wrong: { de: "Nicht ganz. Lies die Antwort genau.", en: "Not quite. Read the answer again." }

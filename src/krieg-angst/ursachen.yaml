@@ -6,6 +6,11 @@ description:
   de: Die religiösen und politischen Ursachen des Dreißigjährigen Krieges.
   en: The religious and political causes of the Thirty Years' War.
 competencies: [dreissigjaehriger-krieg]
+scope:
+  de: |
+    Die Seite erklärt, wie aus einem Streit um den Glauben ein Krieg wurde. Der Religionsfriede von 1555 erlaubte den Landesherren, also den Fürsten der Gebiete, zwischen katholisch und lutherisch zu wählen. Die Reformierten, eine zweite protestantische Konfession aus der Schweiz, erkannte er nicht an. Trotzdem wurden die Pfalz und andere Gebiete reformiert. Katholische Fürsten wollten Gebiete zurückgewinnen. Aus Misstrauen entstanden zwei Bündnisse: die protestantische Union und die katholische Liga, angeführt von Bayern. Dazu kam die Macht: Die Habsburger, die die Kaiser stellten, wollten im Reich mehr Macht, die Fürsten wollten ihre Rechte behalten. Frankreich, Schweden und andere fürchteten oder nutzten die Macht der Habsburger. Der Anlass war der Prager Fenstersturz am 23. Mai 1618: Protestantische Adlige, die um ihren Glauben und ihre Rechte fürchteten, warfen zwei Statthalter des katholischen Kaisers und einen Schreiber aus einem Fenster der Burg. Alle überlebten. Der Fenstersturz war der Anlass des Krieges; die Ursachen, der Streit um Glaube und Macht, wirkten schon lange. 1619 wählten die böhmischen Adligen den reformierten Fürsten der Pfalz zum König. Der Kaiser siegte 1620 mit Hilfe der Liga bei Prag und griff dann die Pfalz an; später mischten sich andere Länder ein. Ein Flugblatt von 1618 ist eine Quelle mit einer Sicht und muss verglichen werden. Der Kupferstich von Merian von 1662 ist eine Darstellung.
+  en: |
+    The page explains how a dispute about faith became a war. The religious peace of 1555 allowed the rulers, the princes of the territories, to choose between Catholic and Lutheran. It did not recognise the Reformed, a second Protestant denomination from Switzerland. Nevertheless the Palatinate and other areas became Reformed. Catholic princes wanted to win areas back. Out of distrust two alliances arose: the Protestant Union and the Catholic League, led by Bavaria. Power came on top: the Habsburgs, who provided the emperors, wanted more power in the Empire, and the princes wanted to keep their rights. France, Sweden and others feared or used Habsburg power. The occasion was the defenestration of Prague on 23 May 1618: Protestant nobles who feared for their faith and their rights threw two governors of the Catholic emperor and a clerk out of a window of the castle. All survived. The defenestration was the occasion of the war; its causes, the dispute about faith and power, had been at work for a long time. In 1619 the Bohemian nobles chose the Reformed prince of the Palatinate as king. In 1620 the emperor won near Prague with the help of the League and then attacked the Palatinate; later other countries got involved. A flysheet of 1618 is a source with a point of view and must be compared. The engraving by Merian of 1662 is an account.
 blocks:
   - type: section
     id: einstieg
@@ -18,15 +23,19 @@ blocks:
           de: |
             **Leitfrage: Wie wurde aus einem Streit um den Glauben ein Krieg?**
 
-            Nach dieser Seite kannst du erklären, welche religiösen und politischen Ursachen den Dreißigjährigen Krieg auslösten. Du kennst den Religionsfrieden von 1555.
+            Nach dieser Seite kannst du erklären, welche religiösen und politischen Ursachen der Dreißigjährige Krieg hatte. Du kennst schon den Religionsfrieden von 1555.
 
-            Am 23. Mai 1618 werfen protestantische Adlige in Prag zwei Statthalter des katholischen Kaisers und einen Schreiber aus dem Fenster der Burg. Alle drei überleben. Der Streit ist nun offen. Peter, ein erfundener Bauer aus Thüringen und Sohn von Hans, hört die Nachricht Wochen später. Er ahnt nicht, wie lange es dauern wird.
+            Am 23. Mai 1618 werfen protestantische Adlige in Prag, der Hauptstadt von Böhmen, zwei Statthalter des katholischen Kaisers und einen Schreiber aus einem Fenster der Burg. Statthalter regieren ein Land im Auftrag des Herrschers. Die Adligen fürchten um ihren Glauben und ihre Rechte. Alle drei Männer überleben den Sturz. Doch nun ist der Streit offen.
+
+            Peter, ein erfundener Bauer aus Thüringen und ein Nachfahre von Hans, hört die Nachricht Wochen später. Er ahnt nicht, wie lange der Krieg dauern wird.
           en: |
             **Key question: How did a dispute about faith become a war?**
 
-            After this page you can explain which religious and political causes triggered the Thirty Years' War. You know the religious peace of 1555.
+            After this page you can explain which religious and political causes the Thirty Years' War had. You already know the religious peace of 1555.
 
-            On 23 May 1618 Protestant nobles in Prague throw two governors of the Catholic emperor and a clerk out of a window of the castle. All three survive. The dispute is now open. Peter, an invented farmer from Thuringia and son of Hans, hears the news weeks later. He does not guess how long it will last.
+            On 23 May 1618 Protestant nobles in Prague, the capital of Bohemia, throw two governors of the Catholic emperor and a clerk out of a window of the castle. Governors rule a land on behalf of the sovereign. The nobles fear for their faith and their rights. All three men survive the fall. But now the dispute is open.
+
+            Peter, an invented farmer from Thuringia and a descendant of Hans, hears the news weeks later. He does not guess how long the war will last.
   - type: section
     id: erklaerung
     title:
@@ -36,13 +45,31 @@ blocks:
       - type: text
         text:
           de: |
-            Der Friede von 1555 hielt, aber er hatte Lücken. Die reformierte Richtung war nicht anerkannt, doch die Pfalz und andere Gebiete wurden reformiert. Katholische Fürsten wollten Gebiete zurückgewinnen. Bis 1618 gab es deshalb zwei Bündnisse: die protestantische **Union** und die katholische **Liga**.
+            **Lücken im Frieden.** Der Religionsfriede von 1555 erlaubte jedem Landesherrn, also dem Fürsten eines Gebiets, zwischen katholisch und lutherisch zu wählen. Er hielt lange, aber er hatte Lücken. Die Reformierten, eine zweite protestantische Konfession aus der Schweiz, erkannte er nicht an. Trotzdem wurden die Pfalz und andere Gebiete reformiert.
 
-            Dazu kam Politik. Die Habsburger, die Kaiser, wollten im Reich mehr Macht. Fürsten wollten ihre Rechte behalten. Frankreich, Schweden und andere fürchteten oder nutzten die Macht der Habsburger. So wurde ein Streit in Böhmen zu einem Krieg, der das ganze Reich erfasste.
+            **Zwei Lager.** Katholische Fürsten wollten verlorene Gebiete zurückgewinnen. Die protestantischen Fürsten wollten ihren Glauben schützen. Weil beide Seiten einander misstrauten, schlossen sie bis 1618 zwei Bündnisse: die protestantische **Union** und die katholische **Liga**.
+
+            **Streit um die Macht.** Dazu kam die Politik. Die Kaiser stammten aus der Familie der Habsburger und wollten im Reich mehr Macht. Die Fürsten aber wollten ihre Rechte behalten. Auch andere Länder mischten sich ein. Frankreich war selbst katholisch. Trotzdem stellte es sich gegen den Kaiser, weil es die Macht der Habsburger fürchtete. Schweden wollte den Protestanten helfen und seine eigene Macht vergrößern.
+
+            **Anlass und Ursachen.** Der Fenstersturz war der **Anlass**: das Ereignis, das den Krieg auslöste. Die **Ursachen**, also die tieferen Gründe, wirkten schon lange: der Streit um den Glauben und um die Macht.
+
+            **Vom Streit zum Krieg.** In Böhmen herrschten die Habsburger. Die böhmischen Adligen wählten 1619 trotzdem einen eigenen König: den reformierten Fürsten der Pfalz. Der Kaiser wollte Böhmen zurück. Die Liga half ihm, und 1620 siegten sie bei Prag. Danach griffen sie auch die Pfalz an, und später mischten sich andere Länder ein. So wurde ein Krieg im ganzen Reich daraus.
           en: |
-            The peace of 1555 held, but it had gaps. The Reformed branch was not recognised, yet the Palatinate and other areas became Reformed. Catholic princes wanted to win areas back. By 1618 there were therefore two alliances: the Protestant **Union** and the Catholic **League**.
+            **Gaps in the peace.** The religious peace of 1555 allowed every ruler, the prince of a territory, to choose between Catholic and Lutheran. It held for a long time, but it had gaps. It did not recognise the Reformed, a second Protestant denomination from Switzerland. Nevertheless the Palatinate and other areas became Reformed.
 
-            Politics came on top. The Habsburgs, the emperors, wanted more power in the Empire. Princes wanted to keep their rights. France, Sweden and others feared or used Habsburg power. So a dispute in Bohemia became a war that gripped the whole Empire.
+            **Two camps.** Catholic princes wanted to win back lost areas. The Protestant princes wanted to protect their faith. Because the two sides distrusted each other, by 1618 they had formed two alliances: the Protestant **Union** and the Catholic **League**.
+
+            **A struggle for power.** Politics came on top. The emperors came from the Habsburg family and wanted more power in the Empire. But the princes wanted to keep their rights. Other countries got involved too. France was Catholic itself. Still it opposed the emperor because it feared Habsburg power. Sweden wanted to help the Protestants and to increase its own power.
+
+            **Occasion and causes.** The defenestration was the **occasion**: the event that triggered the war. The **causes**, the deeper reasons, had been at work for a long time: the dispute about faith and about power.
+
+            **From dispute to war.** The Habsburgs ruled Bohemia. Nevertheless in 1619 the Bohemian nobles chose a king of their own: the Reformed prince of the Palatinate. The emperor wanted Bohemia back. The League helped him, and in 1620 they won near Prague. Then they attacked the Palatinate too, and later other countries got involved. So it became a war in the whole Empire.
+      - type: text
+        text:
+          de: |
+            Die Karte beantwortet die Frage: Welche Konfession galt 1555 in welchem Gebiet, und was hatte sich bis 1618 geändert?
+          en: |
+            The map answers the question: Which denomination applied in which area in 1555, and what had changed by 1618?
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -116,7 +143,7 @@ blocks:
       - type: definition
         term: { de: Liga, en: League }
         explanation:
-          de: Ein Bündnis katholischer Fürsten, 1609 gegründet.
+          de: Ein Bündnis katholischer Fürsten, gegründet 1609.
           en: An alliance of Catholic princes founded in 1609.
   - type: section
     id: quelle
@@ -127,9 +154,17 @@ blocks:
       - type: text
         text:
           de: |
-            **Darstellung** (Schulbuchtext, eigener Text): Der Prager Fenstersturz war die Tat einer Gruppe, die sich gegen den Kaiser stellte. Er gilt als Beginn des Krieges. Wir kennen den Ablauf aus Berichten, die Zeitgenossen schrieben.
+            Woher wissen wir, was in Prag geschah? Vor allem aus Berichten von Menschen, die damals lebten.
+
+            **Darstellung** (unser Text, später geschrieben): Beim Prager Fenstersturz stellte sich eine Gruppe mit Gewalt gegen den Kaiser. Deshalb gilt er als Beginn des Krieges.
+
+            Ein **Flugblatt** ist ein gedrucktes Blatt, das Nachrichten und Meinungen schnell verbreitete. Vergleiche das Flugblatt von 1618 mit einem Kupferstich, der viel später entstand. Ein Kupferstich ist ein Bild, das von einer Kupferplatte gedruckt wird.
           en: |
-            **Account** (textbook text, own text): The defenestration of Prague was the act of a group that opposed the emperor. It is seen as the beginning of the war. We know the course from reports that contemporaries wrote.
+            How do we know what happened in Prague? Above all from reports by people who lived at that time.
+
+            **Account** (our text, written later): At the defenestration of Prague a group used violence against the emperor. That is why it is seen as the beginning of the war.
+
+            A **flysheet** is a printed sheet that spread news and opinions quickly. Compare the flysheet of 1618 with an engraving made much later. An engraving is a picture printed from a copper plate.
       - type: figure
         image: images/prager-fenstersturz-flugblatt-1618.jpg
         alt:
@@ -139,8 +174,8 @@ blocks:
           }
         caption:
           {
-            de: "Flugblatt von 1618, „Wahrhafftige Zeitung aus Prag“: Es zeigt den Sturz aus dem Fenster und will berichten und deuten.",
-            en: "Flysheet of 1618, 'True Report from Prague': it shows the fall from the window and wants to report and interpret.",
+            de: "Flugblatt von 1618, „Wahrhafftige Zeitung aus Prag“: Es zeigt den Sturz aus dem Fenster. Es will davon berichten und ihn zugleich erklären. Das Bild zeigt nur zwei der drei Männer.",
+            en: "Flysheet of 1618, 'True Report from Prague': it shows the fall from the window. It wants to report it and explain it at the same time. The picture shows only two of the three men.",
           }
         author: "unbekannt"
         source: "https://commons.wikimedia.org/wiki/File:Prager_Fenstersturz_Wahrhafftige_Zeitung_aus_Prag.JPG"
@@ -160,6 +195,12 @@ blocks:
         author: "Matthäus Merian d. Ä."
         source: "https://commons.wikimedia.org/wiki/File:Prager.Fenstersturz.1618.jpg"
         licence: gemeinfrei
+      - type: text
+        text:
+          de: |
+            Das Quellenkärtchen prüft das Flugblatt: Wer hat es gemacht, für wen und warum?
+          en: |
+            The source card checks the flysheet: Who made it, for whom and why?
       - type: table
         caption:
           de: Quellenkärtchen zum Flugblatt von 1618
@@ -179,14 +220,20 @@ blocks:
           - - { de: "Wann?", en: "When?" }
             - { de: "Kurz nach dem 23. Mai 1618", en: "Soon after 23 May 1618" }
           - - { de: "Für wen?", en: "For whom?" }
-            - { de: "Für Leser, die die eigene Seite stützen sollten", en: "For readers who were to support one side" }
+            - {
+                de: "Für Leser, die man für die eigene Seite gewinnen wollte",
+                en: "For readers who were to be won over to one side",
+              }
           - - { de: "Warum?", en: "Why?" }
             - {
-                de: "Jede Seite wollte die Tat anders erklären.",
-                en: "Each side wanted to explain the deed differently.",
+                de: "Jede Seite wollte die Tat auf ihre Art erklären.",
+                en: "Each side wanted to explain the deed in its own way.",
               }
           - - { de: "Überrest oder Tradition?", en: "Unintentional or intentional?" }
-            - { de: "Tradition: Berichte wollen etwas erzählen.", en: "Intentional: Reports want to tell something." }
+            - {
+                de: "Tradition: Der Bericht wurde absichtlich für andere gemacht.",
+                en: "Intentional: The report was made on purpose for others.",
+              }
   - type: section
     id: uebung
     title:
@@ -203,8 +250,22 @@ blocks:
         options:
           - text:
               {
-                de: "Die Habsburger wollten im Reich mehr Macht, die Fürsten ihre Rechte behalten.",
-                en: "The Habsburgs wanted more power in the Empire, the princes wanted to keep their rights.",
+                de: "Protestantische Adlige warfen Statthalter aus einem Fenster der Burg.",
+                en: "Protestant nobles threw governors out of a window of the castle.",
+              }
+            correct: false
+            info: { de: "Das war der Anlass, der Funke.", en: "That was the occasion, the spark." }
+          - text:
+              {
+                de: "Ein Bote brachte die Nachricht vom Fenstersturz nach Wien.",
+                en: "A messenger brought the news of the fall to Vienna.",
+              }
+            correct: false
+            info: { de: "Das folgt erst auf den Anlass.", en: "That only follows the occasion." }
+          - text:
+              {
+                de: "Die Habsburger wollten mehr Macht, die Fürsten ihre Rechte behalten.",
+                en: "The Habsburgs wanted more power, the princes to keep their rights.",
               }
             correct: true
             info:
@@ -214,21 +275,15 @@ blocks:
               }
           - text:
               {
-                de: "Protestantische Adlige warfen Statthalter aus dem Fenster der Prager Burg.",
-                en: "Protestant nobles threw governors out of a window of Prague castle.",
+                de: "Der Kaiser rief nach dem Sturz die Fürsten zu einer Versammlung.",
+                en: "After the fall the emperor called the princes to an assembly.",
               }
             correct: false
-            info: { de: "Das war der Anlass, der Funke.", en: "That was the occasion, the spark." }
-          - text: { de: "Ein Bote brachte die Nachricht nach Wien.", en: "A messenger brought the news to Vienna." }
-            correct: false
-            info: { de: "Das ist eine Folge des Anlasses.", en: "That is a result of the occasion." }
-          - text:
+            info:
               {
-                de: "Der Kaiser rief die Fürsten zu einer Versammlung.",
-                en: "The emperor called the princes to an assembly.",
+                de: "Das wäre eine Reaktion, keine tiefere Ursache.",
+                en: "That would be a reaction, not a deeper cause.",
               }
-            correct: false
-            info: { de: "Das ist eine Reaktion, keine tiefere Ursache.", en: "That is a reaction, not a deeper cause." }
         explanation:
           {
             de: "Ursachen sind Gründe, die lange wirken. Der Anlass löst aus.",
@@ -238,24 +293,10 @@ blocks:
         id: luecken
         text:
           {
-            de: "Welche Lücken oder Spannungen des Religionsfriedens führten zum Krieg? Wähle alle.",
-            en: "Which gaps or tensions of the religious peace led to the war? Choose all.",
+            de: "Welche Lücken des Religionsfriedens und welche Spannungen führten zum Krieg? Wähle alle.",
+            en: "Which gaps in the religious peace and which tensions led to the war? Choose all.",
           }
         options:
-          - text:
-              {
-                de: "Die reformierte Richtung war nicht anerkannt, wuchs aber.",
-                en: "The Reformed branch was not recognised but grew.",
-              }
-            correct: true
-            info: { de: "Die Pfalz wurde reformiert.", en: "The Palatinate became Reformed." }
-          - text:
-              {
-                de: "Katholische Fürsten wollten Gebiete zurückgewinnen.",
-                en: "Catholic princes wanted to win areas back.",
-              }
-            correct: true
-            info: { de: "Das schuf Misstrauen und Bündnisse.", en: "That created distrust and alliances." }
           - text:
               {
                 de: "Die Fürsten durften die Konfession ihrer Untertanen nicht bestimmen.",
@@ -265,15 +306,30 @@ blocks:
             info: { de: "Das durften sie seit 1555.", en: "They could since 1555." }
           - text:
               {
-                de: "Union und Liga standen sich als Bündnisse gegenüber.",
-                en: "Union and League faced each other as alliances.",
+                de: "Die Reformierten waren nicht anerkannt, wurden aber mehr.",
+                en: "The Reformed were not recognised but grew in number.",
               }
             correct: true
-            info: { de: "Zwei Lager rüsteten.", en: "Two camps armed." }
+            info:
+              { de: "Zum Beispiel wurde die Pfalz reformiert.", en: "The Palatinate, for example, became Reformed." }
+          - text:
+              {
+                de: "Katholische Fürsten wollten Gebiete zurückgewinnen.",
+                en: "Catholic princes wanted to win areas back.",
+              }
+            correct: true
+            info: { de: "Das schuf Misstrauen.", en: "That created distrust." }
+          - text:
+              {
+                de: "Union und Liga standen sich als zwei Bündnisse gegenüber.",
+                en: "Union and League faced each other as two alliances.",
+              }
+            correct: true
+            info: { de: "Beide Lager machten sich zum Kampf bereit.", en: "Both camps got ready to fight." }
         explanation:
           {
-            de: "Der Friede hielt Streit zurück, löste ihn aber nicht.",
-            en: "The peace held back dispute but did not solve it.",
+            de: "Der Friede hielt den Streit zurück, löste ihn aber nicht.",
+            en: "The peace held the dispute back but did not solve it.",
           }
       - type: matching
         id: buendnisse
@@ -288,10 +344,15 @@ blocks:
           - left: { de: "Liga", en: "League" }
             right: { de: "katholische Fürsten, angeführt von Bayern", en: "Catholic princes, led by Bavaria" }
           - left: { de: "Habsburger", en: "Habsburgs" }
-            right: { de: "Kaiser, der mehr Macht im Reich wollte", en: "Emperor who wanted more power in the Empire" }
+            right:
+              {
+                de: "Familie der Kaiser, die mehr Macht im Reich wollte",
+                en: "Family of the emperors, who wanted more power in the Empire",
+              }
         distractors:
-          - { de: "Hanse", en: "Hanseatic League" }
-        explanation: { de: "Glaube und Macht liefen durch alle Lager.", en: "Faith and power ran through all camps." }
+          - { de: "Bauern, die weniger Abgaben zahlen wollten", en: "Farmers who wanted to pay lower dues" }
+        explanation:
+          { de: "In allen Lagern ging es um Glaube und Macht.", en: "All camps cared about faith and power." }
       - type: single-choice
         id: fenstersturz-quelle
         text:
@@ -302,21 +363,29 @@ blocks:
         options:
           - text:
               {
-                de: "Er zeigt die Sicht einer Seite und gehört verglichen.",
-                en: "It shows one side's view and must be compared.",
+                de: "Er zeigt die Sicht einer Seite, ich vergleiche ihn.",
+                en: "It shows one side's view, so I compare it.",
               }
             correct: true
-            info: { de: "Quellen haben eine Sicht.", en: "Sources have a view." }
+            info: { de: "Jede Quelle hat eine Sicht.", en: "Every source has a point of view." }
           - text:
               {
                 de: "Er ist sicher richtig, weil er damals entstand.",
-                en: "It is certainly right because it arose then.",
+                en: "It is certainly right because it was made then.",
               }
             correct: false
-            info: { de: "Auch Quellen wollen etwas.", en: "Sources also want something." }
-          - text: { de: "Er ist wertlos, weil er parteiisch ist.", en: "It is worthless because it is biased." }
+            info:
+              {
+                de: "Auch wer damals schrieb, verfolgte eine Absicht.",
+                en: "People writing then also had an intention.",
+              }
+          - text:
+              {
+                de: "Er ist wertlos, weil er nur eine Seite vertritt.",
+                en: "It is worthless because it takes one side only.",
+              }
             correct: false
-            info: { de: "Er zeigt die Sicht dieser Seite.", en: "It shows this side's view." }
+            info: { de: "Er zeigt, wie diese Seite dachte.", en: "It shows how this side thought." }
           - text:
               {
                 de: "Er ist eine Darstellung, weil er vom Kaiser spricht.",
@@ -330,6 +399,6 @@ blocks:
               }
         explanation:
           {
-            de: "Quellenkärtchen fragen nach Verfasser, Leser und Absicht.",
-            en: "Source cards ask about author, readers and intention.",
+            de: "Das Quellenkärtchen fragt deshalb nach Verfasser, Leser und Absicht.",
+            en: "That is why the source card asks about author, readers and intention.",
           }
