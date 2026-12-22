@@ -265,8 +265,8 @@ blocks:
         pairs:
           - left:
               {
-                de: "Ich zahle jedes Jahr Abgaben und verstehe den lateinischen Gottesdienst nicht.",
-                en: "I pay dues every year and do not understand the Latin church service.",
+                de: "Ich zahle jedes Jahr Abgaben und kann die lateinische Bibel nicht lesen.",
+                en: "I pay dues every year and cannot read the Latin Bible.",
               }
             right: { de: "Hans, Bauer", en: "Hans, farmer" }
           - left:
@@ -281,8 +281,6 @@ blocks:
                 en: "With indulgences I pay for St Peter's and my debts.",
               }
             right: { de: "Erzbischof Albrecht", en: "Archbishop Albrecht" }
-        distractors:
-          - { de: "Kaiser Karl", en: "Emperor Charles" }
         explanation:
           {
             de: "Jede Sicht hängt an dem, was die Person wollte: Alltag, Glaube oder Geld.",

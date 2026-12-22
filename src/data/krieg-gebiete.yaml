@@ -5,8 +5,8 @@
   kuerzel: "Sw"
   muster: 5
   pfad: "M493.1 180.7L454.2 221.0L448.2 226.7L463.1 256.9L413.3 303.5L382.9 285.6L432.0 329.4L445.1 337.6L440.8 352.6L426.5 343.4L373.7 294.4L409.9 288.1L454.1 247.7L437.7 231.5L447.4 208.2L486.9 167.3Z"
-  x: 462.6
-  y: 261.0
+  x: 436.0
+  y: 274.0
 - id: "verlust-mecklenburg"
   name: { "de": "Mecklenburg (hohe Verluste)", "en": "Mecklenburg (heavy losses)" }
   kuerzel: "Me"
@@ -15,7 +15,7 @@
   x: 448.8
   y: 185.6
 - id: "verlust-pfalz"
-  name: { "de": "Kurpfalz (hohe Verluste)", "en": "Electoral Palatinate (heavy losses)" }
+  name: { "de": "Pfalz (hohe Verluste)", "en": "Palatinate (heavy losses)" }
   kuerzel: "Pf"
   muster: 6
   pfad: "M372.4 316.1L372.4 292.9L390.0 292.9L392.0 310.3L382.2 319.0Z"

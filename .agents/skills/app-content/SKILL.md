@@ -21,7 +21,7 @@ Alle ids stehen auf der Lernlandkarte, Strang `geschichte/fruehe-neuzeit`.
 
 ## Content structure
 
-Jede Seite: Abschnitte `einstieg` (Leitfrage, Material), `erklaerung`, `quelle` (Quelle als `quote` oder `figure` mit Quellenkärtchen als `table`), `uebung` (mindestens vier Übungen von verschiedener Art). Kapitelanfang: `ZeitstrahlAnzeige`. Karten: `KarteAnzeige` mit Ständen. Letzte Seite jedes Kapitels endet mit einem Urteil (Leitfrage, begründete Antwort). Letzte Seite des Explainers: Gegenwartsbezug. Wiederholungsseiten (`start`) sind kurz, ohne neue Inhalte.
+Jede Seite: Abschnitte `einstieg` (Leitfrage, Material), `erklaerung`, `quelle` (Quelle als `quote` oder `figure` mit Quellenkärtchen als `table`), `uebung` (mindestens vier Übungen von verschiedener Art). Eine Übung zielt nur auf Fehler, die die Seite im sichtbaren Text erklärt hat (`scope` zählt nicht). Kapitelanfang: `ZeitstrahlAnzeige`. Karten: `KarteAnzeige`. Letzte Seite jedes Kapitels endet mit einem Urteil (Leitfrage, begründete Antwort). Letzte Seite des Explainers: Gegenwartsbezug. Wiederholungsseiten (`start`) sind kurz, ohne neue Inhalte.
 
 ## Terminology
 
@@ -34,6 +34,16 @@ Konfession, Flugblatt, Ablass, Landesherr, Reichstag, Religionsfriede. Figuren: 
 ## Figures
 
 `ZeitstrahlAnzeige` und `KarteAnzeige` (Kopien aus der Vorlage des Orchestrators, nur Anzeige). Grundkarte Europa `src/data/europa-grundkarte.yaml`, Gebiete in `src/data/konfessionen-gebiete.yaml` (grob, eigene Zeichnung). Bilder in `src/images/`, nur gemeinfrei oder frei lizenziert mit Nachweis.
+
+## Wiederkehrende Komponenten
+
+Eingeführt wird mit kleiner Szene (was man sieht, was man bedienen kann); spätere Seiten nennen nur die Aufgabe. Gezeigt wird nur, was die Seite braucht und erklärt.
+
+| Name | Einführung | Bedienung | Begriffe | Beschriftungen |
+|---|---|---|---|---|
+| Zeitstrahl (`ZeitstrahlAnzeige`) | `luther/start` | nur ablesen | Zeitstrahl, Epoche, Urgeschichte, Antike, Mittelalter, Neuzeit, ≈ | „Der ganze Zeitstrahl“; keine `frueher`-Marken |
+| Karte (`KarteAnzeige`) | `luther/ausbreitung` | Knöpfe wählen den Stand, Start beim frühesten; Karten mit nur einem Stand ohne Knöpfe | Stand, Konfession, gemischt, neu | `neuLegende` „neu“ / "new"; „Konfessionskarte des Reiches.“; Gebiete „Name (Konfession)“, kurz; Muster 1 katholisch, 2 lutherisch, 3 reformiert, 4 gemischt. Muster 5 und 6: Schweden und Frankreich, in der Kriegskarte Heereszug und Verluste. Nur Orte, die die Seite nennt. Stände nur für Vergleiche über die Zeit, sonst zwei Karten (sonst erscheint „neu“ zu Unrecht) |
+| Quellenkärtchen (`table`) | `luther/kritik` | nur lesen | Was? Wer? Wann? Für wen? Warum?, Überrest, Tradition (je Seite kurz erklärt) | „Quellenkärtchen zu …“ |
 
 ## Sources
 

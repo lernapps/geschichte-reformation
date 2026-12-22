@@ -47,7 +47,7 @@ blocks:
           de: |
             **Lücken im Frieden.** Der Religionsfriede von 1555 erlaubte jedem Landesherrn, also dem Fürsten eines Gebiets, zwischen katholisch und lutherisch zu wählen. Er hielt lange, aber er hatte Lücken. Die Reformierten, eine zweite protestantische Konfession aus der Schweiz, erkannte er nicht an. Trotzdem wurden die Pfalz und andere Gebiete reformiert.
 
-            **Zwei Lager.** Katholische Fürsten wollten verlorene Gebiete zurückgewinnen. Die protestantischen Fürsten wollten ihren Glauben schützen. Weil beide Seiten einander misstrauten, schlossen sie bis 1618 zwei Bündnisse: die protestantische **Union** und die katholische **Liga**.
+            **Zwei Lager.** Katholische Fürsten wollten verlorene Gebiete zurückgewinnen. Die protestantischen Fürsten wollten ihren Glauben schützen. Weil beide Seiten einander misstrauten, schlossen sie bis 1618 zwei Bündnisse: die protestantische **Union** und die katholische **Liga**, angeführt von Bayern.
 
             **Streit um die Macht.** Dazu kam die Politik. Die Kaiser stammten aus der Familie der Habsburger und wollten im Reich mehr Macht. Die Fürsten aber wollten ihre Rechte behalten. Auch andere Länder mischten sich ein. Frankreich war selbst katholisch. Trotzdem stellte es sich gegen den Kaiser, weil es die Macht der Habsburger fürchtete. Schweden wollte den Protestanten helfen und seine eigene Macht vergrößern.
 
@@ -57,7 +57,7 @@ blocks:
           en: |
             **Gaps in the peace.** The religious peace of 1555 allowed every ruler, the prince of a territory, to choose between Catholic and Lutheran. It held for a long time, but it had gaps. It did not recognise the Reformed, a second Protestant denomination from Switzerland. Nevertheless the Palatinate and other areas became Reformed.
 
-            **Two camps.** Catholic princes wanted to win back lost areas. The Protestant princes wanted to protect their faith. Because the two sides distrusted each other, by 1618 they had formed two alliances: the Protestant **Union** and the Catholic **League**.
+            **Two camps.** Catholic princes wanted to win back lost areas. The Protestant princes wanted to protect their faith. Because the two sides distrusted each other, by 1618 they had formed two alliances: the Protestant **Union** and the Catholic **League**, led by Bavaria.
 
             **A struggle for power.** Politics came on top. The emperors came from the Habsburg family and wanted more power in the Empire. But the princes wanted to keep their rights. Other countries got involved too. France was Catholic itself. Still it opposed the emperor because it feared Habsburg power. Sweden wanted to help the Protestants and to increase its own power.
 
@@ -67,16 +67,16 @@ blocks:
       - type: text
         text:
           de: |
-            Die Karte beantwortet die Frage: Welche Konfession galt 1555 in welchem Gebiet, und was hatte sich bis 1618 geändert?
+            Die Karte beantwortet die Frage: Welche Konfession galt 1555 in welchem Gebiet, und was hatte sich bis 1618 geändert? Vergleiche die beiden Stände.
           en: |
-            The map answers the question: Which denomination applied in which area in 1555, and what had changed by 1618?
+            The map answers the question: Which denomination applied in which area in 1555, and what had changed by 1618? Compare the two stages.
       - type: vue-component
         component: KarteAnzeige
         props:
           grundkarte: { data: europa-grundkarte }
           gebiete: { data: konfessionen-gebiete }
           orte: { data: orte }
-          start: s1618
+          start: s1555
           staende:
             - id: s1555
               name: { de: "1555", en: "1555" }
@@ -130,13 +130,13 @@ blocks:
             gebiete: { de: "Gebiete:", en: "Areas:" }
             orte: { de: "Orte:", en: "Places:" }
             neu: { de: "neu", en: "new" }
-            neuLegende: { de: "Neu:", en: "New:" }
+            neuLegende: { de: "neu", en: "new" }
             schmal:
               {
                 de: "Die Kürzel stehen in der Karte, die Namen in der Liste.",
                 en: "The letters are in the map, the names in the list.",
               }
-            karte: { de: "Konfessionskarte des Reiches 1618.", en: "Map of the denominations in the Empire in 1618." }
+            karte: { de: "Konfessionskarte des Reiches.", en: "Map of the denominations in the Empire." }
         nojs:
           de: "Karte des Reiches (stark vereinfacht): 1555 gelten katholisch und lutherisch, 1618 ist die Pfalz reformiert, Hessen gemischt und Böhmen gemischt."
           en: "Map of the Empire: in 1555 Catholic and Lutheran apply, by 1618 the Palatinate is Reformed, Hesse mixed and Bohemia mixed."
@@ -156,11 +156,15 @@ blocks:
           de: |
             Woher wissen wir, was in Prag geschah? Vor allem aus Berichten von Menschen, die damals lebten.
 
+            Eine **Quelle** stammt aus der Zeit selbst, eine **Darstellung** wurde später geschrieben. Auch eine Quelle zeigt nur eine Sicht. Deshalb vergleicht man sie mit anderen.
+
             **Darstellung** (unser Text, später geschrieben): Beim Prager Fenstersturz stellte sich eine Gruppe mit Gewalt gegen den Kaiser. Deshalb gilt er als Beginn des Krieges.
 
             Ein **Flugblatt** ist ein gedrucktes Blatt, das Nachrichten und Meinungen schnell verbreitete. Vergleiche das Flugblatt von 1618 mit einem Kupferstich, der viel später entstand. Ein Kupferstich ist ein Bild, das von einer Kupferplatte gedruckt wird.
           en: |
             How do we know what happened in Prague? Above all from reports by people who lived at that time.
+
+            A **source** comes from the time itself, an **account** was written later. A source, too, shows only one point of view. So we compare it with others.
 
             **Account** (our text, written later): At the defenestration of Prague a group used violence against the emperor. That is why it is seen as the beginning of the war.
 
@@ -198,9 +202,9 @@ blocks:
       - type: text
         text:
           de: |
-            Das Quellenkärtchen prüft das Flugblatt: Wer hat es gemacht, für wen und warum?
+            Das Quellenkärtchen prüft das Flugblatt: Wer hat es gemacht, für wen und warum? Die letzte Zeile fragt: **Überrest** (zufällig erhalten) oder **Tradition** (absichtlich für andere gemacht)?
           en: |
-            The source card checks the flysheet: Who made it, for whom and why?
+            The source card checks the flysheet: Who made it, for whom and why? The last row asks: **unintentional** (left by chance) or **intentional** (made on purpose for others)?
       - type: table
         caption:
           de: Quellenkärtchen zum Flugblatt von 1618

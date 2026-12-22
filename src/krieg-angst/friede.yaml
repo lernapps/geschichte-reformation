@@ -47,7 +47,7 @@ blocks:
           de: |
             Jede Seite wollte etwas erreichen. Was bekam sie im **Westfälischen Frieden**?
 
-            - **Glaube:** Katholiken, Lutheraner und Reformierte haben im Reich nun gleiche Rechte. So waren auch die Reformierten geschützt. Als Maßstab dient das Jahr 1624: Wer damals zu einer Konfession gehörte, durfte bei ihr bleiben.
+            - **Glaube:** Katholiken, Lutheraner und Reformierte haben im Reich nun gleiche Rechte. So waren auch die Reformierten geschützt. Als Maßstab dient das Jahr 1624: Wer damals zu einer Konfession gehörte, durfte bei ihr bleiben. Frei wählen konnte aber nicht jeder Mensch seinen Glauben.
             - **Macht:** Die Fürsten wollten selbstständig bleiben und behalten ihre Rechte. Die Macht des Kaisers wird kleiner. Er nahm das hin, um den Krieg zu beenden.
             - **Gebiete:** Schweden und Frankreich wollten für ihren Kampf belohnt werden. Schweden bekommt Vorpommern, Frankreich Teile des Elsass. Die Niederlande und die Schweiz gelten als eigene Staaten.
 
@@ -55,7 +55,7 @@ blocks:
           en: |
             Every side wanted to achieve something. What did each get in the **Peace of Westphalia**?
 
-            - **Faith:** Catholics, Lutherans and Reformed now have equal rights in the Empire. So the Reformed were protected too. The year 1624 is the yardstick: whoever belonged to a denomination then could stay with it.
+            - **Faith:** Catholics, Lutherans and Reformed now have equal rights in the Empire. So the Reformed were protected too. The year 1624 is the yardstick: whoever belonged to a denomination then could stay with it. But not every person could choose a faith freely.
             - **Power:** The princes wanted to stay independent and keep their rights. The emperor's power gets smaller. He accepted this in order to end the war.
             - **Territory:** Sweden and France wanted a reward for their fighting. Sweden gets Western Pomerania, France parts of Alsace. The Netherlands and Switzerland count as states of their own.
 
@@ -63,16 +63,16 @@ blocks:
       - type: text
         text:
           de: |
-            Die Karte beantwortet die Frage: Was war 1648 anders als zu Beginn des Krieges 1618?
+            Die Karte beantwortet die Frage: Was war 1648 anders als zu Beginn des Krieges 1618? Vergleiche die beiden Stände.
           en: |
-            The map answers the question: What was different in 1648 from the start of the war in 1618?
+            The map answers the question: What was different in 1648 from the start of the war in 1618? Compare the two stages.
       - type: vue-component
         component: KarteAnzeige
         props:
           grundkarte: { data: europa-grundkarte }
           gebiete: { data: konfessionen-gebiete }
           orte: { data: orte }
-          start: s1648
+          start: s1618
           staende:
             - id: s1618
               name: { de: "1618", en: "1618" }
@@ -125,13 +125,13 @@ blocks:
             gebiete: { de: "Gebiete:", en: "Areas:" }
             orte: { de: "Orte:", en: "Places:" }
             neu: { de: "neu", en: "new" }
-            neuLegende: { de: "Neu:", en: "New:" }
+            neuLegende: { de: "neu", en: "new" }
             schmal:
               {
                 de: "Die Kürzel stehen in der Karte, die Namen in der Liste.",
                 en: "The letters are in the map, the names in the list.",
               }
-            karte: { de: "Karte des Reiches 1648.", en: "Map of the Empire in 1648." }
+            karte: { de: "Konfessionskarte des Reiches.", en: "Map of the denominations in the Empire." }
         nojs:
           de: "Karte des Reiches: 1648 ist Böhmen wieder katholisch, Frankreich hat Teile des Elsass und Schweden Vorpommern. In Münster und Osnabrück wurde verhandelt."
           en: "Map of the Empire: in 1648 Bohemia is Catholic again, France has parts of Alsace and Sweden Western Pomerania. The negotiations took place in Münster and Osnabrück."
@@ -144,9 +144,9 @@ blocks:
       - type: text
         text:
           de: |
-            Was stand im Vertrag über den Glauben? Lies die Regel und prüfe dann mit dem Quellenkärtchen, woher sie stammt.
+            Was stand im Vertrag über den Glauben? Lies die Regel und prüfe dann mit dem Quellenkärtchen, woher sie stammt. Die letzte Zeile fragt: **Überrest** (zufällig erhalten) oder **Tradition** (absichtlich für andere gemacht)?
           en: |
-            What did the treaty say about faith? Read the rule and then use the source card to check where it comes from.
+            What did the treaty say about faith? Read the rule and then use the source card to check where it comes from. The last row asks: **unintentional** (left by chance) or **intentional** (made on purpose for others)?
       - type: quote
         text:
           de: "Katholiken, Lutheraner und Reformierte sollen im Reich gleiche Rechte haben. Diese Gleichheit gilt vor allem zwischen den Fürsten und Städten des Reiches."

@@ -159,7 +159,7 @@ blocks:
           de: |
             **Der Druck.** Ein Maler zeichnete das Bild, und der Drucker druckte davon viele Blätter. Weil der Buchdruck Schriften billig machte, konnten Händler sie in viele Städte tragen. Auf dem Markt oder im Wirtshaus las jemand sie vor. So erfuhren auch Menschen davon, die nicht lesen konnten. Auch Luthers Gegner druckten Blätter, denn sie wollten den alten Glauben verteidigen.
 
-            **Die Fürsten.** Ein Fürst, der ein Gebiet regierte, hieß Landesherr. Manche Landesherren unterstützten Luther, auch weil sie dann selbst über die Kirche in ihrem Land bestimmen konnten. Der Kurfürst von Sachsen schützte Luther, und ein Landgraf von Hessen führte die Lehre früh ein. Der Kaiser dagegen wollte einen einzigen Glauben im Reich.
+            **Die Fürsten.** Ein Fürst, der ein Gebiet regierte, hieß Landesherr. Manche Landesherren unterstützten Luther, auch weil sie dann selbst über die Kirche in ihrem Land bestimmen konnten. Der Kurfürst von Sachsen schützte Luther, und ein Landgraf von Hessen führte die Lehre früh ein. Der Kaiser dagegen wollte einen einzigen Glauben im Reich. Welche Konfession in einem Gebiet galt, hing vom Landesherrn ab. Die Menschen wählten nicht frei.
 
             **Der Protest.** 1529 wollte der Reichstag in Speyer, also die Versammlung des Kaisers mit den Fürsten und Reichsstädten, die neue Lehre zurückdrängen. Die lutherischen Fürsten protestierten gegen diesen Beschluss. Seitdem heißen die Anhänger der Lehre **Protestanten**.
 
@@ -167,7 +167,7 @@ blocks:
           en: |
             **Printing.** A painter drew the picture, and the printer printed many sheets of it. Because printing made writings cheap, traders could carry them to many towns. In the market or in the inn someone read them aloud. So people who could not read heard of them too. Luther's opponents printed sheets as well, for they wanted to defend the old faith.
 
-            **The princes.** A prince who ruled an area was its ruler. Some rulers supported Luther, also because they could then decide about the Church in their own land. The Elector of Saxony protected Luther, and a landgrave of Hesse introduced the teaching early. The emperor, by contrast, wanted a single faith in the Empire.
+            **The princes.** A prince who ruled an area was its ruler. Some rulers supported Luther, also because they could then decide about the Church in their own land. The Elector of Saxony protected Luther, and a landgrave of Hesse introduced the teaching early. The emperor, by contrast, wanted a single faith in the Empire. Which denomination was valid in an area depended on its ruler. People did not choose freely.
 
             **The protest.** In 1529 the Diet in Speyer, the assembly of the emperor with the princes and imperial cities, wanted to push back the new teaching. The Lutheran princes protested against this decision. Since then the followers of the teaching are called **Protestants**.
 
@@ -185,13 +185,17 @@ blocks:
       - type: text
         text:
           de: |
-            **Die Karte** beantwortet die Frage: In welchen Gebieten des Reiches galt 1517 und 1530 welche Konfession?
+            **Die Karte** zeigt einen Ausschnitt von Europa. Die gemusterten Flächen sind Gebiete im Reich und in der Schweiz, stark vereinfacht. Punkte sind Orte. Farbe, Muster und Name eines Gebiets zeigen seine Konfession. „Gemischt“ heißt: Dort gibt es mehr als eine Glaubensrichtung. Unter der Karte stehen die Gebiete als Liste.
 
-            Wähle oben den Stand. Muster und Name eines Gebiets zeigen seine Konfession. Ein dicker Rand heißt: neu seit dem Stand davor.
+            Mit den Knöpfen über der Karte wählst du den **Stand**, also das Jahr, das die Karte zeigt. Ein dicker Rand und das Wort „neu“ heißen: seit dem Stand davor neu oder verändert.
+
+            **Aufgabe:** In welchen Gebieten galt 1517 und 1530 welche Konfession?
           en: |
-            **The map** answers the question: which denomination was valid in which areas of the Empire in 1517 and in 1530?
+            **The map** shows a part of Europe. The patterned shapes are areas in the Empire and in Switzerland, much simplified. Dots are places. The colour, pattern and name of an area show its denomination. "Mixed" means: there is more than one branch of the faith there. Below the map the areas are listed.
 
-            Choose the stage above. The pattern and name of an area show its denomination. A thick border means: new since the stage before.
+            With the buttons above the map you choose the **stage**, that is, the year the map shows. A thick border and the word "new" mean: new or changed since the stage before.
+
+            **Task:** Which denomination was valid in which areas in 1517 and in 1530?
       - type: vue-component
         component: KarteAnzeige
         props:
@@ -215,7 +219,7 @@ blocks:
                   oesterreich-kath,
                   boehmen-gem,
                 ]
-              orte: [wittenberg, worms]
+              orte: [wittenberg]
               satz:
                 {
                   de: "1517: Die Gebiete im Reich sind katholisch, nur Böhmen ist gemischt.",
@@ -238,7 +242,7 @@ blocks:
                   boehmen-gem,
                   schweiz-ref,
                 ]
-              orte: [wittenberg, worms]
+              orte: [wittenberg]
               satz:
                 {
                   de: "1530: Sachsen, Hessen und Norddeutschland sind lutherisch. In der Schweiz entstehen die Reformierten, eine zweite protestantische Konfession.",
@@ -250,7 +254,7 @@ blocks:
             gebiete: { de: "Gebiete:", en: "Areas:" }
             orte: { de: "Orte:", en: "Places:" }
             neu: { de: "neu", en: "new" }
-            neuLegende: { de: "Neu:", en: "New:" }
+            neuLegende: { de: "neu", en: "new" }
             schmal:
               {
                 de: "Die Kürzel stehen in der Karte, die Namen in der Liste.",

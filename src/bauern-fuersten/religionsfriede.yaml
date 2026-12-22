@@ -96,9 +96,9 @@ blocks:
       - type: text
         text:
           de: |
-            Das Kärtchen zeigt: Wer hat diese Regel beschlossen, wann, für wen und warum?
+            Das Kärtchen zeigt: Wer hat diese Regel beschlossen, wann, für wen und warum? Die letzte Zeile fragt: **Überrest** (zufällig erhalten) oder **Tradition** (absichtlich für andere gemacht)?
           en: |
-            The card shows: who decided on this rule, when, for whom and why?
+            The card shows: who decided on this rule, when, for whom and why? The last row asks: **unintentional** (left by chance) or **intentional** (made on purpose for others)?
       - type: table
         caption:
           de: Quellenkärtchen zum Religionsfrieden
@@ -132,16 +132,16 @@ blocks:
       - type: text
         text:
           de: |
-            **Die Karte** beantwortet die Frage: Welche Gebiete waren 1530 und 1555 katholisch, welche lutherisch? Wähle den Stand. Ein Gebiet mit dickem Rand ist seit dem Stand davor neu.
+            **Die Karte** beantwortet die Frage: Welche Gebiete waren 1530 und 1555 katholisch, welche lutherisch? Vergleiche die beiden Stände.
           en: |
-            **The map** answers the question: which areas were Catholic and which Lutheran in 1530 and 1555? Choose the stage. An area with a thick border is new since the stage before.
+            **The map** answers the question: which areas were Catholic and which Lutheran in 1530 and 1555? Compare the two stages.
       - type: vue-component
         component: KarteAnzeige
         props:
           grundkarte: { data: europa-grundkarte }
           gebiete: { data: konfessionen-gebiete }
           orte: { data: orte }
-          start: s1555
+          start: s1530
           staende:
             - id: s1530
               name: { de: "1530", en: "1530" }
@@ -159,7 +159,7 @@ blocks:
                   boehmen-gem,
                   schweiz-ref,
                 ]
-              orte: [wittenberg, augsburg]
+              orte: [augsburg]
               satz:
                 {
                   de: "1530: Sachsen mit Thüringen, Hessen und Norddeutschland sind lutherisch. Brandenburg, der Süden und der Westen sind katholisch.",
@@ -182,7 +182,7 @@ blocks:
                   boehmen-gem,
                   schweiz-ref,
                 ]
-              orte: [wittenberg, augsburg]
+              orte: [augsburg]
               satz:
                 {
                   de: "1555: Brandenburg und Württemberg sind lutherisch geworden. Böhmen ist gemischt.",
@@ -194,17 +194,16 @@ blocks:
             gebiete: { de: "Gebiete:", en: "Areas:" }
             orte: { de: "Orte:", en: "Places:" }
             neu: { de: "neu", en: "new" }
-            neuLegende: { de: "Neu:", en: "New:" }
+            neuLegende: { de: "neu", en: "new" }
             schmal:
               {
                 de: "Die Kürzel stehen in der Karte, die Namen in der Liste.",
                 en: "The letters are in the map, the names in the list.",
               }
-            karte:
-              { de: "Konfessionskarte Mitteleuropas 1555.", en: "Map of the denominations in Central Europe in 1555." }
+            karte: { de: "Konfessionskarte des Reiches.", en: "Map of the denominations in the Empire." }
         nojs:
-          de: "Karte Mitteleuropas 1555 (stark vereinfacht): Sachsen mit Thüringen, Brandenburg, Norddeutschland, Hessen und Württemberg sind lutherisch. Bayern, die Pfalz, Österreich und die geistlichen Fürstentümer am Rhein sind katholisch, Böhmen ist gemischt."
-          en: "Map of Central Europe in 1555 (much simplified): Saxony with Thuringia, Brandenburg, Northern Germany, Hesse and Württemberg are Lutheran. Bavaria, the Palatinate, Austria and the church states on the Rhine are Catholic, Bohemia is mixed."
+          de: "Karte Mitteleuropas 1555 (stark vereinfacht): Sachsen mit Thüringen, Brandenburg, Norddeutschland, Hessen und Württemberg sind lutherisch. Bayern, die Pfalz, Österreich und die Gebiete der Kirchenfürsten am Rhein sind katholisch, Böhmen ist gemischt."
+          en: "Map of Central Europe in 1555 (much simplified): Saxony with Thuringia, Brandenburg, Northern Germany, Hesse and Württemberg are Lutheran. Bavaria, the Palatinate, Austria and the lands of the church princes on the Rhine are Catholic, Bohemia is mixed."
   - type: section
     id: uebung
     title:

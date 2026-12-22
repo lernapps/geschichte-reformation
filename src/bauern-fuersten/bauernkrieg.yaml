@@ -85,9 +85,9 @@ blocks:
       - type: text
         text:
           de: |
-            Die beiden Kärtchen zeigen: Wer hat die Quelle geschrieben, wann, für wen und warum?
+            Die beiden Kärtchen zeigen: Wer hat die Quelle geschrieben, wann, für wen und warum? Die letzte Zeile fragt: **Überrest** (zufällig erhalten) oder **Tradition** (absichtlich für andere geschrieben)?
           en: |
-            The two cards show: who wrote the source, when, for whom and why?
+            The two cards show: who wrote the source, when, for whom and why? The last row asks: **unintentional** (left by chance) or **intentional** (written on purpose for others)?
       - type: table
         caption:
           de: Quellenkärtchen zu den Zwölf Artikeln
